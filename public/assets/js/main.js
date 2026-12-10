@@ -4290,6 +4290,10 @@ function initInteractivePortfolio() {
   // Filter & Search Function
   function renderProjects() {
     grid.innerHTML = '';
+    const portalsSection = document.getElementById('tender-portals');
+    if (portalsSection) {
+      portalsSection.classList.toggle('hidden', !(activeFilter === 'all' || activeFilter === 'tenders'));
+    }
     const q = searchQuery.toLowerCase().trim();
 
     const filtered = activeProjects.filter((p) => {
