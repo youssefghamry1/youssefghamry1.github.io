@@ -4304,4 +4304,68 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
+  <url>
+    <loc>https://youssefghamry.com/en/services/bid-manager.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry.com/en/services/bid-manager.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry.com/ar/services/bid-manager.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry.com/en/services/bid-manager.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://youssefghamry.com/ar/services/bid-manager.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry.com/en/services/bid-manager.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry.com/ar/services/bid-manager.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry.com/en/services/bid-manager.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://youssefghamry.com/en/services/full-stack-developer.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry.com/en/services/full-stack-developer.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry.com/ar/services/full-stack-developer.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry.com/en/services/full-stack-developer.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://youssefghamry.com/ar/services/full-stack-developer.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry.com/en/services/full-stack-developer.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry.com/ar/services/full-stack-developer.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry.com/en/services/full-stack-developer.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://youssefghamry.com/en/services/media-buyer.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry.com/en/services/media-buyer.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry.com/ar/services/media-buyer.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry.com/en/services/media-buyer.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://youssefghamry.com/ar/services/media-buyer.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry.com/en/services/media-buyer.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry.com/ar/services/media-buyer.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry.com/en/services/media-buyer.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://youssefghamry.com/en/services/seo-specialist.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry.com/en/services/seo-specialist.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry.com/ar/services/seo-specialist.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry.com/en/services/seo-specialist.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://youssefghamry.com/ar/services/seo-specialist.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry.com/en/services/seo-specialist.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry.com/ar/services/seo-specialist.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry.com/en/services/seo-specialist.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
 </urlset>
