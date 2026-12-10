@@ -592,7 +592,7 @@
             <div class="space-y-1.5">
               <button type="button" data-sidebar-track="newly-added" class="w-full flex items-center justify-between gap-2 px-3.5 py-2 rounded-xl bg-emerald-950/60 border border-[#C6A15B]/45 hover:border-[#E5C78B] text-xs text-white font-semibold transition-all cursor-pointer text-start">
                 <span class="truncate">Newly Published Releases</span>
-                <span class="text-[11px] font-mono tabular-nums text-[#E5C78B] shrink-0"><span data-track-count="all">172</span></span>
+                <span class="text-[11px] font-mono tabular-nums text-[#E5C78B] shrink-0"><span data-track-count="newly-added">20</span></span>
               </button>
               <button type="button"  class="w-full flex items-center justify-between gap-2 px-3.5 py-2 rounded-xl bg-[#07130D]/80 border border-emerald-950/80 hover:border-[#C6A15B]/60 text-xs text-slate-200 hover:text-white transition-all cursor-pointer text-start"><span class="truncate font-medium">Tenders &amp; Etimad</span><span class="text-xs tabular-nums text-emerald-300 shrink-0"><span data-track-count="tenders">46</span></span>
               </button>
@@ -9174,9 +9174,10 @@
         });
         Array.prototype.forEach.call(document.querySelectorAll('[data-track-count]'), function(el) {
           var k = el.getAttribute('data-track-count');
-          var n = k === 'newly-added'
-            ? cards.filter(function (c) { return c.getAttribute('data-is-new') === 'true'; }).length
-            : cards.filter(function (c) { return c.getAttribute('data-track') === k; }).length;
+          var n = k === 'all' ? cards.length
+            : k === 'newly-added'
+              ? cards.filter(function (c) { return c.getAttribute('data-is-new') === 'true'; }).length
+              : cards.filter(function (c) { return c.getAttribute('data-track') === k; }).length;
           el.textContent = n;
         });
 
