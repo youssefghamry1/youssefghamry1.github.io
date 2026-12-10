@@ -65,10 +65,10 @@
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://youssefghamry.com/ar/tenders/awarded-tenders.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry.com/en/tenders/awarded-tenders.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry.com/ar/tenders/awarded-tenders.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry.com/en/tenders/awarded-tenders.html" />
+    <loc>https://youssefghamry.com/ar/tenders/tender-case-studies.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry.com/en/tenders/tender-case-studies.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry.com/ar/tenders/tender-case-studies.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry.com/en/tenders/tender-case-studies.html" />
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -129,10 +129,10 @@
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://youssefghamry.com/en/tenders/awarded-tenders.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry.com/en/tenders/awarded-tenders.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry.com/ar/tenders/awarded-tenders.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry.com/en/tenders/awarded-tenders.html" />
+    <loc>https://youssefghamry.com/en/tenders/tender-case-studies.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry.com/en/tenders/tender-case-studies.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry.com/ar/tenders/tender-case-studies.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry.com/en/tenders/tender-case-studies.html" />
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>

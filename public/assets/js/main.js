@@ -14,6 +14,7 @@
 const AR_PORTFOLIO_PROJECTS = [
   {
     id: 'bahrain-finder',
+    group: 'software',
     nameAr: 'بحرين فايندر (Bahrain Finder)',
     nameEn: 'Bahrain Finder Real Estate Portal',
     domain: 'bahrainfinder.bh',
@@ -46,6 +47,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'bscenter',
+    group: 'websites',
     nameAr: 'مركز الأداء المتوازن للتدريب (BSC Center)',
     nameEn: 'Balanced Scorecard Training Center',
     domain: 'bscenter.org/ar',
@@ -78,6 +80,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'bayt-al-saha',
+    group: 'websites',
     nameAr: 'منصة بيت الصحة الطبية (Bayt Al-Saha)',
     nameEn: 'Bayt Al-Saha Medical Healthcare Center',
     domain: 'baytalsaha.com',
@@ -110,6 +113,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'safwan-clinic',
+    group: 'websites',
     nameAr: 'عيادات صفوان الطبية (Safwan Clinic)',
     nameEn: 'Safwan Specialized Medical Clinic',
     domain: 'safwanclinic.com',
@@ -142,6 +146,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'dakhil-contracting',
+    group: 'websites',
     nameAr: 'شركة الدخيل للمقاولات (Dakhil Contracting)',
     nameEn: 'Dakhil General Contracting Company',
     domain: 'dakhilcontracting.com',
@@ -174,6 +179,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'dr-amr-saeed',
+    group: 'websites',
     nameAr: 'مركز الدكتور عمرو سعيد (Dr. Amr Saeed)',
     nameEn: 'Dr. Amr Saeed Consultant Center',
     domain: 'dramrsaeed.com',
@@ -206,6 +212,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'equalite-foods',
+    group: 'websites',
     nameAr: 'إيكوالايت فودز (Equalite Foods)',
     nameEn: 'Equalite Foods Organic Marketplace',
     domain: 'equalitefoods.com',
@@ -238,6 +245,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'dost-ziraat',
+    group: 'software',
     nameAr: 'دوست زراعت إيشليتميلاري (Dost Ziraat)',
     nameEn: 'Dost Ziraat Agriculture & Farm ERP',
     domain: 'dostziraat.com',
@@ -270,6 +278,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'sumi-limited',
+    group: 'websites',
     nameAr: 'سومي ليمتد اليابانية (SUMI LIMITED)',
     nameEn: 'SUMI Limited Luxury Japanese Furniture',
     domain: 'sumi.fillinglife.co/en/',
@@ -302,6 +311,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'mbm-brillen',
+    group: 'websites',
     nameAr: 'إم بي إم بريلين الألمانية (MBM Brillen)',
     nameEn: 'MBM Brillen German Luxury Eyewear',
     domain: 'mbm-brillen.de',
@@ -334,6 +344,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'apex-scaffolding',
+    group: 'software',
     nameAr: 'أبيكس سكافولدينج (Apex Scaffolding UAE)',
     nameEn: 'Apex Scaffolding Heavy Industrial Contracting',
     domain: 'apexscaffoldinguae.com',
@@ -366,6 +377,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'apex-power',
+    group: 'software',
     nameAr: 'أبيكس باور كونسبتس (Apex Power Concepts)',
     nameEn: 'Apex Power Concepts Renewable Solar Systems',
     domain: 'apexpowerconcepts.com',
@@ -398,6 +410,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'neuroglow',
+    group: 'websites',
     nameAr: 'عيادات نيوروغلو الأمريكية (NEUROGLOW Clinic)',
     nameEn: 'NEUROGLOW Specialized Medical Clinic (USA)',
     domain: 'neuroglow.com',
@@ -430,6 +443,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'ruifier',
+    group: 'websites',
     nameAr: 'رويفير لندن للمجوهرات (Ruifier London)',
     nameEn: 'Ruifier London Luxury Fine Jewelry',
     domain: 'ruifier.com',
@@ -462,6 +476,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'absher-bh',
+    group: 'software',
     nameAr: 'أبشر لتخليص المعاملات (Absher Bahrain)',
     nameEn: 'Absher Government Services Bahrain',
     domain: 'absherbh.com',
@@ -494,6 +509,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'cool-edu',
+    group: 'software',
     nameAr: 'كول إيديو للمنصات التعليمية (Cool Edu)',
     nameEn: 'Cool Edu Interactive Virtual Learning',
     domain: 'classes5.cooledu.info',
@@ -526,6 +542,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'gadget-bd',
+    group: 'websites',
     nameAr: 'جادجيت بي دي (Gadget BD)',
     nameEn: 'Gadget BD',
     domain: 'gadgetbd.com',
@@ -558,6 +575,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'crown-turf',
+    group: 'websites',
     nameAr: 'كراون تيرف (Crown Turf)',
     nameEn: 'Crown Turf',
     domain: 'crownturf.ca',
@@ -590,6 +608,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'osma-cosmetics',
+    group: 'websites',
     nameAr: 'أوسما كوزمتكس (Osma Cosmetics)',
     nameEn: 'Osma Cosmetics',
     domain: 'osmacosmetics.com',
@@ -622,6 +641,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'national-food-industries',
+    group: 'software',
     nameAr: 'الشركة الوطنية للصناعات الغذائية (NFI Dubai)',
     nameEn: 'National Food Industries',
     domain: 'nfidubai.com',
@@ -654,6 +674,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'hidn-ander',
+    group: 'websites',
     nameAr: 'هيدن آندر للأزياء الأوروبية (Hidn-Ander)',
     nameEn: 'Hidn-Ander',
     domain: 'hidnander.com',
@@ -686,6 +707,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'hijab-hive',
+    group: 'websites',
     nameAr: 'حجاب هايف (Hijab Hive)',
     nameEn: 'Hijab Hive',
     domain: 'hijabhive.com',
@@ -718,6 +740,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'miss-spa',
+    group: 'websites',
     nameAr: 'مس سبا للعناية بالبشرة (Miss Spa)',
     nameEn: 'Miss Spa',
     domain: 'miss-spa.com',
@@ -750,6 +773,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'lovinah',
+    group: 'websites',
     nameAr: 'لوفينا للعناية الفاخرة (Lovinah)',
     nameEn: 'Lovinah',
     domain: 'lovinah.com',
@@ -782,6 +806,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'sport-uniform',
+    group: 'websites',
     nameAr: 'سبورت يونيفورم للزي الرياضي (Sport Uniform)',
     nameEn: 'Sport Uniform',
     domain: 'sportuniform.com',
@@ -814,6 +839,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'tech-group',
+    group: 'software',
     nameAr: 'تك جروب للأنظمة البرمجية (Tech Group)',
     nameEn: 'Tech Group',
     domain: 'techgroup.co',
@@ -846,6 +872,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'green-farm',
+    group: 'software',
     nameAr: 'جرين فارم للمنتجات العضوية (Green Farm)',
     nameEn: 'Green Farm',
     domain: 'greenfarm.org',
@@ -878,6 +905,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'digital-marketing-pro',
+    group: 'software',
     nameAr: 'ديجيتال ماركتنج برو (Digital Marketing Pro)',
     nameEn: 'Digital Marketing Pro',
     domain: 'dmpro.net',
@@ -910,6 +938,7 @@ const AR_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'fitness-world',
+    group: 'software',
     nameAr: 'فتنس وورلد للتدريب الرقمي (Fitness World)',
     nameEn: 'Fitness World',
     domain: 'fitnessworld.com',
@@ -939,6 +968,1162 @@ const AR_PORTFOLIO_PROJECTS = [
       { title: 'Integrated Nutrition Plans', text: 'Structured meal-planning system synchronized directly with each member’s training program.' },
       { title: 'Motivation & Retention Engine', text: 'Goal streaks, coach check-ins, and accountability workflows boosting long-term member consistency.' }
     ]
+  },
+  {
+    id: 'tender-01-khabeer',
+    group: 'tenders',
+    nameEn: 'Technical Support Renewal for Khabeer System',
+    nameAr: 'تجديد الدعم الفني لنظام خبير',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Provision of Tier 1 & Tier 2 technical support, operational maintenance, and updates for the Khabeer legal workflow system, including renewal of specialized optical and scanning licenses.',
+    descriptionAr: 'تقديم خدمات الدعم الفني والصيانة والتحديث لنظام سير المعاملات والإجراءات (نظام خبير)، مع توفير فريق دعم من الدرجة الأولى والثانية وتجديد الرخص البرمجية الخارجية.',
+    services: ['tenders'],
+    servicesListEn: ['Enterprise Systems & AI', '12 Months (1 Year)'],
+    servicesListAr: ['أنظمة المؤسسات والذكاء الاصطناعي', 'سنة ميلادية واحدة (12 شهراً)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-khabeer-system-support-council-of-ministers.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Bureau of Experts at the Council of Ministers' },
+      { title: 'Contract duration', text: '12 Months (1 Year)' },
+      { title: 'Discipline', text: 'Enterprise Systems & AI' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'هيئة الخبراء بمجلس الوزراء' },
+      { title: 'مدة العقد', text: 'سنة ميلادية واحدة (12 شهراً)' },
+      { title: 'المجال', text: 'أنظمة المؤسسات والذكاء الاصطناعي' }
+    ]
+  },
+  {
+    id: 'tender-02-jcsa',
+    group: 'tenders',
+    nameEn: 'Jockey Club of Saudi Arabia (JCSA) Official Portal',
+    nameAr: 'الموقع الإلكتروني لنادي سباقات الخيل',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Contracting an expert technology firm to deliver continuous web portal development, UX enhancements, dynamic race timing integration, and multi-device digital services.',
+    descriptionAr: 'التعاقد مع وكالة/شركة لتقديم الدعم المستمر، تحسين تجربة المستخدم، ربط وتكامل نتائج السباقات، وتطوير خصائص البوابة والأجهزة الذكية وربطها بقواعد بيانات الخيل العالمية.',
+    services: ['tenders'],
+    servicesListEn: ['Portals & Mobile Apps', '12 Months'],
+    servicesListAr: ['البوابات وتطبيقات الجوال', '12 شهراً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-jcsa-racing-club-official-portal.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Jockey Club of Saudi Arabia' },
+      { title: 'Contract duration', text: '12 Months' },
+      { title: 'Discipline', text: 'Portals & Mobile Apps' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'نادي سباقات الخيل (JCSA)' },
+      { title: 'مدة العقد', text: '12 شهراً' },
+      { title: 'المجال', text: 'البوابات وتطبيقات الجوال' }
+    ]
+  },
+  {
+    id: 'tender-03-rcjy-hospital',
+    group: 'tenders',
+    nameEn: 'Wateen Hospital Information System (BESTCare 2.A) Support — Yanbu',
+    nameAr: 'دعم وضمان وصيانة نظام معلومات المستشفى - وتين الطبي – ينبع',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Provision of corrective, preventative maintenance, continuous enhancements, and medical staff training for the BESTCare 2.A Hospital Information System at RCJY Yanbu Hospital.',
+    descriptionAr: 'تقديم خدمات الصيانة الوقائية والتصحيحية وضمان عمل النظام الصحي وتطويره وتدريب الكوادر بمستشفى الهيئة بينبع وعياداتها التابعة وفق المعايير الطبية المعتمدة.',
+    services: ['tenders'],
+    servicesListEn: ['Specialized & Healthcare', '12 Months (1 Calendar Year)'],
+    servicesListAr: ['التخصصية والرعاية الصحية', 'عام ميلادي واحد (12 شهراً)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-wateen-his-system-support-rcjy-yanbu.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Royal Commission for Jubail and Yanbu (RCJY)' },
+      { title: 'Contract duration', text: '12 Months (1 Calendar Year)' },
+      { title: 'Discipline', text: 'Specialized & Healthcare' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'الهيئة الملكية للجبيل وينبع' },
+      { title: 'مدة العقد', text: 'عام ميلادي واحد (12 شهراً)' },
+      { title: 'المجال', text: 'التخصصية والرعاية الصحية' }
+    ]
+  },
+  {
+    id: 'tender-04-jouf-university',
+    group: 'tenders',
+    nameEn: 'Maintenance & Development of Electronic Transactions & Portal System',
+    nameAr: 'مشروع صيانة أنظمة التعاملات الإلكترونية والبوابة الإلكترونية',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Turnkey operational maintenance, mobile app engineering (iOS/Android), database migration from PostgreSQL to SQL Server, and AI conversational bot integration for Jouf University.',
+    descriptionAr: 'تقديم خدمات الصيانة الوقائية والتصحيحية، وتطوير تطبيقات الهواتف الذكية، وترحيل قواعد بيانات المعاملات، ودمج أدوات الذكاء الاصطناعي التفاعلية والبوابة الرقمية.',
+    services: ['tenders'],
+    servicesListEn: ['Enterprise Systems & AI', '36 Months (3 Years)'],
+    servicesListAr: ['أنظمة المؤسسات والذكاء الاصطناعي', '36 شهراً (3 سنوات)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-jouf-university-electronic-transactions-and-portal.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Jouf University' },
+      { title: 'Contract duration', text: '36 Months (3 Years)' },
+      { title: 'Discipline', text: 'Enterprise Systems & AI' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'جامعة الجوف' },
+      { title: 'مدة العقد', text: '36 شهراً (3 سنوات)' },
+      { title: 'المجال', text: 'أنظمة المؤسسات والذكاء الاصطناعي' }
+    ]
+  },
+  {
+    id: 'tender-05-sdaia-identity',
+    group: 'tenders',
+    nameEn: 'Operations & Maintenance of Digital Identity and Authentication — Phase 1',
+    nameAr: 'تشغيل وصيانة إدارة الهوية والتوثيق - المرحلة الاولى',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Flagship sovereign project operating Saudi Arabia’s National Single Sign-On (Nafath) ecosystem, provisioning biometric facial/voice recognition licenses, and operating F5 BIG-IP infrastructure.',
+    descriptionAr: 'تشغيل ودعم منتجات الهوية الرقمية (منظومة النفاذ الوطني الموحد، تطبيق نفاذ، نظام التحقق القوي)، وتأمين رخص بيومترية متقدمة ودعم البنية التحتية وأجهزة موازنة الأحمال.',
+    services: ['tenders'],
+    servicesListEn: ['Cybersecurity & SOC', '60 Months (5 Calendar Years)'],
+    servicesListAr: ['الأمن السيبراني ومركز العمليات', '60 شهراً (5 سنوات ميلادية)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-sdaia-identity-and-authentication-phase-one.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Saudi Data & AI Authority (SDAIA)' },
+      { title: 'Contract duration', text: '60 Months (5 Calendar Years)' },
+      { title: 'Discipline', text: 'Cybersecurity & SOC' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)' },
+      { title: 'مدة العقد', text: '60 شهراً (5 سنوات ميلادية)' },
+      { title: 'المجال', text: 'الأمن السيبراني ومركز العمليات' }
+    ]
+  },
+  {
+    id: 'tender-06-misa-filenet',
+    group: 'tenders',
+    nameEn: 'Preventative Security Controls & Technical Support for Muamalat System',
+    nameAr: 'تعزيز الضوابط والإجراءات الوقائية والدعم الفني لنظام معاملات',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Turnkey technical support and proactive cybersecurity hardening for MISA’s IBM FileNet correspondence platform, implementing database encryption, DMZ segregation, document watermarking, and MDM integration.',
+    descriptionAr: 'توفير الدعم الفني لنظام معاملات الحالي، ورفع مستوى الأمن السيبراني للنظام من خلال تشفير قواعد البيانات، عزل الخوادم، تطبيق العلامة المائية Watermark، وتكامل إدارة الأجهزة المحمولة MDM.',
+    services: ['tenders'],
+    servicesListEn: ['Cybersecurity & SOC', '6 Months (Monthly Renewable)'],
+    servicesListAr: ['الأمن السيبراني ومركز العمليات', '6 أشهر (قابلة للتجديد الشهري)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-misa-ibm-filenet-preventative-controls-and-support.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Ministry of Investment (MISA)' },
+      { title: 'Contract duration', text: '6 Months (Monthly Renewable)' },
+      { title: 'Discipline', text: 'Cybersecurity & SOC' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'وزارة الاستثمار' },
+      { title: 'مدة العقد', text: '6 أشهر (قابلة للتجديد الشهري)' },
+      { title: 'المجال', text: 'الأمن السيبراني ومركز العمليات' }
+    ]
+  },
+  {
+    id: 'tender-07-jazan-software-licenses',
+    group: 'tenders',
+    nameEn: 'Engineering & Creative Software Licenses Supply & Apple ABM',
+    nameAr: 'تأمين رخص برامج هندسية وتصميم',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Turnkey enterprise provisioning of Autodesk AEC suites, Adobe Creative Cloud, Lumion, and automated device enrollment via Apple Business Manager (ABM) for Jazan Development Office.',
+    descriptionAr: 'تأمين رخص برمجيات أصلية تشمل التصاميم الهندسية، صناعة المحتوى، وإدارة الأعمال وإعداد حلول إدارة الأجهزة المؤسسية عبر منصة Apple Business Manager (ABM).',
+    services: ['tenders'],
+    servicesListEn: ['Specialized & Healthcare', '12 Months (1 Year)'],
+    servicesListAr: ['التخصصية والرعاية الصحية', 'سنة ميلادية واحدة (12 شهراً)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-jazan-development-office-software-licenses-and-abm.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Strategic Development Office of Jazan Region' },
+      { title: 'Contract duration', text: '12 Months (1 Year)' },
+      { title: 'Discipline', text: 'Specialized & Healthcare' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'المكتب الاستراتيجي لتطوير منطقة جازان' },
+      { title: 'مدة العقد', text: 'سنة ميلادية واحدة (12 شهراً)' },
+      { title: 'المجال', text: 'التخصصية والرعاية الصحية' }
+    ]
+  },
+  {
+    id: 'tender-08-bukayriyah-it-maintenance',
+    group: 'tenders',
+    nameEn: 'IT Infrastructure, FortiGate Security & Computer Maintenance — Bukayriyah',
+    nameAr: 'صيانة وتشغيل الحاسب الالي لبلدية محافظة البكيرية',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Three-year managed IT operation covering user workstations, Dell enterprise servers, FortiGate perimeter security, microwave PtP links, and full-time resident database/network engineers.',
+    descriptionAr: 'تشغيل وصيانة أجهزة الحاسب الآلي، الطابعات، الخوادم، جدار الحماية FortiGate 201F، محطات الربط اللاسلكي، وتوفير كوادر بشرية متخصصة ومقيمة بمقر البلدية.',
+    services: ['tenders'],
+    servicesListEn: ['Infrastructure & Networks', '1,095 Days (3 Calendar Years)'],
+    servicesListAr: ['البنية التحتية والشبكات', '1095 يوماً (3 سنوات ميلادية)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-bukayriyah-municipality-it-and-fortigate-maintenance.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Bukayriyah Municipality (Qassim Region Secretariat)' },
+      { title: 'Contract duration', text: '1,095 Days (3 Calendar Years)' },
+      { title: 'Discipline', text: 'Infrastructure & Networks' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'بلدية محافظة البكيرية (أمانة منطقة القصيم)' },
+      { title: 'مدة العقد', text: '1095 يوماً (3 سنوات ميلادية)' },
+      { title: 'المجال', text: 'البنية التحتية والشبكات' }
+    ]
+  },
+  {
+    id: 'tender-09-ksau-hs-p2c',
+    group: 'tenders',
+    nameEn: 'Technical Support Renewal for P2C Strategy & PMO Platform — KSAU-HS',
+    nameAr: 'تجديد خدمة الدعم الفني لأنظمة إدارة الاستراتيجية والأداء والمشاريع (P2C)',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Annual enterprise support SLA, troubleshooting, patches, and feature tuning for the P2C strategic planning and institutional PMO governance suite across health university campuses.',
+    descriptionAr: 'تجديد خدمات الدعم الفني وحل المشكلات والتحديثات البرمجية والتقنية لنظام P2C المستخدم لإدارة الاستراتيجية ومؤشرات الأداء ومشاريع ومحافظ الجامعة.',
+    services: ['tenders'],
+    servicesListEn: ['Enterprise Systems & AI', '12 Months (1 Year)'],
+    servicesListAr: ['أنظمة المؤسسات والذكاء الاصطناعي', 'سنة ميلادية واحدة (12 شهراً)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-ksau-hs-p2c-strategy-pmo-system-support.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'King Saud bin Abdulaziz University for Health Sciences (KSAU-HS)' },
+      { title: 'Contract duration', text: '12 Months (1 Year)' },
+      { title: 'Discipline', text: 'Enterprise Systems & AI' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'جامعة الملك سعود بن عبد العزيز للعلوم الصحية' },
+      { title: 'مدة العقد', text: 'سنة ميلادية واحدة (12 شهراً)' },
+      { title: 'المجال', text: 'أنظمة المؤسسات والذكاء الاصطناعي' }
+    ]
+  },
+  {
+    id: 'tender-10-swa-lims',
+    group: 'tenders',
+    nameEn: 'Water Quality Laboratory Information Management System (LIMS) — SWA',
+    nameAr: 'إنشاء برنامج إدارة بيانات جودة المياه لمختبرات تحلية المياه',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Nationwide deployment of an enterprise Laboratory Information Management System (LIMS) connecting 7 major water desalination testing labs across Saudi Arabia, integrating testing instruments, and migrating historical telemetry under ISO 17025.',
+    descriptionAr: 'تصميم وتوريد وتركيب وتشغيل برنامج إلكتروني متكامل لإدارة بيانات جودة المياه في مختبرات التحلية بالمملكة وفق متطلبات ISO 17025، وربط الأجهزة المخبرية وترحيل البيانات القديمة.',
+    services: ['tenders'],
+    servicesListEn: ['Specialized & Healthcare', '3 Years (1 Yr Implementation + 2 Yrs O&M)'],
+    servicesListAr: ['التخصصية والرعاية الصحية', '3 سنوات (سنة تنفيذ + سنتين صيانة ودعم)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-swa-water-quality-lims-desalination-laboratories.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Saudi Water Authority (SWA)' },
+      { title: 'Contract duration', text: '3 Years (1 Yr Implementation + 2 Yrs O&M)' },
+      { title: 'Discipline', text: 'Specialized & Healthcare' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'الهيئة السعودية للمياه' },
+      { title: 'مدة العقد', text: '3 سنوات (سنة تنفيذ + سنتين صيانة ودعم)' },
+      { title: 'المجال', text: 'التخصصية والرعاية الصحية' }
+    ]
+  },
+  {
+    id: 'tender-11-hrsd-ai-performance',
+    group: 'tenders',
+    nameEn: 'Operations & Maintenance for Strategy, PMO & AI Performance Systems — HRSD',
+    nameAr: 'مشروع التشغيل والصيانة لنظام إدارة الأداء ونظام إدارة المشاريع والاستراتيجية',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Two-year enterprise managed service running HRSD’s strategic execution cockpit, deploying 6 AI use cases (Generative & Predictive analytics) for automated feedback, executive decision support, and disaster recovery.',
+    descriptionAr: 'تشغيل وصيانة منصة إدارة الاستراتيجية والأداء، وتفعيل حالات استخدام الذكاء الاصطناعي التوليدي والتحليلي لدعم اتخاذ القرار وتوليد التغذية الراجعة، واختبارات الأداء والاختراق.',
+    services: ['tenders'],
+    servicesListEn: ['Enterprise Systems & AI', '24 Months (2 Calendar Years)'],
+    servicesListAr: ['أنظمة المؤسسات والذكاء الاصطناعي', '24 شهراً (سنتان ميلاديتان)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-hrsd-performance-and-strategy-ai-operations.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Ministry of Human Resources and Social Development (HRSD)' },
+      { title: 'Contract duration', text: '24 Months (2 Calendar Years)' },
+      { title: 'Discipline', text: 'Enterprise Systems & AI' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'وزارة الموارد البشرية والتنمية الاجتماعية' },
+      { title: 'مدة العقد', text: '24 شهراً (سنتان ميلاديتان)' },
+      { title: 'المجال', text: 'أنظمة المؤسسات والذكاء الاصطناعي' }
+    ]
+  },
+  {
+    id: 'tender-12-gdnc-digital-transformation',
+    group: 'tenders',
+    nameEn: 'Digital Transformation Enablers & Enterprise Architecture (EA) — GDNC',
+    nameAr: 'تطوير وتشغيل ممكنات التحول الرقمي للمديرية العامة لمكافحة المخدرات',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Comprehensive three-year digital transformation advisory, deploying an Enterprise Architecture Office (TOGAF / ArchiMate), elevating Qiyas maturity score, and qualifying GDNC for ISO 38500 and ISO 20000 certifications.',
+    descriptionAr: 'رفع نضج التحول الرقمي تماشياً مع رؤية 2030 ومعايير (قياس) للحكومة الرقمية، وتحديث البنية المؤسسية، وتشغيل وتأهيل المديرية للحصول على شهادات الآيزو 38500 و 20000.',
+    services: ['tenders'],
+    servicesListEn: ['Specialized & Healthcare', '3 Consecutive Years'],
+    servicesListAr: ['التخصصية والرعاية الصحية', '3 سنوات (ثلاث سنوات متتالية)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-gdnc-digital-transformation-and-enterprise-architecture.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'General Directorate of Narcotics Control (GDNC)' },
+      { title: 'Contract duration', text: '3 Consecutive Years' },
+      { title: 'Discipline', text: 'Specialized & Healthcare' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'المديرية العامة لمكافحة المخدرات' },
+      { title: 'مدة العقد', text: '3 سنوات (ثلاث سنوات متتالية)' },
+      { title: 'المجال', text: 'التخصصية والرعاية الصحية' }
+    ]
+  },
+  {
+    id: 'tender-13-ncc-platforms',
+    group: 'tenders',
+    nameEn: 'Operations & Development of National Competitiveness Center Platforms',
+    nameAr: 'تشغيل وتطوير منصات المركز 2026م',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Turnkey development and operations for Saudi Arabia’s national public consultation ecosystem: Istitlaa platform, Mer’eyat feedback engine, external portal, and intranet, phasing out legacy SharePoint.',
+    descriptionAr: 'تطوير وتشغيل منصات رقمية تشمل: منصة استطلاع، منصة مرئيات، البوابة الخارجية، والبوابة الداخلية للموظفين، وتطبيقات الجوال، وتحديث التقنيات المنتهية دعمها مثل SharePoint.',
+    services: ['tenders'],
+    servicesListEn: ['Portals & Mobile Apps', '1 Year from Contract Signing'],
+    servicesListAr: ['البوابات وتطبيقات الجوال', 'سنة واحدة من تاريخ توقيع العقد'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-ncc-saudi-business-center-platforms-2026.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'National Competitiveness Center / Saudi Business Center' },
+      { title: 'Contract duration', text: '1 Year from Contract Signing' },
+      { title: 'Discipline', text: 'Portals & Mobile Apps' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'المركز الوطني للتنافسية (تيسير) / المركز السعودي للأعمال' },
+      { title: 'مدة العقد', text: 'سنة واحدة من تاريخ توقيع العقد' },
+      { title: 'المجال', text: 'البوابات وتطبيقات الجوال' }
+    ]
+  },
+  {
+    id: 'tender-14-ncnp-framework',
+    group: 'tenders',
+    nameEn: 'Framework Agreement for Technical Systems Support Services — NCNP',
+    nameAr: 'الاتفاقية الإطارية لتوفير خدمات الدعم للأنظمة التقنية',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Comprehensive framework agreement provisioning on-demand enterprise technical support for Oracle Cloud ERP, Umbraco CMS, Microsoft Dynamics 365 CRM, IBM webMethods, Esri ArcGIS, and IT infrastructure.',
+    descriptionAr: 'إبرام اتفاقية إطارية لتقديم الدعم الفني والصيانة لمجموعة متنوعة من الأنظمة المؤسسية (Oracle ERP, Umbraco, MS Dynamics CRM, Esri ArcGIS, ArcMate) ودعم خوادم وشبكات IT.',
+    services: ['tenders'],
+    servicesListEn: ['Managed Services & ITSM', 'Per Framework Agreement Work Orders'],
+    servicesListAr: ['الخدمات المدارة وإدارة الخدمات', 'بحسب أوامر الصرف المبنية على الاتفاقية الإطارية'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-ncnp-technical-systems-framework-agreement.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'National Center for Non-Profit Sector (NCNP)' },
+      { title: 'Contract duration', text: 'Per Framework Agreement Work Orders' },
+      { title: 'Discipline', text: 'Managed Services & ITSM' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'المركز الوطني لتنمية القطاع غير الربحي' },
+      { title: 'مدة العقد', text: 'بحسب أوامر الصرف المبنية على الاتفاقية الإطارية' },
+      { title: 'المجال', text: 'الخدمات المدارة وإدارة الخدمات' }
+    ]
+  },
+  {
+    id: 'tender-15-hrsd-portal-cloud',
+    group: 'tenders',
+    nameEn: 'Operations & Maintenance for Ministry of HRSD Official Portal',
+    nameAr: 'تشغيل بوابة وزارة الموارد البشرية والتنمية الاجتماعية',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'High-availability 24-month operation of HRSD’s flagship public portal on Saudi National Cloud, delivering cloud-native modernization, automated SEO indexing, interactive AI features, and WCAG accessibility.',
+    descriptionAr: 'تقديم خدمات التشغيل اليومي، الصيانة الوقائية، تطوير الخدمات الإلكترونية، تحسين تجربة المستفيد، وتطبيق معايير السحابة الأصلية والأمن السيبراني وبوابات الذكاء الاصطناعي.',
+    services: ['tenders'],
+    servicesListEn: ['Portals & Mobile Apps', '24 Months (2 Calendar Years)'],
+    servicesListAr: ['البوابات وتطبيقات الجوال', '24 شهراً (سنتان ميلاديتان)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-hrsd-portal-and-national-cloud-operations.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Ministry of Human Resources and Social Development (HRSD)' },
+      { title: 'Contract duration', text: '24 Months (2 Calendar Years)' },
+      { title: 'Discipline', text: 'Portals & Mobile Apps' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'وزارة الموارد البشرية والتنمية الاجتماعية' },
+      { title: 'مدة العقد', text: '24 شهراً (سنتان ميلاديتان)' },
+      { title: 'المجال', text: 'البوابات وتطبيقات الجوال' }
+    ]
+  },
+  {
+    id: 'tender-16-saso-taakad',
+    group: 'tenders',
+    nameEn: 'Operations, Maintenance & Enhancement for Taakad App — SASO',
+    nameAr: 'تشغيل وصيانة تطبيق الهواتف الذكية – تأكد',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'One-year operational and development contract for SASO’s flagship consumer verification app "Taakad", providing 2,112 support hours, 500 development hours, barcode scanning optimization, and security patching.',
+    descriptionAr: 'استمرار تشغيل تطبيق "تأكد" بكفاءة، فحص الرموز والباركود وعلامات الجودة، تحديث واجهات الاستخدام، معالجة الثغرات الأمنية، وتخصيص ساعات عمل تطويرية ودعم فني.',
+    services: ['tenders'],
+    servicesListEn: ['Portals & Mobile Apps', '12 Months'],
+    servicesListAr: ['البوابات وتطبيقات الجوال', '12 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-saso-taakad-mobile-app-operations-and-maintenance.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Saudi Standards, Metrology and Quality Organization (SASO)' },
+      { title: 'Contract duration', text: '12 Months' },
+      { title: 'Discipline', text: 'Portals & Mobile Apps' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'الهيئة السعودية للمواصفات والمقاييس والجودة (SASO)' },
+      { title: 'مدة العقد', text: '12 شهراً ميلادياً' },
+      { title: 'المجال', text: 'البوابات وتطبيقات الجوال' }
+    ]
+  },
+  {
+    id: 'tender-17-jda-geospatial',
+    group: 'tenders',
+    nameEn: 'Operations & Maintenance for Geospatial Database & GIS Portal — JDA',
+    nameAr: 'تشغيل وصيانة قاعدة البيانات والبوابة الجيومكانية',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Three-year enterprise management of Jeddah Development Authority’s spatial data infrastructure: Esri ArcGIS Enterprise, PostgreSQL/PostGIS spatial databases, WMS/WFS map services, and national geospatial standards.',
+    descriptionAr: 'إدارة وتشغيل وصيانة خوادم وقواعد البيانات الجيومكانية (ArcGIS Enterprise)، والبوابة الجيومكانية، وربطها مع الجهات الشريكة، وضمان أمن البيانات والالتزام بالمعايير الوطنية.',
+    services: ['tenders'],
+    servicesListEn: ['Specialized & Healthcare', '36 Months (3 Calendar Years)'],
+    servicesListAr: ['التخصصية والرعاية الصحية', '36 شهراً (3 سنوات ميلادية)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-jda-geospatial-database-and-gis-portal-operations.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Jeddah Development Authority (JDA)' },
+      { title: 'Contract duration', text: '36 Months (3 Calendar Years)' },
+      { title: 'Discipline', text: 'Specialized & Healthcare' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'هيئة تطوير محافظة جدة' },
+      { title: 'مدة العقد', text: '36 شهراً (3 سنوات ميلادية)' },
+      { title: 'المجال', text: 'التخصصية والرعاية الصحية' }
+    ]
+  },
+  {
+    id: 'tender-19-sdaia-mifon3',
+    group: 'tenders',
+    nameEn: 'Operations & Maintenance for MIFON Infrastructure — MIFON3 — SDAIA',
+    nameAr: 'تشغيل و صيانة البنية التحتية لشبكة MIFON - MIFON3',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'High-availability 36-month turnkey operations and tier-3 maintenance for Saudi Arabia’s national fiber optical backbone (MIFON), DWDM multiplexers, MPLS core, and Saudi Internet Exchange (SAIX), including 90 Cisco Man-Days and 3-year RIPE NCC renewal.',
+    descriptionAr: 'تقديم خدمات التشغيل والصيانة لشبكات DWDM ومقسم الإنترنت السعودي (SAIX) وشبكات MPLS، مع توفير خدمات استشارية ودعم احترافي لأجهزة Cisco لمدة 90 يوماً، وتجديد اشتراك منظمة RIPE لـ 3 سنوات.',
+    services: ['tenders'],
+    servicesListEn: ['Infrastructure & Networks', '36 Months'],
+    servicesListAr: ['البنية التحتية والشبكات', '36 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-sdaia-mifon-3-fiber-infrastructure-and-saix.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Saudi Data & AI Authority (SDAIA)' },
+      { title: 'Contract duration', text: '36 Months' },
+      { title: 'Discipline', text: 'Infrastructure & Networks' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)' },
+      { title: 'مدة العقد', text: '36 شهراً ميلادياً' },
+      { title: 'المجال', text: 'البنية التحتية والشبكات' }
+    ]
+  },
+  {
+    id: 'tender-20-ncpd-data-platform',
+    group: 'tenders',
+    nameEn: 'Managed Services for Data Management Office & Unified Data Platform — NCPD',
+    nameAr: 'الخدمات المدارة لمكتب ادارة البيانات وتطوير منصة بيانات المركز',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Turnkey Data Management Office (DMO) operations complying with NDMO standards, automated ingestion across 20+ government and international databases (FAO, ZATCA, etc.), and unified analytics dashboards hosted on Alibaba Cloud.',
+    descriptionAr: 'تطبيق معايير مكتب إدارة البيانات الوطنية (NDMO)، وبناء خطوط معالجة وتدفق البيانات (ETL)، وربط أكثر من 20 قاعدة بيانات داخلية وجهات خارجية، وتطوير منصة موحدة للبيانات مستضافة على سحابة علي بابا.',
+    services: ['tenders'],
+    servicesListEn: ['Enterprise Systems & AI', '24 Months'],
+    servicesListAr: ['أنظمة المؤسسات والذكاء الاصطناعي', '24 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-ncpd-data-management-and-alibaba-cloud-platform.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'National Center for Palms and Dates (NCPD)' },
+      { title: 'Contract duration', text: '24 Months' },
+      { title: 'Discipline', text: 'Enterprise Systems & AI' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'المركز الوطني للنخيل والتمور' },
+      { title: 'مدة العقد', text: '24 شهراً ميلادياً' },
+      { title: 'المجال', text: 'أنظمة المؤسسات والذكاء الاصطناعي' }
+    ]
+  },
+  {
+    id: 'tender-21-moe-epm',
+    group: 'tenders',
+    nameEn: 'Enterprise Project Management (EPM) System Upgrade — Ministry of Energy',
+    nameAr: 'ترقية وتحسين نظام إدارة المشاريع المؤسسية',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Comprehensive 43-month modernization of the Ministry of Energy’s EPM and Strategic Execution suites: Phase 1 (4 mos) Current/Future architecture; Phase 2 (9 mos) Turnkey deployment, customization, and data migration; Phase 3 (30 mos) On-site support and maintenance.',
+    descriptionAr: 'ترقية وتطوير نظام إدارة المشاريع الرقمية لمواكبة حجم مشاريع قطاعات الطاقة، ويشمل تحليل الوضع الراهن وتصميم المستقبلي، وتوريد وتركيب وتهيئة نظام المشاريع ونظام الاستراتيجية، وترحيل بيانات الأنظمة السابقة والدعم الميداني.',
+    services: ['tenders'],
+    servicesListEn: ['Enterprise Systems & AI', '43 Months'],
+    servicesListAr: ['أنظمة المؤسسات والذكاء الاصطناعي', '43 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-ministry-of-energy-epm-system-upgrade.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Ministry of Energy' },
+      { title: 'Contract duration', text: '43 Months' },
+      { title: 'Discipline', text: 'Enterprise Systems & AI' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'وزارة الطاقة' },
+      { title: 'مدة العقد', text: '43 شهراً ميلادياً' },
+      { title: 'المجال', text: 'أنظمة المؤسسات والذكاء الاصطناعي' }
+    ]
+  },
+  {
+    id: 'tender-22-ncec-it-maintenance',
+    group: 'tenders',
+    nameEn: 'Comprehensive IT Systems, Enterprise Architecture & Cloud Operations — NCEC',
+    nameAr: 'صيانة وتشغيل أنظمة تقنية المعلومات',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Three-year turnkey IT managed services covering 11 critical service packages: program management, 4 EA service lines, data analytics, endpoint maintenance, digital service quality, cloud administration, and E-Business suites across 7 Saudi regions with a mandatory 68% local content requirement.',
+    descriptionAr: 'تشغيل وصيانة وتطوير كافة بيئات تقنية المعلومات بالمركز الوطني، بما يشمل البنية المؤسسية (EA)، التطبيقات، المنصات الرقمية، قواعد البيانات، البنية التحتية، الأجهزة الطرفية، وإدارة السحابة مع نسبة محتوى محلي 68%.',
+    services: ['tenders'],
+    servicesListEn: ['Managed Services & ITSM', '36 Months'],
+    servicesListAr: ['الخدمات المدارة وإدارة الخدمات', '36 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-ncec-environmental-compliance-it-systems-maintenance.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'National Center for Environmental Compliance (NCEC)' },
+      { title: 'Contract duration', text: '36 Months' },
+      { title: 'Discipline', text: 'Managed Services & ITSM' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'المركز الوطني للرقابة على الالتزام البيئي' },
+      { title: 'مدة العقد', text: '36 شهراً ميلادياً' },
+      { title: 'المجال', text: 'الخدمات المدارة وإدارة الخدمات' }
+    ]
+  },
+  {
+    id: 'tender-23-hrsd-employee-app',
+    group: 'tenders',
+    nameEn: 'Operations & Enhancement for Unified Government Employee Mobile App & AI — HRSD',
+    nameAr: 'تشغيل وصيانة تطبيق الموظف الموحد',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Fifteen-month high-velocity operations and digital product evolution for Saudi Arabia’s Unified Government Employee App, featuring end-to-end automated UI testing, AI-powered employee services, API gateway integration, and 15% local content.',
+    descriptionAr: 'صيانة وتشغيل تطبيق الموظف، تقديم تصاميم واجهات وتجربة المستخدم (UI/UX)، أتمتة الاختبارات، دمج واستحداث حالات استخدام الذكاء الاصطناعي، تكامل واجهات التطبيقات (APIs)، والدعم الفني المستمر.',
+    services: ['tenders'],
+    servicesListEn: ['Portals & Mobile Apps', '15 Months'],
+    servicesListAr: ['البوابات وتطبيقات الجوال', '15 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-hrsd-unified-government-employee-app-and-ai.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Ministry of Human Resources and Social Development (HRSD)' },
+      { title: 'Contract duration', text: '15 Months' },
+      { title: 'Discipline', text: 'Portals & Mobile Apps' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'وزارة الموارد البشرية والتنمية الاجتماعية' },
+      { title: 'مدة العقد', text: '15 شهراً ميلادياً' },
+      { title: 'المجال', text: 'البوابات وتطبيقات الجوال' }
+    ]
+  },
+  {
+    id: 'tender-24-livestock-it-managed-services',
+    group: 'tenders',
+    nameEn: 'Managed IT Services, Infrastructure & ERP Operations — Livestock Program',
+    nameAr: 'خدمات مدارة لتقنية المعلومات',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Three-year end-to-end managed IT services delivering 6 annual packages: networks/firewalls, Linux/Windows virtualization, multi-engine databases (Oracle/SQL/Postgres), tier-1/2 Helpdesk, government ERP support, and application lifecycle maintenance.',
+    descriptionAr: 'تشغيل وإدارة ومراقبة المنظومة التقنية للبرنامج بالكامل، بما يشمل الشبكات وجدران الحماية، الخوادم والأنظمة الافتراضية، قواعد البيانات، الدعم الفني (Helpdesk)، أنظمة الموارد الحكومية (ERP)، وصيانة التطبيقات.',
+    services: ['tenders'],
+    servicesListEn: ['Managed Services & ITSM', '36 Months'],
+    servicesListAr: ['الخدمات المدارة وإدارة الخدمات', '36 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-livestock-fisheries-managed-it-services.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'National Fisheries and Livestock Development Program' },
+      { title: 'Contract duration', text: '36 Months' },
+      { title: 'Discipline', text: 'Managed Services & ITSM' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'البرنامج الوطني لتطوير قطاع الثروة الحيوانية والسمكية' },
+      { title: 'مدة العقد', text: '36 شهراً ميلادياً' },
+      { title: 'المجال', text: 'الخدمات المدارة وإدارة الخدمات' }
+    ]
+  },
+  {
+    id: 'tender-25-sfes-wireless-p25',
+    group: 'tenders',
+    nameEn: 'Operations, Maintenance & Programming for APCO P25 Wireless & Solar Systems — SFES',
+    nameAr: 'صيانة وتشغيل وبرمجة شبكة الاتصالات اللاسلكية قصيرة المدى',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Thirty-seven month mission-critical maintenance and programming for APCO P25 tactical digital radio networks across vast remote national reserves (King Salman, Imam Turki, Shar’aan), servicing base stations, vehicle/handheld radios, off-grid solar arrays, and spare parts supply.',
+    descriptionAr: 'تقديم خدمات الصيانة الوقائية والطارئة والتصحيحية لكافة أنظمة الاتصالات اللاسلكية (APCO P25) بمحمية الملك سلمان، ومحمية الإمام تركي، ومحمية شرعان، وصيانة محطات الطاقة الشمسية بالمواقع النائية، وتأمين قطع الغيار الأصلية وتدريب 15 منسوباً سنوياً.',
+    services: ['tenders'],
+    servicesListEn: ['Infrastructure & Networks', '37 Months'],
+    servicesListAr: ['البنية التحتية والشبكات', '37 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-sfes-apco-p25-wireless-network-and-solar-power-maintenance.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Special Forces for Environmental Security (SFES)' },
+      { title: 'Contract duration', text: '37 Months' },
+      { title: 'Discipline', text: 'Infrastructure & Networks' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'القوات الخاصة للأمن البيئي' },
+      { title: 'مدة العقد', text: '37 شهراً ميلادياً' },
+      { title: 'المجال', text: 'البنية التحتية والشبكات' }
+    ]
+  },
+  {
+    id: 'tender-26-sfes-cctv',
+    group: 'tenders',
+    nameEn: 'Maintenance & Operations for Security CCTV Surveillance Systems — SFES',
+    nameAr: 'الصيانة لأنظمة كاميرات المراقبة التلفزيونية للمواقع التابعة للقوات الخاصة للأمن البيئي',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Three-year military-grade maintenance for over 1,220 enterprise security cameras across 10 national operational sectors: 610 outdoor rugged PTZ/bullet cameras, 610 indoor dome cameras, 20 NVR recording servers, 100 industrial network switches, 50 UPS battery units, and 250 periodic maintenance cycles.',
+    descriptionAr: 'تعاقد شامل لصيانة شبكة كاميرات المراقبة التلفزيونية (CCTV) وغرف المراقبة في 10 مناطق ومحميات بالمملكة، وتأمين قطع الغيار والصيانة الوقائية والتصحيحية والاستجابة للأعطال الحرجة لضمان التغطية والمراقبة الأمنية المستمرة.',
+    services: ['tenders'],
+    servicesListEn: ['Cybersecurity & SOC', '36 Months'],
+    servicesListAr: ['الأمن السيبراني ومركز العمليات', '36 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-sfes-security-cctv-surveillance-maintenance.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Special Forces for Environmental Security (SFES)' },
+      { title: 'Contract duration', text: '36 Months' },
+      { title: 'Discipline', text: 'Cybersecurity & SOC' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'القوات الخاصة للأمن البيئي' },
+      { title: 'مدة العقد', text: '36 شهراً ميلادياً' },
+      { title: 'المجال', text: 'الأمن السيبراني ومركز العمليات' }
+    ]
+  },
+  {
+    id: 'tender-27-kku-itsm-itil4',
+    group: 'tenders',
+    nameEn: 'IT Service Management (ITSM) System Implementation under ITIL 4 — King Khalid University',
+    nameAr: 'مشروع انظمة ادارة خدمات تقنية المعلومات بجامعة الملك خالد',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Turnkey institutional rollout of ITIL 4 aligned ITSM suite for King Khalid University: building 150 IT service catalog items, 30 executive dashboards, CMDB asset dependency mapping, network telemetry, and Application Performance Monitoring (APM) on-premises.',
+    descriptionAr: 'توحيد قنوات الدعم الفني وإدارة الحوادث والتغييرات والأصول البرمجية والعتادية بجامعة الملك خالد، من خلال منصة متكاملة تدعم اللغتين وتتضمن محرك سير العمل (Workflow)، وإدارة التكوين (CMDB)، ومراقبة الشبكة، ومراقبة أداء التطبيقات (APM) On-Premise.',
+    services: ['tenders'],
+    servicesListEn: ['Managed Services & ITSM', '24 Months'],
+    servicesListAr: ['الخدمات المدارة وإدارة الخدمات', '24 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-king-khalid-university-itsm-itil4-system.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'King Khalid University (KKU)' },
+      { title: 'Contract duration', text: '24 Months' },
+      { title: 'Discipline', text: 'Managed Services & ITSM' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'جامعة الملك خالد' },
+      { title: 'مدة العقد', text: '24 شهراً ميلادياً' },
+      { title: 'المجال', text: 'الخدمات المدارة وإدارة الخدمات' }
+    ]
+  },
+  {
+    id: 'tender-28-swa-digital-channels',
+    group: 'tenders',
+    nameEn: 'Operations & Management for Digital Communication Channels — SWA',
+    nameAr: 'دعم قنوات التواصل الرقمي',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Twenty-four month managed digital operations across SWA public channels (Platform X, email, support portals), delivering 24/7 incident response, complaint lifecycle telemetry, unified knowledge base authoring, digital media sentiment analytics, and digital crisis mitigation protocols.',
+    descriptionAr: 'تعزيز تجربة المستفيدين ورفع كفاءة الاستجابة من خلال فريق متخصص لإدارة وتشغيل قنوات التواصل الرقمي (بما فيها منصة X والبريد الإلكتروني)، ورصد وتحليل التفاعلات والشكاوى، وبناء قواعد معرفية موحدة وإعداد تقارير دورية ورصد الأزمات الإعلامية الرقمية.',
+    services: ['tenders'],
+    servicesListEn: ['Portals & Mobile Apps', '24 Months'],
+    servicesListAr: ['البوابات وتطبيقات الجوال', '24 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-swa-digital-communication-channels-support.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Saudi Water Authority (SWA)' },
+      { title: 'Contract duration', text: '24 Months' },
+      { title: 'Discipline', text: 'Portals & Mobile Apps' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'الهيئة السعودية للمياه' },
+      { title: 'مدة العقد', text: '24 شهراً ميلادياً' },
+      { title: 'المجال', text: 'البوابات وتطبيقات الجوال' }
+    ]
+  },
+  {
+    id: 'tender-29-bisha-soc-mdr',
+    group: 'tenders',
+    nameEn: 'Managed SOC & MDR Cybersecurity Operations — University of Bisha',
+    nameAr: 'الخدمات المدارة لمركز عمليات الأمن السيبراني بجامعة بيشة',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Thirty-six month tier-1 managed cybersecurity operation for University of Bisha: round-the-clock 24/7/365 SOC monitoring, MDR threat hunting, cloud SIEM licensing, 100 on-demand Digital Forensics & Incident Response (DFIR) hours, 3 full-time resident Saudi cybersecurity specialists, and annual cyber drill simulations.',
+    descriptionAr: 'التعاقد مع مزود خدمة مرخص بالمستوى الأول من الهيئة الوطنية للأمن السيبراني (NCA) لتقديم خدمات المراقبة المستمرة (24x7x365)، وإدارة منصة SIEM، والكشف عن التهديدات والتحقيق الجنائي الرقمي، وتوفير كوادر وطنية مقيمة، وتنفيذ تمارين المحاكاة السيبرانية.',
+    services: ['tenders'],
+    servicesListEn: ['Cybersecurity & SOC', '36 Months'],
+    servicesListAr: ['الأمن السيبراني ومركز العمليات', '36 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-university-of-bisha-managed-soc-and-mdr.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'University of Bisha' },
+      { title: 'Contract duration', text: '36 Months' },
+      { title: 'Discipline', text: 'Cybersecurity & SOC' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'جامعة بيشة' },
+      { title: 'مدة العقد', text: '36 شهراً ميلادياً' },
+      { title: 'المجال', text: 'الأمن السيبراني ومركز العمليات' }
+    ]
+  },
+  {
+    id: 'tender-30-eastern-province-development-portals',
+    group: 'tenders',
+    nameEn: 'Modernization, Development & Operations for Eastern Province Development Authority Portals',
+    nameAr: 'تحسين وتطوير وتشغيل المواقع الرقمية لهيئة تطوير المنطقة الشرقية',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Turnkey headless web architecture for Eastern Province Development Authority: redesigning official portal and "Visit Eastern Province" destination gateway, crafting 30 bespoke Next.js WCAG-compliant templates, decoupled Strapi CMS, Deem Government Cloud hosting, and Microsoft Entra ID SSO integration.',
+    descriptionAr: 'تحسين وتطوير وتشغيل الموقع الرسمي وموقع "زيارة الشرقية"، وفق متطلبات هيئة الحكومة الرقمية والهيئة الوطنية للأمن السيبراني، بما يشمل بناء القوالب باستخدام Next.js ونظام Strapi CMS، والاستضافة على سحابة ديم، والربط مع Microsoft Entra ID.',
+    services: ['tenders'],
+    servicesListEn: ['Portals & Mobile Apps', '12 Months'],
+    servicesListAr: ['البوابات وتطبيقات الجوال', '12 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-eastern-province-development-authority-digital-portals.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Eastern Province Development Authority (EPDA)' },
+      { title: 'Contract duration', text: '12 Months' },
+      { title: 'Discipline', text: 'Portals & Mobile Apps' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'هيئة تطوير المنطقة الشرقية' },
+      { title: 'مدة العقد', text: '12 شهراً ميلادياً' },
+      { title: 'المجال', text: 'البوابات وتطبيقات الجوال' }
+    ]
+  },
+  {
+    id: 'tender-31-jda-it-audit',
+    group: 'tenders',
+    nameEn: 'IT Infrastructure, Systems & Personnel Comprehensive Assessment Audit — JDA',
+    nameAr: 'فحص وتقييم أنشطة تقنية المعلومات',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Four-month independent strategic advisory audit for Jeddah Development Authority: inspecting current servers, network topologies, software applications, and cybersecurity controls, auditing technical staff competencies, formulating a 3-year digital transformation roadmap, and conducting knowledge transfer for 3 authority engineers.',
+    descriptionAr: 'الاستعانة بجهة استشارية محايدة لفحص وتقييم الوضع الراهن للبنية التحتية لتكنولوجيا المعلومات والأنظمة والتطبيقات والشبكات وأمن المعلومات، وتقييم كفاءة موظفي التقنية، وحصر المتطلبات المستقبلية للهيئة، ووضع خارطة طريق تنفيذية وجدول زمني للتحول وسجل المخاطر.',
+    services: ['tenders'],
+    servicesListEn: ['Specialized & Healthcare', '4 Months'],
+    servicesListAr: ['التخصصية والرعاية الصحية', '4 أشهر ميلادية'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-jda-it-infrastructure-and-personnel-assessment-audit.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Jeddah Development Authority (JDA)' },
+      { title: 'Contract duration', text: '4 Months' },
+      { title: 'Discipline', text: 'Specialized & Healthcare' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'هيئة تطوير محافظة جدة' },
+      { title: 'مدة العقد', text: '4 أشهر ميلادية' },
+      { title: 'المجال', text: 'التخصصية والرعاية الصحية' }
+    ]
+  },
+  {
+    id: 'tender-32-hajj-strategy-tasks-pmo',
+    group: 'tenders',
+    nameEn: 'Development, Operations & Support for Strategy & Task/Project Management — Ministry of Hajj',
+    nameAr: 'مشروع تطوير وتشغيل ودعم نظامي الاستراتيجية إدارة المهام والمشاريع',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Three-year enterprise software operations and enhancement for the Ministry of Hajj and Umrah: tailoring strategy execution systems, designing 17 interactive executive dashboards, 11 real-time reports, process re-engineering, and knowledge transfer for ministry PMO teams managing global pilgrimage logistics.',
+    descriptionAr: 'تطوير وتشغيل نظامي إدارة الاستراتيجية وإدارة المهام والمشاريع، بما يضمن تكامل مؤشرات الأداء والأهداف التشغيلية لمواسم الحج والعمرة، وتصميم 17 لوحة معلومات تفاعلية و11 تقريراً تفاعلياً، وهندسة الإجراءات وتقديم التدريب ونقل المعرفة.',
+    services: ['tenders'],
+    servicesListEn: ['Enterprise Systems & AI', '36 Months'],
+    servicesListAr: ['أنظمة المؤسسات والذكاء الاصطناعي', '36 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-ministry-of-hajj-strategy-tasks-and-pmo-systems.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Ministry of Hajj and Umrah' },
+      { title: 'Contract duration', text: '36 Months' },
+      { title: 'Discipline', text: 'Enterprise Systems & AI' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'وزارة الحج والعمرة' },
+      { title: 'مدة العقد', text: '36 شهراً ميلادياً' },
+      { title: 'المجال', text: 'أنظمة المؤسسات والذكاء الاصطناعي' }
+    ]
+  },
+  {
+    id: 'tender-33-sfes-integrated-operations-platform',
+    group: 'tenders',
+    nameEn: 'Integrated Digital Platform for Services & Operations Management — SFES',
+    nameAr: 'المنصة الرقمية المتكاملة لإدارة الخدمات والعمليات بالقوات',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Flagship defense software contract combining strategic consulting with unlimited enterprise licensing across 5 core platforms: Case Management, Strategy Execution, Task Orchestration, Military Meetings, and Competency/Training Systems, supplemented by 24 months of on-site operations and 36 months of warranty support.',
+    descriptionAr: 'إنشاء منصة رقمية متكاملة لربط إدارة العمليات والخدمات بالقوات، تشمل تقييم الوضع الراهن وإعداد خارطة طريق التحول الرقمي، وتوريد وتركيب تراخيص غير محدودة لخمسة أنظمة إدارية وتشغيلية، بالإضافة إلى خدمات التشغيل الميداني، الصيانة، الدعم الفني، وتدريب 25 مقعداً.',
+    services: ['tenders'],
+    servicesListEn: ['Enterprise Systems & AI', '24 Months (Dev & Ops) + 36 Months (Maintenance & Support)'],
+    servicesListAr: ['أنظمة المؤسسات والذكاء الاصطناعي', '24 شهراً (تشغيل وتطوير) و 36 شهراً (صيانة ودعم)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-sfes-integrated-digital-platform-and-unlimited-licenses.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Special Forces for Environmental Security (SFES)' },
+      { title: 'Contract duration', text: '24 Months (Dev & Ops) + 36 Months (Maintenance & Support)' },
+      { title: 'Discipline', text: 'Enterprise Systems & AI' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'القوات الخاصة للأمن البيئي' },
+      { title: 'مدة العقد', text: '24 شهراً (تشغيل وتطوير) و 36 شهراً (صيانة ودعم)' },
+      { title: 'المجال', text: 'أنظمة المؤسسات والذكاء الاصطناعي' }
+    ]
+  },
+  {
+    id: 'tender-34-redf-portals-mobile',
+    group: 'tenders',
+    nameEn: 'Development & Maintenance for Portals & Mobile Apps — Real Estate Development Fund',
+    nameAr: 'مشروع صيانة وتطوير البوابات الإلكترونية وتطبيقات الجوال',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Twenty-four month resident software engineering operation for REDF: maintaining public lending portals, staff intranets, and mobile apps (iOS/Android), conducting continuous stress and integration testing, patching vulnerabilities, and deploying full-time on-site engineers in Riyadh.',
+    descriptionAr: 'تطوير وصيانة البوابات الإلكترونية (الداخلية والخارجية) وتطبيقات الجوال، وتحسين تجربة المستخدم وأداء الأنظمة، وتطبيق معايير الأمن السيبراني، مع إجراء اختبارات الجودة المتقدمة (Stress, Usability, Integration, Acceptance Testing) والدعم بمقر الصندوق.',
+    services: ['tenders'],
+    servicesListEn: ['Portals & Mobile Apps', '24 Months (2 Calendar Years)'],
+    servicesListAr: ['البوابات وتطبيقات الجوال', '24 شهراً ميلادياً (سنتان)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-redf-portals-and-mobile-apps-development-maintenance.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Real Estate Development Fund (REDF)' },
+      { title: 'Contract duration', text: '24 Months (2 Calendar Years)' },
+      { title: 'Discipline', text: 'Portals & Mobile Apps' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'صندوق التنمية العقارية' },
+      { title: 'مدة العقد', text: '24 شهراً ميلادياً (سنتان)' },
+      { title: 'المجال', text: 'البوابات وتطبيقات الجوال' }
+    ]
+  },
+  {
+    id: 'tender-35-sng-admission-systems',
+    group: 'tenders',
+    nameEn: 'Technical Support & Operations for Admission & Registration Systems — Ministry of National Guard',
+    nameAr: 'دعم وتشغيل انظمة القبول والتسجيل بوازرة الحرس الوطني لمدة 24 شهراً ميلادياً',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Twenty-four month mission-critical full-stack engineering and operations for the Ministry of National Guard: supporting King Khalid Military College admission, central recruitment committees, and employment portals utilizing Angular, .NET Core, and Microsoft SQL Server with strict military-grade cybersecurity protocols.',
+    descriptionAr: 'تقديم خدمات الدعم الفني والتشغيل والتطوير المستمر لأنظمة القبول والتسجيل بكلية الملك خالد العسكرية ولجنة القبول والتسجيل ومنصة التوظيف، عبر فريق تقني متمكن في الواجهات الأمامية (Angular) والأنظمة الخلفية (.NET Core) وقواعد البيانات لضمان الجاهزية خلال مواسم القبول.',
+    services: ['tenders'],
+    servicesListEn: ['Enterprise Systems & AI', '24 Months'],
+    servicesListAr: ['أنظمة المؤسسات والذكاء الاصطناعي', '24 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-saudi-national-guard-admission-and-registration-systems.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Ministry of National Guard (MNG)' },
+      { title: 'Contract duration', text: '24 Months' },
+      { title: 'Discipline', text: 'Enterprise Systems & AI' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'وزارة الحرس الوطني' },
+      { title: 'مدة العقد', text: '24 شهراً ميلادياً' },
+      { title: 'المجال', text: 'أنظمة المؤسسات والذكاء الاصطناعي' }
+    ]
   }
 ];
 
@@ -946,6 +2131,7 @@ const AR_PORTFOLIO_PROJECTS = [
 const EN_PORTFOLIO_PROJECTS = [
   {
     id: 'bahrain-finder',
+    group: 'software',
     nameEn: 'Bahrain Finder',
     domain: 'bahrainfinder.bh',
     country: 'bh',
@@ -965,6 +2151,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'bscenter',
+    group: 'websites',
     nameEn: 'Balanced Scorecard Center',
     domain: 'bscenter.org/ar',
     country: 'sa',
@@ -984,6 +2171,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'equalite-foods',
+    group: 'websites',
     nameEn: 'Equalite Foods',
     domain: 'equalitefoods.com',
     country: 'in',
@@ -1003,6 +2191,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'dost-ziraat',
+    group: 'software',
     nameEn: 'Dost Ziraat',
     domain: 'dostziraat.com',
     country: 'tr',
@@ -1022,6 +2211,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'sumi-limited',
+    group: 'websites',
     nameEn: 'SUMI LIMITED',
     domain: 'sumi.fillinglife.co/en/',
     country: 'jp',
@@ -1041,6 +2231,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'mbm-brillen',
+    group: 'websites',
     nameEn: 'MBM Brillen',
     domain: 'mbm-brillen.de',
     country: 'de',
@@ -1060,6 +2251,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'gadget-bd',
+    group: 'websites',
     nameEn: 'Gadget BD',
     domain: 'gadgetbd.com',
     country: 'bd',
@@ -1079,6 +2271,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'crown-turf',
+    group: 'websites',
     nameEn: 'Crown Turf',
     domain: 'crownturf.ca',
     country: 'ca',
@@ -1098,6 +2291,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'neuroglow',
+    group: 'websites',
     nameEn: 'NEUROGLOW',
     domain: 'neuroglow.com',
     country: 'us',
@@ -1117,6 +2311,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'absher-bh',
+    group: 'software',
     nameEn: 'Absher',
     domain: 'absherbh.com',
     country: 'bh',
@@ -1136,6 +2331,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'osma-cosmetics',
+    group: 'websites',
     nameEn: 'Osma Cosmetics',
     domain: 'osmacosmetics.com',
     country: 'ae',
@@ -1155,6 +2351,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'national-food-industries',
+    group: 'software',
     nameEn: 'National Food Industries',
     domain: 'nfidubai.com',
     country: 'ae',
@@ -1174,6 +2371,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'apex-scaffolding',
+    group: 'software',
     nameEn: 'Apex Scaffolding',
     domain: 'apexscaffoldinguae.com',
     country: 'ae',
@@ -1193,6 +2391,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'apex-power',
+    group: 'software',
     nameEn: 'Apex Power Concepts',
     domain: 'apexpowerconcepts.com',
     country: 'ae',
@@ -1212,6 +2411,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'ruifier',
+    group: 'websites',
     nameEn: 'Ruifier',
     domain: 'ruifier.com',
     country: 'gb',
@@ -1231,6 +2431,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'hidn-ander',
+    group: 'websites',
     nameEn: 'Hidn-Ander',
     domain: 'hidnander.com',
     country: 'eu',
@@ -1250,6 +2451,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'hijab-hive',
+    group: 'websites',
     nameEn: 'Hijab Hive',
     domain: 'hijabhive.com',
     country: 'gb',
@@ -1269,6 +2471,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'miss-spa',
+    group: 'websites',
     nameEn: 'Miss Spa',
     domain: 'miss-spa.com',
     country: 'us',
@@ -1288,6 +2491,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'lovinah',
+    group: 'websites',
     nameEn: 'Lovinah',
     domain: 'lovinah.com',
     country: 'us',
@@ -1307,6 +2511,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'sport-uniform',
+    group: 'websites',
     nameEn: 'Sport Uniform',
     domain: 'sportuniform.com',
     country: 'us',
@@ -1326,6 +2531,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'cool-edu',
+    group: 'software',
     nameEn: 'Cool Edu',
     domain: 'classes5.cooledu.info',
     country: 'eg',
@@ -1345,6 +2551,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'tech-group',
+    group: 'software',
     nameEn: 'Tech Group',
     domain: 'techgroup.co',
     country: 'us',
@@ -1364,6 +2571,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'green-farm',
+    group: 'software',
     nameEn: 'Green Farm',
     domain: 'greenfarm.org',
     country: 'ca',
@@ -1383,6 +2591,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'digital-marketing-pro',
+    group: 'software',
     nameEn: 'Digital Marketing Pro',
     domain: 'dmpro.net',
     country: 'ae',
@@ -1402,6 +2611,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'fitness-world',
+    group: 'software',
     nameEn: 'Fitness World',
     domain: 'fitnessworld.com',
     country: 'us',
@@ -1421,6 +2631,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'bayt-al-saha',
+    group: 'websites',
     nameEn: 'Bayt Al-Saha Medical Healthcare Center',
     domain: 'baytalsaha.com',
     country: 'sa',
@@ -1440,6 +2651,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'safwan-clinic',
+    group: 'websites',
     nameEn: 'Safwan Specialized Medical Clinic',
     domain: 'safwanclinic.com',
     country: 'sa',
@@ -1459,6 +2671,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'dakhil-contracting',
+    group: 'websites',
     nameEn: 'Dakhil General Contracting Company',
     domain: 'dakhilcontracting.com',
     country: 'sa',
@@ -1478,6 +2691,7 @@ const EN_PORTFOLIO_PROJECTS = [
   },
   {
     id: 'dr-amr-saeed',
+    group: 'websites',
     nameEn: 'Dr. Amr Saeed Consultant Center',
     domain: 'dramrsaeed.com',
     country: 'eg',
@@ -1494,32 +2708,1178 @@ const EN_PORTFOLIO_PROJECTS = [
       { title: 'GCC Patient Concierge', text: 'Dedicated inbound channels for international patients visiting Cairo.' },
       { title: 'Medical Authority SEO', text: 'Top rankings for specialized medical search queries.' }
     ]
+  },
+  {
+    id: 'tender-01-khabeer',
+    group: 'tenders',
+    nameEn: 'Technical Support Renewal for Khabeer System',
+    nameAr: 'تجديد الدعم الفني لنظام خبير',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Provision of Tier 1 & Tier 2 technical support, operational maintenance, and updates for the Khabeer legal workflow system, including renewal of specialized optical and scanning licenses.',
+    descriptionAr: 'تقديم خدمات الدعم الفني والصيانة والتحديث لنظام سير المعاملات والإجراءات (نظام خبير)، مع توفير فريق دعم من الدرجة الأولى والثانية وتجديد الرخص البرمجية الخارجية.',
+    services: ['tenders'],
+    servicesListEn: ['Enterprise Systems & AI', '12 Months (1 Year)'],
+    servicesListAr: ['أنظمة المؤسسات والذكاء الاصطناعي', 'سنة ميلادية واحدة (12 شهراً)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-khabeer-system-support-council-of-ministers.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Bureau of Experts at the Council of Ministers' },
+      { title: 'Contract duration', text: '12 Months (1 Year)' },
+      { title: 'Discipline', text: 'Enterprise Systems & AI' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'هيئة الخبراء بمجلس الوزراء' },
+      { title: 'مدة العقد', text: 'سنة ميلادية واحدة (12 شهراً)' },
+      { title: 'المجال', text: 'أنظمة المؤسسات والذكاء الاصطناعي' }
+    ]
+  },
+  {
+    id: 'tender-02-jcsa',
+    group: 'tenders',
+    nameEn: 'Jockey Club of Saudi Arabia (JCSA) Official Portal',
+    nameAr: 'الموقع الإلكتروني لنادي سباقات الخيل',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Contracting an expert technology firm to deliver continuous web portal development, UX enhancements, dynamic race timing integration, and multi-device digital services.',
+    descriptionAr: 'التعاقد مع وكالة/شركة لتقديم الدعم المستمر، تحسين تجربة المستخدم، ربط وتكامل نتائج السباقات، وتطوير خصائص البوابة والأجهزة الذكية وربطها بقواعد بيانات الخيل العالمية.',
+    services: ['tenders'],
+    servicesListEn: ['Portals & Mobile Apps', '12 Months'],
+    servicesListAr: ['البوابات وتطبيقات الجوال', '12 شهراً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-jcsa-racing-club-official-portal.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Jockey Club of Saudi Arabia' },
+      { title: 'Contract duration', text: '12 Months' },
+      { title: 'Discipline', text: 'Portals & Mobile Apps' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'نادي سباقات الخيل (JCSA)' },
+      { title: 'مدة العقد', text: '12 شهراً' },
+      { title: 'المجال', text: 'البوابات وتطبيقات الجوال' }
+    ]
+  },
+  {
+    id: 'tender-03-rcjy-hospital',
+    group: 'tenders',
+    nameEn: 'Wateen Hospital Information System (BESTCare 2.A) Support — Yanbu',
+    nameAr: 'دعم وضمان وصيانة نظام معلومات المستشفى - وتين الطبي – ينبع',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Provision of corrective, preventative maintenance, continuous enhancements, and medical staff training for the BESTCare 2.A Hospital Information System at RCJY Yanbu Hospital.',
+    descriptionAr: 'تقديم خدمات الصيانة الوقائية والتصحيحية وضمان عمل النظام الصحي وتطويره وتدريب الكوادر بمستشفى الهيئة بينبع وعياداتها التابعة وفق المعايير الطبية المعتمدة.',
+    services: ['tenders'],
+    servicesListEn: ['Specialized & Healthcare', '12 Months (1 Calendar Year)'],
+    servicesListAr: ['التخصصية والرعاية الصحية', 'عام ميلادي واحد (12 شهراً)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-wateen-his-system-support-rcjy-yanbu.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Royal Commission for Jubail and Yanbu (RCJY)' },
+      { title: 'Contract duration', text: '12 Months (1 Calendar Year)' },
+      { title: 'Discipline', text: 'Specialized & Healthcare' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'الهيئة الملكية للجبيل وينبع' },
+      { title: 'مدة العقد', text: 'عام ميلادي واحد (12 شهراً)' },
+      { title: 'المجال', text: 'التخصصية والرعاية الصحية' }
+    ]
+  },
+  {
+    id: 'tender-04-jouf-university',
+    group: 'tenders',
+    nameEn: 'Maintenance & Development of Electronic Transactions & Portal System',
+    nameAr: 'مشروع صيانة أنظمة التعاملات الإلكترونية والبوابة الإلكترونية',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Turnkey operational maintenance, mobile app engineering (iOS/Android), database migration from PostgreSQL to SQL Server, and AI conversational bot integration for Jouf University.',
+    descriptionAr: 'تقديم خدمات الصيانة الوقائية والتصحيحية، وتطوير تطبيقات الهواتف الذكية، وترحيل قواعد بيانات المعاملات، ودمج أدوات الذكاء الاصطناعي التفاعلية والبوابة الرقمية.',
+    services: ['tenders'],
+    servicesListEn: ['Enterprise Systems & AI', '36 Months (3 Years)'],
+    servicesListAr: ['أنظمة المؤسسات والذكاء الاصطناعي', '36 شهراً (3 سنوات)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-jouf-university-electronic-transactions-and-portal.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Jouf University' },
+      { title: 'Contract duration', text: '36 Months (3 Years)' },
+      { title: 'Discipline', text: 'Enterprise Systems & AI' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'جامعة الجوف' },
+      { title: 'مدة العقد', text: '36 شهراً (3 سنوات)' },
+      { title: 'المجال', text: 'أنظمة المؤسسات والذكاء الاصطناعي' }
+    ]
+  },
+  {
+    id: 'tender-05-sdaia-identity',
+    group: 'tenders',
+    nameEn: 'Operations & Maintenance of Digital Identity and Authentication — Phase 1',
+    nameAr: 'تشغيل وصيانة إدارة الهوية والتوثيق - المرحلة الاولى',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Flagship sovereign project operating Saudi Arabia’s National Single Sign-On (Nafath) ecosystem, provisioning biometric facial/voice recognition licenses, and operating F5 BIG-IP infrastructure.',
+    descriptionAr: 'تشغيل ودعم منتجات الهوية الرقمية (منظومة النفاذ الوطني الموحد، تطبيق نفاذ، نظام التحقق القوي)، وتأمين رخص بيومترية متقدمة ودعم البنية التحتية وأجهزة موازنة الأحمال.',
+    services: ['tenders'],
+    servicesListEn: ['Cybersecurity & SOC', '60 Months (5 Calendar Years)'],
+    servicesListAr: ['الأمن السيبراني ومركز العمليات', '60 شهراً (5 سنوات ميلادية)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-sdaia-identity-and-authentication-phase-one.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Saudi Data & AI Authority (SDAIA)' },
+      { title: 'Contract duration', text: '60 Months (5 Calendar Years)' },
+      { title: 'Discipline', text: 'Cybersecurity & SOC' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)' },
+      { title: 'مدة العقد', text: '60 شهراً (5 سنوات ميلادية)' },
+      { title: 'المجال', text: 'الأمن السيبراني ومركز العمليات' }
+    ]
+  },
+  {
+    id: 'tender-06-misa-filenet',
+    group: 'tenders',
+    nameEn: 'Preventative Security Controls & Technical Support for Muamalat System',
+    nameAr: 'تعزيز الضوابط والإجراءات الوقائية والدعم الفني لنظام معاملات',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Turnkey technical support and proactive cybersecurity hardening for MISA’s IBM FileNet correspondence platform, implementing database encryption, DMZ segregation, document watermarking, and MDM integration.',
+    descriptionAr: 'توفير الدعم الفني لنظام معاملات الحالي، ورفع مستوى الأمن السيبراني للنظام من خلال تشفير قواعد البيانات، عزل الخوادم، تطبيق العلامة المائية Watermark، وتكامل إدارة الأجهزة المحمولة MDM.',
+    services: ['tenders'],
+    servicesListEn: ['Cybersecurity & SOC', '6 Months (Monthly Renewable)'],
+    servicesListAr: ['الأمن السيبراني ومركز العمليات', '6 أشهر (قابلة للتجديد الشهري)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-misa-ibm-filenet-preventative-controls-and-support.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Ministry of Investment (MISA)' },
+      { title: 'Contract duration', text: '6 Months (Monthly Renewable)' },
+      { title: 'Discipline', text: 'Cybersecurity & SOC' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'وزارة الاستثمار' },
+      { title: 'مدة العقد', text: '6 أشهر (قابلة للتجديد الشهري)' },
+      { title: 'المجال', text: 'الأمن السيبراني ومركز العمليات' }
+    ]
+  },
+  {
+    id: 'tender-07-jazan-software-licenses',
+    group: 'tenders',
+    nameEn: 'Engineering & Creative Software Licenses Supply & Apple ABM',
+    nameAr: 'تأمين رخص برامج هندسية وتصميم',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Turnkey enterprise provisioning of Autodesk AEC suites, Adobe Creative Cloud, Lumion, and automated device enrollment via Apple Business Manager (ABM) for Jazan Development Office.',
+    descriptionAr: 'تأمين رخص برمجيات أصلية تشمل التصاميم الهندسية، صناعة المحتوى، وإدارة الأعمال وإعداد حلول إدارة الأجهزة المؤسسية عبر منصة Apple Business Manager (ABM).',
+    services: ['tenders'],
+    servicesListEn: ['Specialized & Healthcare', '12 Months (1 Year)'],
+    servicesListAr: ['التخصصية والرعاية الصحية', 'سنة ميلادية واحدة (12 شهراً)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-jazan-development-office-software-licenses-and-abm.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Strategic Development Office of Jazan Region' },
+      { title: 'Contract duration', text: '12 Months (1 Year)' },
+      { title: 'Discipline', text: 'Specialized & Healthcare' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'المكتب الاستراتيجي لتطوير منطقة جازان' },
+      { title: 'مدة العقد', text: 'سنة ميلادية واحدة (12 شهراً)' },
+      { title: 'المجال', text: 'التخصصية والرعاية الصحية' }
+    ]
+  },
+  {
+    id: 'tender-08-bukayriyah-it-maintenance',
+    group: 'tenders',
+    nameEn: 'IT Infrastructure, FortiGate Security & Computer Maintenance — Bukayriyah',
+    nameAr: 'صيانة وتشغيل الحاسب الالي لبلدية محافظة البكيرية',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Three-year managed IT operation covering user workstations, Dell enterprise servers, FortiGate perimeter security, microwave PtP links, and full-time resident database/network engineers.',
+    descriptionAr: 'تشغيل وصيانة أجهزة الحاسب الآلي، الطابعات، الخوادم، جدار الحماية FortiGate 201F، محطات الربط اللاسلكي، وتوفير كوادر بشرية متخصصة ومقيمة بمقر البلدية.',
+    services: ['tenders'],
+    servicesListEn: ['Infrastructure & Networks', '1,095 Days (3 Calendar Years)'],
+    servicesListAr: ['البنية التحتية والشبكات', '1095 يوماً (3 سنوات ميلادية)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-bukayriyah-municipality-it-and-fortigate-maintenance.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Bukayriyah Municipality (Qassim Region Secretariat)' },
+      { title: 'Contract duration', text: '1,095 Days (3 Calendar Years)' },
+      { title: 'Discipline', text: 'Infrastructure & Networks' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'بلدية محافظة البكيرية (أمانة منطقة القصيم)' },
+      { title: 'مدة العقد', text: '1095 يوماً (3 سنوات ميلادية)' },
+      { title: 'المجال', text: 'البنية التحتية والشبكات' }
+    ]
+  },
+  {
+    id: 'tender-09-ksau-hs-p2c',
+    group: 'tenders',
+    nameEn: 'Technical Support Renewal for P2C Strategy & PMO Platform — KSAU-HS',
+    nameAr: 'تجديد خدمة الدعم الفني لأنظمة إدارة الاستراتيجية والأداء والمشاريع (P2C)',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Annual enterprise support SLA, troubleshooting, patches, and feature tuning for the P2C strategic planning and institutional PMO governance suite across health university campuses.',
+    descriptionAr: 'تجديد خدمات الدعم الفني وحل المشكلات والتحديثات البرمجية والتقنية لنظام P2C المستخدم لإدارة الاستراتيجية ومؤشرات الأداء ومشاريع ومحافظ الجامعة.',
+    services: ['tenders'],
+    servicesListEn: ['Enterprise Systems & AI', '12 Months (1 Year)'],
+    servicesListAr: ['أنظمة المؤسسات والذكاء الاصطناعي', 'سنة ميلادية واحدة (12 شهراً)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-ksau-hs-p2c-strategy-pmo-system-support.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'King Saud bin Abdulaziz University for Health Sciences (KSAU-HS)' },
+      { title: 'Contract duration', text: '12 Months (1 Year)' },
+      { title: 'Discipline', text: 'Enterprise Systems & AI' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'جامعة الملك سعود بن عبد العزيز للعلوم الصحية' },
+      { title: 'مدة العقد', text: 'سنة ميلادية واحدة (12 شهراً)' },
+      { title: 'المجال', text: 'أنظمة المؤسسات والذكاء الاصطناعي' }
+    ]
+  },
+  {
+    id: 'tender-10-swa-lims',
+    group: 'tenders',
+    nameEn: 'Water Quality Laboratory Information Management System (LIMS) — SWA',
+    nameAr: 'إنشاء برنامج إدارة بيانات جودة المياه لمختبرات تحلية المياه',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Nationwide deployment of an enterprise Laboratory Information Management System (LIMS) connecting 7 major water desalination testing labs across Saudi Arabia, integrating testing instruments, and migrating historical telemetry under ISO 17025.',
+    descriptionAr: 'تصميم وتوريد وتركيب وتشغيل برنامج إلكتروني متكامل لإدارة بيانات جودة المياه في مختبرات التحلية بالمملكة وفق متطلبات ISO 17025، وربط الأجهزة المخبرية وترحيل البيانات القديمة.',
+    services: ['tenders'],
+    servicesListEn: ['Specialized & Healthcare', '3 Years (1 Yr Implementation + 2 Yrs O&M)'],
+    servicesListAr: ['التخصصية والرعاية الصحية', '3 سنوات (سنة تنفيذ + سنتين صيانة ودعم)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-swa-water-quality-lims-desalination-laboratories.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Saudi Water Authority (SWA)' },
+      { title: 'Contract duration', text: '3 Years (1 Yr Implementation + 2 Yrs O&M)' },
+      { title: 'Discipline', text: 'Specialized & Healthcare' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'الهيئة السعودية للمياه' },
+      { title: 'مدة العقد', text: '3 سنوات (سنة تنفيذ + سنتين صيانة ودعم)' },
+      { title: 'المجال', text: 'التخصصية والرعاية الصحية' }
+    ]
+  },
+  {
+    id: 'tender-11-hrsd-ai-performance',
+    group: 'tenders',
+    nameEn: 'Operations & Maintenance for Strategy, PMO & AI Performance Systems — HRSD',
+    nameAr: 'مشروع التشغيل والصيانة لنظام إدارة الأداء ونظام إدارة المشاريع والاستراتيجية',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Two-year enterprise managed service running HRSD’s strategic execution cockpit, deploying 6 AI use cases (Generative & Predictive analytics) for automated feedback, executive decision support, and disaster recovery.',
+    descriptionAr: 'تشغيل وصيانة منصة إدارة الاستراتيجية والأداء، وتفعيل حالات استخدام الذكاء الاصطناعي التوليدي والتحليلي لدعم اتخاذ القرار وتوليد التغذية الراجعة، واختبارات الأداء والاختراق.',
+    services: ['tenders'],
+    servicesListEn: ['Enterprise Systems & AI', '24 Months (2 Calendar Years)'],
+    servicesListAr: ['أنظمة المؤسسات والذكاء الاصطناعي', '24 شهراً (سنتان ميلاديتان)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-hrsd-performance-and-strategy-ai-operations.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Ministry of Human Resources and Social Development (HRSD)' },
+      { title: 'Contract duration', text: '24 Months (2 Calendar Years)' },
+      { title: 'Discipline', text: 'Enterprise Systems & AI' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'وزارة الموارد البشرية والتنمية الاجتماعية' },
+      { title: 'مدة العقد', text: '24 شهراً (سنتان ميلاديتان)' },
+      { title: 'المجال', text: 'أنظمة المؤسسات والذكاء الاصطناعي' }
+    ]
+  },
+  {
+    id: 'tender-12-gdnc-digital-transformation',
+    group: 'tenders',
+    nameEn: 'Digital Transformation Enablers & Enterprise Architecture (EA) — GDNC',
+    nameAr: 'تطوير وتشغيل ممكنات التحول الرقمي للمديرية العامة لمكافحة المخدرات',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Comprehensive three-year digital transformation advisory, deploying an Enterprise Architecture Office (TOGAF / ArchiMate), elevating Qiyas maturity score, and qualifying GDNC for ISO 38500 and ISO 20000 certifications.',
+    descriptionAr: 'رفع نضج التحول الرقمي تماشياً مع رؤية 2030 ومعايير (قياس) للحكومة الرقمية، وتحديث البنية المؤسسية، وتشغيل وتأهيل المديرية للحصول على شهادات الآيزو 38500 و 20000.',
+    services: ['tenders'],
+    servicesListEn: ['Specialized & Healthcare', '3 Consecutive Years'],
+    servicesListAr: ['التخصصية والرعاية الصحية', '3 سنوات (ثلاث سنوات متتالية)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-gdnc-digital-transformation-and-enterprise-architecture.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'General Directorate of Narcotics Control (GDNC)' },
+      { title: 'Contract duration', text: '3 Consecutive Years' },
+      { title: 'Discipline', text: 'Specialized & Healthcare' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'المديرية العامة لمكافحة المخدرات' },
+      { title: 'مدة العقد', text: '3 سنوات (ثلاث سنوات متتالية)' },
+      { title: 'المجال', text: 'التخصصية والرعاية الصحية' }
+    ]
+  },
+  {
+    id: 'tender-13-ncc-platforms',
+    group: 'tenders',
+    nameEn: 'Operations & Development of National Competitiveness Center Platforms',
+    nameAr: 'تشغيل وتطوير منصات المركز 2026م',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Turnkey development and operations for Saudi Arabia’s national public consultation ecosystem: Istitlaa platform, Mer’eyat feedback engine, external portal, and intranet, phasing out legacy SharePoint.',
+    descriptionAr: 'تطوير وتشغيل منصات رقمية تشمل: منصة استطلاع، منصة مرئيات، البوابة الخارجية، والبوابة الداخلية للموظفين، وتطبيقات الجوال، وتحديث التقنيات المنتهية دعمها مثل SharePoint.',
+    services: ['tenders'],
+    servicesListEn: ['Portals & Mobile Apps', '1 Year from Contract Signing'],
+    servicesListAr: ['البوابات وتطبيقات الجوال', 'سنة واحدة من تاريخ توقيع العقد'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-ncc-saudi-business-center-platforms-2026.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'National Competitiveness Center / Saudi Business Center' },
+      { title: 'Contract duration', text: '1 Year from Contract Signing' },
+      { title: 'Discipline', text: 'Portals & Mobile Apps' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'المركز الوطني للتنافسية (تيسير) / المركز السعودي للأعمال' },
+      { title: 'مدة العقد', text: 'سنة واحدة من تاريخ توقيع العقد' },
+      { title: 'المجال', text: 'البوابات وتطبيقات الجوال' }
+    ]
+  },
+  {
+    id: 'tender-14-ncnp-framework',
+    group: 'tenders',
+    nameEn: 'Framework Agreement for Technical Systems Support Services — NCNP',
+    nameAr: 'الاتفاقية الإطارية لتوفير خدمات الدعم للأنظمة التقنية',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Comprehensive framework agreement provisioning on-demand enterprise technical support for Oracle Cloud ERP, Umbraco CMS, Microsoft Dynamics 365 CRM, IBM webMethods, Esri ArcGIS, and IT infrastructure.',
+    descriptionAr: 'إبرام اتفاقية إطارية لتقديم الدعم الفني والصيانة لمجموعة متنوعة من الأنظمة المؤسسية (Oracle ERP, Umbraco, MS Dynamics CRM, Esri ArcGIS, ArcMate) ودعم خوادم وشبكات IT.',
+    services: ['tenders'],
+    servicesListEn: ['Managed Services & ITSM', 'Per Framework Agreement Work Orders'],
+    servicesListAr: ['الخدمات المدارة وإدارة الخدمات', 'بحسب أوامر الصرف المبنية على الاتفاقية الإطارية'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-ncnp-technical-systems-framework-agreement.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'National Center for Non-Profit Sector (NCNP)' },
+      { title: 'Contract duration', text: 'Per Framework Agreement Work Orders' },
+      { title: 'Discipline', text: 'Managed Services & ITSM' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'المركز الوطني لتنمية القطاع غير الربحي' },
+      { title: 'مدة العقد', text: 'بحسب أوامر الصرف المبنية على الاتفاقية الإطارية' },
+      { title: 'المجال', text: 'الخدمات المدارة وإدارة الخدمات' }
+    ]
+  },
+  {
+    id: 'tender-15-hrsd-portal-cloud',
+    group: 'tenders',
+    nameEn: 'Operations & Maintenance for Ministry of HRSD Official Portal',
+    nameAr: 'تشغيل بوابة وزارة الموارد البشرية والتنمية الاجتماعية',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'High-availability 24-month operation of HRSD’s flagship public portal on Saudi National Cloud, delivering cloud-native modernization, automated SEO indexing, interactive AI features, and WCAG accessibility.',
+    descriptionAr: 'تقديم خدمات التشغيل اليومي، الصيانة الوقائية، تطوير الخدمات الإلكترونية، تحسين تجربة المستفيد، وتطبيق معايير السحابة الأصلية والأمن السيبراني وبوابات الذكاء الاصطناعي.',
+    services: ['tenders'],
+    servicesListEn: ['Portals & Mobile Apps', '24 Months (2 Calendar Years)'],
+    servicesListAr: ['البوابات وتطبيقات الجوال', '24 شهراً (سنتان ميلاديتان)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-hrsd-portal-and-national-cloud-operations.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Ministry of Human Resources and Social Development (HRSD)' },
+      { title: 'Contract duration', text: '24 Months (2 Calendar Years)' },
+      { title: 'Discipline', text: 'Portals & Mobile Apps' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'وزارة الموارد البشرية والتنمية الاجتماعية' },
+      { title: 'مدة العقد', text: '24 شهراً (سنتان ميلاديتان)' },
+      { title: 'المجال', text: 'البوابات وتطبيقات الجوال' }
+    ]
+  },
+  {
+    id: 'tender-16-saso-taakad',
+    group: 'tenders',
+    nameEn: 'Operations, Maintenance & Enhancement for Taakad App — SASO',
+    nameAr: 'تشغيل وصيانة تطبيق الهواتف الذكية – تأكد',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'One-year operational and development contract for SASO’s flagship consumer verification app "Taakad", providing 2,112 support hours, 500 development hours, barcode scanning optimization, and security patching.',
+    descriptionAr: 'استمرار تشغيل تطبيق "تأكد" بكفاءة، فحص الرموز والباركود وعلامات الجودة، تحديث واجهات الاستخدام، معالجة الثغرات الأمنية، وتخصيص ساعات عمل تطويرية ودعم فني.',
+    services: ['tenders'],
+    servicesListEn: ['Portals & Mobile Apps', '12 Months'],
+    servicesListAr: ['البوابات وتطبيقات الجوال', '12 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-saso-taakad-mobile-app-operations-and-maintenance.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Saudi Standards, Metrology and Quality Organization (SASO)' },
+      { title: 'Contract duration', text: '12 Months' },
+      { title: 'Discipline', text: 'Portals & Mobile Apps' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'الهيئة السعودية للمواصفات والمقاييس والجودة (SASO)' },
+      { title: 'مدة العقد', text: '12 شهراً ميلادياً' },
+      { title: 'المجال', text: 'البوابات وتطبيقات الجوال' }
+    ]
+  },
+  {
+    id: 'tender-17-jda-geospatial',
+    group: 'tenders',
+    nameEn: 'Operations & Maintenance for Geospatial Database & GIS Portal — JDA',
+    nameAr: 'تشغيل وصيانة قاعدة البيانات والبوابة الجيومكانية',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Three-year enterprise management of Jeddah Development Authority’s spatial data infrastructure: Esri ArcGIS Enterprise, PostgreSQL/PostGIS spatial databases, WMS/WFS map services, and national geospatial standards.',
+    descriptionAr: 'إدارة وتشغيل وصيانة خوادم وقواعد البيانات الجيومكانية (ArcGIS Enterprise)، والبوابة الجيومكانية، وربطها مع الجهات الشريكة، وضمان أمن البيانات والالتزام بالمعايير الوطنية.',
+    services: ['tenders'],
+    servicesListEn: ['Specialized & Healthcare', '36 Months (3 Calendar Years)'],
+    servicesListAr: ['التخصصية والرعاية الصحية', '36 شهراً (3 سنوات ميلادية)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-jda-geospatial-database-and-gis-portal-operations.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Jeddah Development Authority (JDA)' },
+      { title: 'Contract duration', text: '36 Months (3 Calendar Years)' },
+      { title: 'Discipline', text: 'Specialized & Healthcare' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'هيئة تطوير محافظة جدة' },
+      { title: 'مدة العقد', text: '36 شهراً (3 سنوات ميلادية)' },
+      { title: 'المجال', text: 'التخصصية والرعاية الصحية' }
+    ]
+  },
+  {
+    id: 'tender-19-sdaia-mifon3',
+    group: 'tenders',
+    nameEn: 'Operations & Maintenance for MIFON Infrastructure — MIFON3 — SDAIA',
+    nameAr: 'تشغيل و صيانة البنية التحتية لشبكة MIFON - MIFON3',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'High-availability 36-month turnkey operations and tier-3 maintenance for Saudi Arabia’s national fiber optical backbone (MIFON), DWDM multiplexers, MPLS core, and Saudi Internet Exchange (SAIX), including 90 Cisco Man-Days and 3-year RIPE NCC renewal.',
+    descriptionAr: 'تقديم خدمات التشغيل والصيانة لشبكات DWDM ومقسم الإنترنت السعودي (SAIX) وشبكات MPLS، مع توفير خدمات استشارية ودعم احترافي لأجهزة Cisco لمدة 90 يوماً، وتجديد اشتراك منظمة RIPE لـ 3 سنوات.',
+    services: ['tenders'],
+    servicesListEn: ['Infrastructure & Networks', '36 Months'],
+    servicesListAr: ['البنية التحتية والشبكات', '36 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-sdaia-mifon-3-fiber-infrastructure-and-saix.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Saudi Data & AI Authority (SDAIA)' },
+      { title: 'Contract duration', text: '36 Months' },
+      { title: 'Discipline', text: 'Infrastructure & Networks' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)' },
+      { title: 'مدة العقد', text: '36 شهراً ميلادياً' },
+      { title: 'المجال', text: 'البنية التحتية والشبكات' }
+    ]
+  },
+  {
+    id: 'tender-20-ncpd-data-platform',
+    group: 'tenders',
+    nameEn: 'Managed Services for Data Management Office & Unified Data Platform — NCPD',
+    nameAr: 'الخدمات المدارة لمكتب ادارة البيانات وتطوير منصة بيانات المركز',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Turnkey Data Management Office (DMO) operations complying with NDMO standards, automated ingestion across 20+ government and international databases (FAO, ZATCA, etc.), and unified analytics dashboards hosted on Alibaba Cloud.',
+    descriptionAr: 'تطبيق معايير مكتب إدارة البيانات الوطنية (NDMO)، وبناء خطوط معالجة وتدفق البيانات (ETL)، وربط أكثر من 20 قاعدة بيانات داخلية وجهات خارجية، وتطوير منصة موحدة للبيانات مستضافة على سحابة علي بابا.',
+    services: ['tenders'],
+    servicesListEn: ['Enterprise Systems & AI', '24 Months'],
+    servicesListAr: ['أنظمة المؤسسات والذكاء الاصطناعي', '24 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-ncpd-data-management-and-alibaba-cloud-platform.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'National Center for Palms and Dates (NCPD)' },
+      { title: 'Contract duration', text: '24 Months' },
+      { title: 'Discipline', text: 'Enterprise Systems & AI' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'المركز الوطني للنخيل والتمور' },
+      { title: 'مدة العقد', text: '24 شهراً ميلادياً' },
+      { title: 'المجال', text: 'أنظمة المؤسسات والذكاء الاصطناعي' }
+    ]
+  },
+  {
+    id: 'tender-21-moe-epm',
+    group: 'tenders',
+    nameEn: 'Enterprise Project Management (EPM) System Upgrade — Ministry of Energy',
+    nameAr: 'ترقية وتحسين نظام إدارة المشاريع المؤسسية',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Comprehensive 43-month modernization of the Ministry of Energy’s EPM and Strategic Execution suites: Phase 1 (4 mos) Current/Future architecture; Phase 2 (9 mos) Turnkey deployment, customization, and data migration; Phase 3 (30 mos) On-site support and maintenance.',
+    descriptionAr: 'ترقية وتطوير نظام إدارة المشاريع الرقمية لمواكبة حجم مشاريع قطاعات الطاقة، ويشمل تحليل الوضع الراهن وتصميم المستقبلي، وتوريد وتركيب وتهيئة نظام المشاريع ونظام الاستراتيجية، وترحيل بيانات الأنظمة السابقة والدعم الميداني.',
+    services: ['tenders'],
+    servicesListEn: ['Enterprise Systems & AI', '43 Months'],
+    servicesListAr: ['أنظمة المؤسسات والذكاء الاصطناعي', '43 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-ministry-of-energy-epm-system-upgrade.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Ministry of Energy' },
+      { title: 'Contract duration', text: '43 Months' },
+      { title: 'Discipline', text: 'Enterprise Systems & AI' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'وزارة الطاقة' },
+      { title: 'مدة العقد', text: '43 شهراً ميلادياً' },
+      { title: 'المجال', text: 'أنظمة المؤسسات والذكاء الاصطناعي' }
+    ]
+  },
+  {
+    id: 'tender-22-ncec-it-maintenance',
+    group: 'tenders',
+    nameEn: 'Comprehensive IT Systems, Enterprise Architecture & Cloud Operations — NCEC',
+    nameAr: 'صيانة وتشغيل أنظمة تقنية المعلومات',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Three-year turnkey IT managed services covering 11 critical service packages: program management, 4 EA service lines, data analytics, endpoint maintenance, digital service quality, cloud administration, and E-Business suites across 7 Saudi regions with a mandatory 68% local content requirement.',
+    descriptionAr: 'تشغيل وصيانة وتطوير كافة بيئات تقنية المعلومات بالمركز الوطني، بما يشمل البنية المؤسسية (EA)، التطبيقات، المنصات الرقمية، قواعد البيانات، البنية التحتية، الأجهزة الطرفية، وإدارة السحابة مع نسبة محتوى محلي 68%.',
+    services: ['tenders'],
+    servicesListEn: ['Managed Services & ITSM', '36 Months'],
+    servicesListAr: ['الخدمات المدارة وإدارة الخدمات', '36 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-ncec-environmental-compliance-it-systems-maintenance.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'National Center for Environmental Compliance (NCEC)' },
+      { title: 'Contract duration', text: '36 Months' },
+      { title: 'Discipline', text: 'Managed Services & ITSM' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'المركز الوطني للرقابة على الالتزام البيئي' },
+      { title: 'مدة العقد', text: '36 شهراً ميلادياً' },
+      { title: 'المجال', text: 'الخدمات المدارة وإدارة الخدمات' }
+    ]
+  },
+  {
+    id: 'tender-23-hrsd-employee-app',
+    group: 'tenders',
+    nameEn: 'Operations & Enhancement for Unified Government Employee Mobile App & AI — HRSD',
+    nameAr: 'تشغيل وصيانة تطبيق الموظف الموحد',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Fifteen-month high-velocity operations and digital product evolution for Saudi Arabia’s Unified Government Employee App, featuring end-to-end automated UI testing, AI-powered employee services, API gateway integration, and 15% local content.',
+    descriptionAr: 'صيانة وتشغيل تطبيق الموظف، تقديم تصاميم واجهات وتجربة المستخدم (UI/UX)، أتمتة الاختبارات، دمج واستحداث حالات استخدام الذكاء الاصطناعي، تكامل واجهات التطبيقات (APIs)، والدعم الفني المستمر.',
+    services: ['tenders'],
+    servicesListEn: ['Portals & Mobile Apps', '15 Months'],
+    servicesListAr: ['البوابات وتطبيقات الجوال', '15 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-hrsd-unified-government-employee-app-and-ai.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Ministry of Human Resources and Social Development (HRSD)' },
+      { title: 'Contract duration', text: '15 Months' },
+      { title: 'Discipline', text: 'Portals & Mobile Apps' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'وزارة الموارد البشرية والتنمية الاجتماعية' },
+      { title: 'مدة العقد', text: '15 شهراً ميلادياً' },
+      { title: 'المجال', text: 'البوابات وتطبيقات الجوال' }
+    ]
+  },
+  {
+    id: 'tender-24-livestock-it-managed-services',
+    group: 'tenders',
+    nameEn: 'Managed IT Services, Infrastructure & ERP Operations — Livestock Program',
+    nameAr: 'خدمات مدارة لتقنية المعلومات',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Three-year end-to-end managed IT services delivering 6 annual packages: networks/firewalls, Linux/Windows virtualization, multi-engine databases (Oracle/SQL/Postgres), tier-1/2 Helpdesk, government ERP support, and application lifecycle maintenance.',
+    descriptionAr: 'تشغيل وإدارة ومراقبة المنظومة التقنية للبرنامج بالكامل، بما يشمل الشبكات وجدران الحماية، الخوادم والأنظمة الافتراضية، قواعد البيانات، الدعم الفني (Helpdesk)، أنظمة الموارد الحكومية (ERP)، وصيانة التطبيقات.',
+    services: ['tenders'],
+    servicesListEn: ['Managed Services & ITSM', '36 Months'],
+    servicesListAr: ['الخدمات المدارة وإدارة الخدمات', '36 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-livestock-fisheries-managed-it-services.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'National Fisheries and Livestock Development Program' },
+      { title: 'Contract duration', text: '36 Months' },
+      { title: 'Discipline', text: 'Managed Services & ITSM' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'البرنامج الوطني لتطوير قطاع الثروة الحيوانية والسمكية' },
+      { title: 'مدة العقد', text: '36 شهراً ميلادياً' },
+      { title: 'المجال', text: 'الخدمات المدارة وإدارة الخدمات' }
+    ]
+  },
+  {
+    id: 'tender-25-sfes-wireless-p25',
+    group: 'tenders',
+    nameEn: 'Operations, Maintenance & Programming for APCO P25 Wireless & Solar Systems — SFES',
+    nameAr: 'صيانة وتشغيل وبرمجة شبكة الاتصالات اللاسلكية قصيرة المدى',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Thirty-seven month mission-critical maintenance and programming for APCO P25 tactical digital radio networks across vast remote national reserves (King Salman, Imam Turki, Shar’aan), servicing base stations, vehicle/handheld radios, off-grid solar arrays, and spare parts supply.',
+    descriptionAr: 'تقديم خدمات الصيانة الوقائية والطارئة والتصحيحية لكافة أنظمة الاتصالات اللاسلكية (APCO P25) بمحمية الملك سلمان، ومحمية الإمام تركي، ومحمية شرعان، وصيانة محطات الطاقة الشمسية بالمواقع النائية، وتأمين قطع الغيار الأصلية وتدريب 15 منسوباً سنوياً.',
+    services: ['tenders'],
+    servicesListEn: ['Infrastructure & Networks', '37 Months'],
+    servicesListAr: ['البنية التحتية والشبكات', '37 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-sfes-apco-p25-wireless-network-and-solar-power-maintenance.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Special Forces for Environmental Security (SFES)' },
+      { title: 'Contract duration', text: '37 Months' },
+      { title: 'Discipline', text: 'Infrastructure & Networks' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'القوات الخاصة للأمن البيئي' },
+      { title: 'مدة العقد', text: '37 شهراً ميلادياً' },
+      { title: 'المجال', text: 'البنية التحتية والشبكات' }
+    ]
+  },
+  {
+    id: 'tender-26-sfes-cctv',
+    group: 'tenders',
+    nameEn: 'Maintenance & Operations for Security CCTV Surveillance Systems — SFES',
+    nameAr: 'الصيانة لأنظمة كاميرات المراقبة التلفزيونية للمواقع التابعة للقوات الخاصة للأمن البيئي',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Three-year military-grade maintenance for over 1,220 enterprise security cameras across 10 national operational sectors: 610 outdoor rugged PTZ/bullet cameras, 610 indoor dome cameras, 20 NVR recording servers, 100 industrial network switches, 50 UPS battery units, and 250 periodic maintenance cycles.',
+    descriptionAr: 'تعاقد شامل لصيانة شبكة كاميرات المراقبة التلفزيونية (CCTV) وغرف المراقبة في 10 مناطق ومحميات بالمملكة، وتأمين قطع الغيار والصيانة الوقائية والتصحيحية والاستجابة للأعطال الحرجة لضمان التغطية والمراقبة الأمنية المستمرة.',
+    services: ['tenders'],
+    servicesListEn: ['Cybersecurity & SOC', '36 Months'],
+    servicesListAr: ['الأمن السيبراني ومركز العمليات', '36 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-sfes-security-cctv-surveillance-maintenance.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Special Forces for Environmental Security (SFES)' },
+      { title: 'Contract duration', text: '36 Months' },
+      { title: 'Discipline', text: 'Cybersecurity & SOC' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'القوات الخاصة للأمن البيئي' },
+      { title: 'مدة العقد', text: '36 شهراً ميلادياً' },
+      { title: 'المجال', text: 'الأمن السيبراني ومركز العمليات' }
+    ]
+  },
+  {
+    id: 'tender-27-kku-itsm-itil4',
+    group: 'tenders',
+    nameEn: 'IT Service Management (ITSM) System Implementation under ITIL 4 — King Khalid University',
+    nameAr: 'مشروع انظمة ادارة خدمات تقنية المعلومات بجامعة الملك خالد',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Turnkey institutional rollout of ITIL 4 aligned ITSM suite for King Khalid University: building 150 IT service catalog items, 30 executive dashboards, CMDB asset dependency mapping, network telemetry, and Application Performance Monitoring (APM) on-premises.',
+    descriptionAr: 'توحيد قنوات الدعم الفني وإدارة الحوادث والتغييرات والأصول البرمجية والعتادية بجامعة الملك خالد، من خلال منصة متكاملة تدعم اللغتين وتتضمن محرك سير العمل (Workflow)، وإدارة التكوين (CMDB)، ومراقبة الشبكة، ومراقبة أداء التطبيقات (APM) On-Premise.',
+    services: ['tenders'],
+    servicesListEn: ['Managed Services & ITSM', '24 Months'],
+    servicesListAr: ['الخدمات المدارة وإدارة الخدمات', '24 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-king-khalid-university-itsm-itil4-system.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'King Khalid University (KKU)' },
+      { title: 'Contract duration', text: '24 Months' },
+      { title: 'Discipline', text: 'Managed Services & ITSM' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'جامعة الملك خالد' },
+      { title: 'مدة العقد', text: '24 شهراً ميلادياً' },
+      { title: 'المجال', text: 'الخدمات المدارة وإدارة الخدمات' }
+    ]
+  },
+  {
+    id: 'tender-28-swa-digital-channels',
+    group: 'tenders',
+    nameEn: 'Operations & Management for Digital Communication Channels — SWA',
+    nameAr: 'دعم قنوات التواصل الرقمي',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Twenty-four month managed digital operations across SWA public channels (Platform X, email, support portals), delivering 24/7 incident response, complaint lifecycle telemetry, unified knowledge base authoring, digital media sentiment analytics, and digital crisis mitigation protocols.',
+    descriptionAr: 'تعزيز تجربة المستفيدين ورفع كفاءة الاستجابة من خلال فريق متخصص لإدارة وتشغيل قنوات التواصل الرقمي (بما فيها منصة X والبريد الإلكتروني)، ورصد وتحليل التفاعلات والشكاوى، وبناء قواعد معرفية موحدة وإعداد تقارير دورية ورصد الأزمات الإعلامية الرقمية.',
+    services: ['tenders'],
+    servicesListEn: ['Portals & Mobile Apps', '24 Months'],
+    servicesListAr: ['البوابات وتطبيقات الجوال', '24 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-swa-digital-communication-channels-support.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Saudi Water Authority (SWA)' },
+      { title: 'Contract duration', text: '24 Months' },
+      { title: 'Discipline', text: 'Portals & Mobile Apps' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'الهيئة السعودية للمياه' },
+      { title: 'مدة العقد', text: '24 شهراً ميلادياً' },
+      { title: 'المجال', text: 'البوابات وتطبيقات الجوال' }
+    ]
+  },
+  {
+    id: 'tender-29-bisha-soc-mdr',
+    group: 'tenders',
+    nameEn: 'Managed SOC & MDR Cybersecurity Operations — University of Bisha',
+    nameAr: 'الخدمات المدارة لمركز عمليات الأمن السيبراني بجامعة بيشة',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Thirty-six month tier-1 managed cybersecurity operation for University of Bisha: round-the-clock 24/7/365 SOC monitoring, MDR threat hunting, cloud SIEM licensing, 100 on-demand Digital Forensics & Incident Response (DFIR) hours, 3 full-time resident Saudi cybersecurity specialists, and annual cyber drill simulations.',
+    descriptionAr: 'التعاقد مع مزود خدمة مرخص بالمستوى الأول من الهيئة الوطنية للأمن السيبراني (NCA) لتقديم خدمات المراقبة المستمرة (24x7x365)، وإدارة منصة SIEM، والكشف عن التهديدات والتحقيق الجنائي الرقمي، وتوفير كوادر وطنية مقيمة، وتنفيذ تمارين المحاكاة السيبرانية.',
+    services: ['tenders'],
+    servicesListEn: ['Cybersecurity & SOC', '36 Months'],
+    servicesListAr: ['الأمن السيبراني ومركز العمليات', '36 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-university-of-bisha-managed-soc-and-mdr.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'University of Bisha' },
+      { title: 'Contract duration', text: '36 Months' },
+      { title: 'Discipline', text: 'Cybersecurity & SOC' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'جامعة بيشة' },
+      { title: 'مدة العقد', text: '36 شهراً ميلادياً' },
+      { title: 'المجال', text: 'الأمن السيبراني ومركز العمليات' }
+    ]
+  },
+  {
+    id: 'tender-30-eastern-province-development-portals',
+    group: 'tenders',
+    nameEn: 'Modernization, Development & Operations for Eastern Province Development Authority Portals',
+    nameAr: 'تحسين وتطوير وتشغيل المواقع الرقمية لهيئة تطوير المنطقة الشرقية',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Turnkey headless web architecture for Eastern Province Development Authority: redesigning official portal and "Visit Eastern Province" destination gateway, crafting 30 bespoke Next.js WCAG-compliant templates, decoupled Strapi CMS, Deem Government Cloud hosting, and Microsoft Entra ID SSO integration.',
+    descriptionAr: 'تحسين وتطوير وتشغيل الموقع الرسمي وموقع "زيارة الشرقية"، وفق متطلبات هيئة الحكومة الرقمية والهيئة الوطنية للأمن السيبراني، بما يشمل بناء القوالب باستخدام Next.js ونظام Strapi CMS، والاستضافة على سحابة ديم، والربط مع Microsoft Entra ID.',
+    services: ['tenders'],
+    servicesListEn: ['Portals & Mobile Apps', '12 Months'],
+    servicesListAr: ['البوابات وتطبيقات الجوال', '12 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-eastern-province-development-authority-digital-portals.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Eastern Province Development Authority (EPDA)' },
+      { title: 'Contract duration', text: '12 Months' },
+      { title: 'Discipline', text: 'Portals & Mobile Apps' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'هيئة تطوير المنطقة الشرقية' },
+      { title: 'مدة العقد', text: '12 شهراً ميلادياً' },
+      { title: 'المجال', text: 'البوابات وتطبيقات الجوال' }
+    ]
+  },
+  {
+    id: 'tender-31-jda-it-audit',
+    group: 'tenders',
+    nameEn: 'IT Infrastructure, Systems & Personnel Comprehensive Assessment Audit — JDA',
+    nameAr: 'فحص وتقييم أنشطة تقنية المعلومات',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Four-month independent strategic advisory audit for Jeddah Development Authority: inspecting current servers, network topologies, software applications, and cybersecurity controls, auditing technical staff competencies, formulating a 3-year digital transformation roadmap, and conducting knowledge transfer for 3 authority engineers.',
+    descriptionAr: 'الاستعانة بجهة استشارية محايدة لفحص وتقييم الوضع الراهن للبنية التحتية لتكنولوجيا المعلومات والأنظمة والتطبيقات والشبكات وأمن المعلومات، وتقييم كفاءة موظفي التقنية، وحصر المتطلبات المستقبلية للهيئة، ووضع خارطة طريق تنفيذية وجدول زمني للتحول وسجل المخاطر.',
+    services: ['tenders'],
+    servicesListEn: ['Specialized & Healthcare', '4 Months'],
+    servicesListAr: ['التخصصية والرعاية الصحية', '4 أشهر ميلادية'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-jda-it-infrastructure-and-personnel-assessment-audit.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Jeddah Development Authority (JDA)' },
+      { title: 'Contract duration', text: '4 Months' },
+      { title: 'Discipline', text: 'Specialized & Healthcare' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'هيئة تطوير محافظة جدة' },
+      { title: 'مدة العقد', text: '4 أشهر ميلادية' },
+      { title: 'المجال', text: 'التخصصية والرعاية الصحية' }
+    ]
+  },
+  {
+    id: 'tender-32-hajj-strategy-tasks-pmo',
+    group: 'tenders',
+    nameEn: 'Development, Operations & Support for Strategy & Task/Project Management — Ministry of Hajj',
+    nameAr: 'مشروع تطوير وتشغيل ودعم نظامي الاستراتيجية إدارة المهام والمشاريع',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Three-year enterprise software operations and enhancement for the Ministry of Hajj and Umrah: tailoring strategy execution systems, designing 17 interactive executive dashboards, 11 real-time reports, process re-engineering, and knowledge transfer for ministry PMO teams managing global pilgrimage logistics.',
+    descriptionAr: 'تطوير وتشغيل نظامي إدارة الاستراتيجية وإدارة المهام والمشاريع، بما يضمن تكامل مؤشرات الأداء والأهداف التشغيلية لمواسم الحج والعمرة، وتصميم 17 لوحة معلومات تفاعلية و11 تقريراً تفاعلياً، وهندسة الإجراءات وتقديم التدريب ونقل المعرفة.',
+    services: ['tenders'],
+    servicesListEn: ['Enterprise Systems & AI', '36 Months'],
+    servicesListAr: ['أنظمة المؤسسات والذكاء الاصطناعي', '36 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-ministry-of-hajj-strategy-tasks-and-pmo-systems.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Ministry of Hajj and Umrah' },
+      { title: 'Contract duration', text: '36 Months' },
+      { title: 'Discipline', text: 'Enterprise Systems & AI' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'وزارة الحج والعمرة' },
+      { title: 'مدة العقد', text: '36 شهراً ميلادياً' },
+      { title: 'المجال', text: 'أنظمة المؤسسات والذكاء الاصطناعي' }
+    ]
+  },
+  {
+    id: 'tender-33-sfes-integrated-operations-platform',
+    group: 'tenders',
+    nameEn: 'Integrated Digital Platform for Services & Operations Management — SFES',
+    nameAr: 'المنصة الرقمية المتكاملة لإدارة الخدمات والعمليات بالقوات',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Flagship defense software contract combining strategic consulting with unlimited enterprise licensing across 5 core platforms: Case Management, Strategy Execution, Task Orchestration, Military Meetings, and Competency/Training Systems, supplemented by 24 months of on-site operations and 36 months of warranty support.',
+    descriptionAr: 'إنشاء منصة رقمية متكاملة لربط إدارة العمليات والخدمات بالقوات، تشمل تقييم الوضع الراهن وإعداد خارطة طريق التحول الرقمي، وتوريد وتركيب تراخيص غير محدودة لخمسة أنظمة إدارية وتشغيلية، بالإضافة إلى خدمات التشغيل الميداني، الصيانة، الدعم الفني، وتدريب 25 مقعداً.',
+    services: ['tenders'],
+    servicesListEn: ['Enterprise Systems & AI', '24 Months (Dev & Ops) + 36 Months (Maintenance & Support)'],
+    servicesListAr: ['أنظمة المؤسسات والذكاء الاصطناعي', '24 شهراً (تشغيل وتطوير) و 36 شهراً (صيانة ودعم)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-sfes-integrated-digital-platform-and-unlimited-licenses.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Special Forces for Environmental Security (SFES)' },
+      { title: 'Contract duration', text: '24 Months (Dev & Ops) + 36 Months (Maintenance & Support)' },
+      { title: 'Discipline', text: 'Enterprise Systems & AI' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'القوات الخاصة للأمن البيئي' },
+      { title: 'مدة العقد', text: '24 شهراً (تشغيل وتطوير) و 36 شهراً (صيانة ودعم)' },
+      { title: 'المجال', text: 'أنظمة المؤسسات والذكاء الاصطناعي' }
+    ]
+  },
+  {
+    id: 'tender-34-redf-portals-mobile',
+    group: 'tenders',
+    nameEn: 'Development & Maintenance for Portals & Mobile Apps — Real Estate Development Fund',
+    nameAr: 'مشروع صيانة وتطوير البوابات الإلكترونية وتطبيقات الجوال',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Twenty-four month resident software engineering operation for REDF: maintaining public lending portals, staff intranets, and mobile apps (iOS/Android), conducting continuous stress and integration testing, patching vulnerabilities, and deploying full-time on-site engineers in Riyadh.',
+    descriptionAr: 'تطوير وصيانة البوابات الإلكترونية (الداخلية والخارجية) وتطبيقات الجوال، وتحسين تجربة المستخدم وأداء الأنظمة، وتطبيق معايير الأمن السيبراني، مع إجراء اختبارات الجودة المتقدمة (Stress, Usability, Integration, Acceptance Testing) والدعم بمقر الصندوق.',
+    services: ['tenders'],
+    servicesListEn: ['Portals & Mobile Apps', '24 Months (2 Calendar Years)'],
+    servicesListAr: ['البوابات وتطبيقات الجوال', '24 شهراً ميلادياً (سنتان)'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-redf-portals-and-mobile-apps-development-maintenance.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Real Estate Development Fund (REDF)' },
+      { title: 'Contract duration', text: '24 Months (2 Calendar Years)' },
+      { title: 'Discipline', text: 'Portals & Mobile Apps' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'صندوق التنمية العقارية' },
+      { title: 'مدة العقد', text: '24 شهراً ميلادياً (سنتان)' },
+      { title: 'المجال', text: 'البوابات وتطبيقات الجوال' }
+    ]
+  },
+  {
+    id: 'tender-35-sng-admission-systems',
+    group: 'tenders',
+    nameEn: 'Technical Support & Operations for Admission & Registration Systems — Ministry of National Guard',
+    nameAr: 'دعم وتشغيل انظمة القبول والتسجيل بوازرة الحرس الوطني لمدة 24 شهراً ميلادياً',
+    domain: 'Etimad RFP',
+    country: 'sa',
+    countryNameEn: '🇸🇦 Saudi Arabia',
+    countryNameAr: '🇸🇦 السعودية',
+    category: 'tenders',
+    categoryNameEn: 'Government Tender',
+    categoryNameAr: 'مناقصة حكومية',
+    descriptionEn: 'Twenty-four month mission-critical full-stack engineering and operations for the Ministry of National Guard: supporting King Khalid Military College admission, central recruitment committees, and employment portals utilizing Angular, .NET Core, and Microsoft SQL Server with strict military-grade cybersecurity protocols.',
+    descriptionAr: 'تقديم خدمات الدعم الفني والتشغيل والتطوير المستمر لأنظمة القبول والتسجيل بكلية الملك خالد العسكرية ولجنة القبول والتسجيل ومنصة التوظيف، عبر فريق تقني متمكن في الواجهات الأمامية (Angular) والأنظمة الخلفية (.NET Core) وقواعد البيانات لضمان الجاهزية خلال مواسم القبول.',
+    services: ['tenders'],
+    servicesListEn: ['Enterprise Systems & AI', '24 Months'],
+    servicesListAr: ['أنظمة المؤسسات والذكاء الاصطناعي', '24 شهراً ميلادياً'],
+    logo: '🏛️',
+    roleEn: 'Tender case study',
+    roleAr: 'دراسة حالة مناقصة',
+    statusEn: 'Published case study',
+    statusAr: 'دراسة حالة منشورة',
+    linkUrl: '/en/tenders/case-saudi-national-guard-admission-and-registration-systems.html',
+    highlightsEn: [
+      { title: 'Contracting authority', text: 'Ministry of National Guard (MNG)' },
+      { title: 'Contract duration', text: '24 Months' },
+      { title: 'Discipline', text: 'Enterprise Systems & AI' }
+    ],
+    highlightsAr: [
+      { title: 'الجهة المتعاقدة', text: 'وزارة الحرس الوطني' },
+      { title: 'مدة العقد', text: '24 شهراً ميلادياً' },
+      { title: 'المجال', text: 'أنظمة المؤسسات والذكاء الاصطناعي' }
+    ]
   }
 ];
 
 // Arabic Service categories for filter tabs
 const AR_SERVICE_FILTERS = [
-  { id: 'all', nameAr: 'جميع الأعمال المختارة (29)', nameEn: 'All Selected Projects (29)' },
-  { id: 'websites', nameAr: 'المواقع الإلكترونية', nameEn: 'Websites' },
-  { id: 'ecommerce', nameAr: 'المتاجر الإلكترونية', nameEn: 'E-Commerce' },
-  { id: 'web-apps', nameAr: 'تطبيقات الويب', nameEn: 'Web Applications' },
-  { id: 'software-systems', nameAr: 'أنظمة وبرمجيات أعمال', nameEn: 'Software & Business Systems' },
-  { id: 'mobile-apps', nameAr: 'تطبيقات الجوال', nameEn: 'Mobile Applications' },
-  { id: 'ui-ux', nameAr: 'تصميم واجهات UI/UX', nameEn: 'UI/UX Design' },
-  { id: 'other-solutions', nameAr: 'حلول رقمية ومناقصات', nameEn: 'Other Digital Solutions' }
+  { id: 'all', nameAr: 'كل الأعمال' },
+  { id: 'websites', nameAr: 'مواقع إلكترونية' },
+  { id: 'software', nameAr: 'برمجيات وأنظمة' },
+  { id: 'tenders', nameAr: 'مناقصات' }
 ];
 
-// English Service categories aligned with all 29 selected projects
 const EN_SERVICE_FILTERS = [
-  { id: 'all', nameEn: 'All Selected Projects (29)' },
-  { id: 'website', nameEn: 'Websites & Portals' },
-  { id: 'sales', nameEn: 'E-Commerce & Sales Systems' },
-  { id: 'erp', nameEn: 'ERP Systems' },
-  { id: 'crm', nameEn: 'CRM Systems' },
-  { id: 'pos', nameEn: 'POS Systems' },
-  { id: 'app', nameEn: 'Mobile Applications' },
-  { id: 'marketing', nameEn: 'Digital Marketing' },
-  { id: 'branding', nameEn: 'Brand Development' }
+  { id: 'all', nameEn: 'All Work' },
+  { id: 'websites', nameEn: 'Websites' },
+  { id: 'software', nameEn: 'Software & Programs' },
+  { id: 'tenders', nameEn: 'Tenders' }
 ];
 
 /* -------------------------------------------------------------
@@ -1857,6 +4217,11 @@ function initInteractivePortfolio() {
 
   const isRTL = document.documentElement.dir === 'rtl' || document.documentElement.lang === 'ar';
   const activeProjects = isRTL ? AR_PORTFOLIO_PROJECTS : EN_PORTFOLIO_PROJECTS;
+  // Every count on the page is read from the data, never typed by hand.
+  const projectTotal = activeProjects.filter((p) => p.group !== 'tenders').length;
+  const tenderTotal = activeProjects.filter((p) => p.group === 'tenders').length;
+  document.querySelectorAll('[data-portfolio-count]').forEach((el) => { el.textContent = projectTotal; });
+  document.querySelectorAll('[data-tender-count]').forEach((el) => { el.textContent = tenderTotal; });
   const activeFilters = isRTL ? AR_SERVICE_FILTERS : EN_SERVICE_FILTERS;
   let activeFilter = 'all';
   let searchQuery = '';
@@ -1895,7 +4260,10 @@ function initInteractivePortfolio() {
     btn.type = 'button';
     btn.className = `portfolio-filter-btn ${filter.id === 'all' ? 'active' : ''}`;
     btn.setAttribute('data-filter-id', filter.id);
-    btn.textContent = isRTL ? filter.nameAr : filter.nameEn;
+    const groupCount = filter.id === 'all'
+      ? activeProjects.length
+      : activeProjects.filter((p) => p.group === filter.id).length;
+    btn.textContent = `${isRTL ? filter.nameAr : filter.nameEn} (${groupCount})`;
     
     btn.addEventListener('click', () => {
       filterRow.querySelectorAll('.portfolio-filter-btn').forEach((b) => b.classList.remove('active'));
@@ -1925,29 +4293,7 @@ function initInteractivePortfolio() {
     const q = searchQuery.toLowerCase().trim();
 
     const filtered = activeProjects.filter((p) => {
-      let categoryMatch = false;
-      if (isRTL) {
-        if (activeFilter === 'all') {
-          categoryMatch = true;
-        } else if (activeFilter === 'websites') {
-          categoryMatch = p.category === 'portals' || p.category === 'websites' || p.services?.includes('website');
-        } else if (activeFilter === 'ecommerce') {
-          categoryMatch = p.category === 'ecommerce' || p.services?.includes('ecommerce') || p.services?.includes('store') || p.services?.includes('sales');
-        } else if (activeFilter === 'web-apps') {
-          categoryMatch = p.category === 'medical' || p.category === 'web-apps' || p.services?.includes('booking') || p.services?.includes('app');
-        } else if (activeFilter === 'software-systems') {
-          categoryMatch = p.category === 'erp' || p.category === 'software-systems' || p.services?.includes('erp') || p.services?.includes('crm') || p.services?.includes('pos');
-        } else if (activeFilter === 'mobile-apps') {
-          categoryMatch = p.services?.includes('mobile') || p.services?.includes('app') || (p.descriptionEn && p.descriptionEn.toLowerCase().includes('mobile'));
-        } else if (activeFilter === 'ui-ux') {
-          categoryMatch = p.services?.includes('design') || p.services?.includes('ui') || p.services?.includes('branding') || (p.descriptionEn && p.descriptionEn.toLowerCase().includes('design'));
-        } else if (activeFilter === 'other-solutions') {
-          categoryMatch = p.category === 'tenders' || p.category === 'other-solutions' || p.services?.includes('tenders') || p.services?.includes('seo') || p.services?.includes('marketing') || p.services?.includes('qa');
-        }
-      } else {
-        categoryMatch = activeFilter === 'all' || (Array.isArray(p.services) && p.services.includes(activeFilter));
-      }
-      if (!categoryMatch) return false;
+      if (activeFilter !== 'all' && p.group !== activeFilter) return false;
 
       // Search match
       if (!q) return true;
@@ -2152,7 +4498,7 @@ function openProjectModal(project, isRTL) {
   document.getElementById('modal-project-category').textContent = isRTL ? project.categoryNameAr : project.categoryNameEn;
   document.getElementById('modal-project-title').textContent = isRTL ? project.nameAr : project.nameEn;
   document.getElementById('modal-project-domain').textContent = project.domain;
-  document.getElementById('modal-project-link').href = project.domain.startsWith('http') ? project.domain : `https://${project.domain}`;
+  document.getElementById('modal-project-link').href = project.linkUrl || (project.domain.startsWith('http') ? project.domain : `https://${project.domain}`);
   document.getElementById('modal-project-status').textContent = isRTL ? project.statusAr : project.statusEn;
   document.getElementById('modal-project-description').textContent = isRTL ? project.descriptionAr : project.descriptionEn;
   document.getElementById('modal-project-role').textContent = `${isRTL ? 'الدور: ' : 'Role: '}${isRTL ? project.roleAr : project.roleEn}`;
@@ -3352,7 +5698,7 @@ function initGlobalMobileAppNavigation() {
       <div class="space-y-2">
         
         <!-- Tenders Link -->
-        <a href="${isAr ? '/ar/tenders/awarded-tenders.html' : '/en/tenders/awarded-tenders.html'}" class="w-full p-3.5 rounded-2xl bg-[#0B1F16]/90 border border-emerald-950/90 hover:border-[#C6A15B]/50 flex items-center justify-between transition-all active:scale-[0.98] text-start group cursor-pointer">
+        <a href="${isAr ? '/ar/tenders/tender-case-studies.html' : '/en/tenders/tender-case-studies.html'}" class="w-full p-3.5 rounded-2xl bg-[#0B1F16]/90 border border-emerald-950/90 hover:border-[#C6A15B]/50 flex items-center justify-between transition-all active:scale-[0.98] text-start group cursor-pointer">
           <div class="flex items-center gap-3">
             <div class="w-9 h-9 rounded-xl bg-[#07130D] border border-emerald-500/20 flex items-center justify-center shrink-0 text-[#E5C78B]">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>

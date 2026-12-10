@@ -564,11 +564,11 @@ Replaced narrow centered containers (`max-w-4xl`, `max-w-5xl`, `max-w-7xl`) with
   - Added prominently above the project showcase in `/en/portfolio/index.html` and inside `#portfolio` on `/index.html` & `/en/index.html` with the exact required heading (`More Than 100 Projects. Just a Glimpse of Our Work.`) and explanatory body text.
 
 #### 4. English Tenders Section Update (`400+` & Complete Parity with Pre-Existing Arabic Updates)
-- Synchronized `/en/tenders/awarded-tenders.html`, `/en/tenders/index.html`, all 35 `/en/tenders/case-*.html` pages, `/index.html`, `/en/index.html`, and `!isAr` modal rendering in `tenders-showcase.js`:
+- Synchronized `/en/tenders/tender-case-studies.html`, `/en/tenders/index.html`, all 35 `/en/tenders/case-*.html` pages, `/index.html`, `/en/index.html`, and `!isAr` modal rendering in `tenders-showcase.js`:
   - Featured the exact headline badge & metric title: **`400+ Tenders Prepared, Written, Formatted & Reviewed`**.
   - Added the **Professional Clarification on Tenders Track Record** banner explaining that the showcased tenders represent a limited selection from 400+ tenders and technical projects across government ministries and authorities—not a complete list of engagements and not claiming all 400+ were awarded.
   - Updated the 3-column verified metrics banner to match Arabic: **`400+`** (`400+ Tenders Prepared, Written, Formatted & Reviewed`), **`50+`** (`Projects Awarded by Government Entities`), and **`60+`** (`Government & Sovereign Entities`).
-  - Removed `#tenders-status-filters` tabs, neutralized per-card and modal status badges (`Successfully Awarded`, `Under Technical Evaluation`, `Proposal Prepared & Submitted`) to **`Government Tender`**, localized stray Arabic duration/date strings (`سنة ميلادية واحدة (12 شهراً)` → `12 Months (1 Year)`), and expanded `/en/tenders/awarded-tenders.html` to a Full-Width 4-column grid (`xl:grid-cols-4`).
+  - Removed `#tenders-status-filters` tabs, neutralized per-card and modal status badges (`Successfully Awarded`, `Under Technical Evaluation`, `Proposal Prepared & Submitted`) to **`Government Tender`**, localized stray Arabic duration/date strings (`سنة ميلادية واحدة (12 شهراً)` → `12 Months (1 Year)`), and expanded `/en/tenders/tender-case-studies.html` to a Full-Width 4-column grid (`xl:grid-cols-4`).
 
 #### 5. Global English Navigation & Mobile Bar Deduplication
 - Stripped legacy stacked/duplicate `<nav class="fixed bottom-0 ...">` blocks across English pages so `initGlobalMobileAppNavigation()` in `main.js` renders a single clean mobile navigation bar and bottom sheets, and fixed duplicate `id="tenders"` on `/index.html` (`#knowledge-hub` vs `#tenders`).
@@ -581,8 +581,8 @@ Replaced narrow centered containers (`max-w-4xl`, `max-w-5xl`, `max-w-7xl`) with
 
 1. **Specialized 112-Article Technical & Tender Knowledge Library (`/ar/articles/`)**:
    - `/ar/articles/` already contained **112** specialized `.html` guides + `/ar/articles/index.html` spanning all 12 tracks (Saudi Tenders & Etimad, WordPress, Shopify, Drupal, Magento, Joomla, OpenCart, Salla, Zid, Angular, React.js, and Node.js) with Arabic SVG diagrams (`*-guide.svg`). This was synchronized **from Arabic into English** during this phase.
-2. **Government & Technical Tenders `400+ / 50+ / 60+` Framing (`/ar/tenders/awarded-tenders.html` & `/ar/index.html`)**:
-   - `/ar/tenders/awarded-tenders.html` already featured the updated title (`المناقصات الحكومية والتقنية`), the professional clarification notice (`تنويه مهني حول سابقة أعمال المناقصات`), the 3 verified metrics (`400+ مناقصة تم إعدادها وكتابتها وتنسيقها ومراجعتها`, `50+ مشروعًا تمت ترسيته من جهات حكومية`, `60+ جهة حكومية وسيادية`), removal of award-status filter buttons, and neutral `منافسة حكومية` card badges. These updates were ported **from Arabic into English** during this phase.
+2. **Government & Technical Tenders `400+ / 50+ / 60+` Framing (`/ar/tenders/tender-case-studies.html` & `/ar/index.html`)**:
+   - `/ar/tenders/tender-case-studies.html` already featured the updated title (`المناقصات الحكومية والتقنية`), the professional clarification notice (`تنويه مهني حول سابقة أعمال المناقصات`), the 3 verified metrics (`400+ مناقصة تم إعدادها وكتابتها وتنسيقها ومراجعتها`, `50+ مشروعًا تمت ترسيته من جهات حكومية`, `60+ جهة حكومية وسيادية`), removal of award-status filter buttons, and neutral `منافسة حكومية` card badges. These updates were ported **from Arabic into English** during this phase.
 3. **Interactive Cinematic CV Homepage & Independent Section Architecture (`/ar/index.html`, `/ar/cv/`, `/ar/portfolio/`, `/ar/certifications/`, `/ar/contact/`)**:
    - `/ar/index.html` already featured the interactive full-screen chapter-based CV & professional identity experience alongside standalone Arabic section hubs.
 4. **Pending Enhancements Not Yet Applied to `/ar/` (Deferred per Strict Instructions)**:
@@ -599,7 +599,7 @@ Replaced narrow centered containers (`max-w-4xl`, `max-w-5xl`, `max-w-7xl`) with
 | **Homepage** | Interactive full-screen chapters CV/Identity experience (`/ar/index.html`); 16 portfolio items; `400+` tenders metrics (**Untouched in this phase**) | Updated `/index.html` & `/en/index.html` with `400+` tenders metrics & clarification, `100+` projects notice, 25 `web.html` portfolio items, `112` articles link, `93` services link, and deduplicated mobile nav | Port `100+ Projects` notice + 25 `web.html` projects to `/ar/index.html`; optionally port full-screen chapter interactions to `/index.html` if unified homepage UX is desired |
 | **CV** | Standalone print-ready Arabic CV at `/ar/cv/index.html` with full career timeline, responsibilities, skills & MIS degree (**Untouched**) | Standalone print-ready English CV at `/en/cv/index.html` with clean single header/footer, `400+` tenders metric alignment, and PDF download | Keep career milestones synchronized across both languages whenever new roles or achievements are added; strip legacy static mobile `<nav>` in `/ar/cv/index.html` |
 | **Portfolio** | `/ar/portfolio/index.html` + `AR_PORTFOLIO_PROJECTS` (`16` projects, `max-w-7xl`, no `100+` scope banner) (**Untouched**) | Full-Width `max-w-[1920px]` `/en/portfolio/index.html` + `EN_PORTFOLIO_PROJECTS` with **all 25 verified `web.html` projects**, 13 country pills, 8 service filters, and prominent `"More Than 100 Projects. Just a Glimpse of Our Work."` notice | Localize the 13 newly imported `web.html` projects into Arabic (`AR_PORTFOLIO_PROJECTS`), upgrade `/ar/portfolio/index.html` to Full-Width `max-w-[1920px]`, and add the Arabic `"أكثر من 100 مشروع"` scope banner |
-| **Tenders** | Pre-existing `400+ / 50+ / 60+` metrics, professional clarification notice, removed status filter tabs, neutral `منافسة حكومية` badges (`max-w-7xl`) (**Untouched**) | **Fully Synchronized** + Full-Width `max-w-[1920px]` on `/en/tenders/awarded-tenders.html`, `/en/tenders/index.html`, and all 35 `case-*.html` pages; exact `"400+ Tenders Prepared, Written, Formatted & Reviewed"` headline; `50+` & `60+` metrics; clarification notice; neutral `Government Tender` badges; localized English durations | Upgrade `/ar/tenders/awarded-tenders.html`, `/ar/tenders/index.html`, and `/ar/tenders/case-*.html` containers from `max-w-7xl`/`max-w-5xl` to Full-Width `max-w-[1920px]` (`xl:grid-cols-4` cards) |
+| **Tenders** | Pre-existing `400+ / 50+ / 60+` metrics, professional clarification notice, removed status filter tabs, neutral `منافسة حكومية` badges (`max-w-7xl`) (**Untouched**) | **Fully Synchronized** + Full-Width `max-w-[1920px]` on `/en/tenders/tender-case-studies.html`, `/en/tenders/index.html`, and all 35 `case-*.html` pages; exact `"400+ Tenders Prepared, Written, Formatted & Reviewed"` headline; `50+` & `60+` metrics; clarification notice; neutral `Government Tender` badges; localized English durations | Upgrade `/ar/tenders/tender-case-studies.html`, `/ar/tenders/index.html`, and `/ar/tenders/case-*.html` containers from `max-w-7xl`/`max-w-5xl` to Full-Width `max-w-[1920px]` (`xl:grid-cols-4` cards) |
 | **Certifications** | Standalone gallery at `/ar/certifications/index.html` showcasing 27+ accredited certificates (AWS, Google, IBM, Meta, NIIT, ITI) with Lightbox (**Untouched**) | Standalone gallery at `/en/certifications/index.html` with clean Full-Width header/footer, 27+ original certificates & Lightbox | Optional Full-Width `max-w-[1920px]` gallery grid upgrade on both `/ar/certifications/` and `/en/certifications/` |
 | **Services** | `/ar/services/index.html` + 93 `/ar/services/*.html` pages with centered `max-w-7xl` / `max-w-5xl` layout (**Untouched**) | **Upgraded to Full-Width `max-w-[1920px]`** across `/en/services/index.html` and all **93** `/en/services/*.html` pages with sticky domain/blueprint sidebars, full-width architecture diagrams, and multi-column deliverables/workflow grids | Port the Full-Width 12-column sticky-sidebar & multi-column grid template (with RTL logical classes) to `/ar/services/index.html` and all 93 `/ar/services/*.html` pages |
 | **Articles** | Pre-existing **112** specialized `.html` guides + `/ar/articles/index.html` across 12 tracks in centered `max-w-7xl` / `max-w-4xl` layout (**Untouched**) | **Fully Synchronized (112 Guides)** + **Upgraded to Full-Width 3-Column Layout (`max-w-[1920px]`)** across `/en/articles/index.html` and all **112** `/en/articles/*.html` pages (`lg:col-span-3` sticky TOC + `lg:col-span-6 max-w-[75ch]` prose + `lg:col-span-3` sticky service CTA) + English SVGs | Port the Full-Width 3-column editorial & technical layout (`max-w-[1920px]` + `max-w-[75ch]` center prose) to `/ar/articles/index.html` and all 112 `/ar/articles/*.html` pages |
@@ -619,11 +619,11 @@ To port today's English enhancements cleanly to **Arabic (`/ar/`)** in the next 
    - Translate the 13 newly imported `web.html` project descriptions and highlights into Arabic inside `AR_PORTFOLIO_PROJECTS` in `/public/assets/js/main.js` (bringing Arabic from 16 to all 25 verified projects with zero duplicates).
    - Add the Arabic counterpart of the `"More Than 100 Projects. Just a Glimpse of Our Work."` notice banner above `#interactive-portfolio-container` in `/ar/portfolio/index.html` and `/ar/index.html`.
 3. **Arabic Static Mobile Bar Cleanup & Tenders Full-Width Grid**:
-   - Remove redundant hardcoded `<nav class="fixed bottom-0 ...">` blocks from `/ar/**/*.html` so `initGlobalMobileAppNavigation()` in `main.js` serves as the single unified mobile navigation bar, and widen `/ar/tenders/awarded-tenders.html` to `max-w-[1920px]` (`xl:grid-cols-4`).
+   - Remove redundant hardcoded `<nav class="fixed bottom-0 ...">` blocks from `/ar/**/*.html` so `initGlobalMobileAppNavigation()` in `main.js` serves as the single unified mobile navigation bar, and widen `/ar/tenders/tender-case-studies.html` to `max-w-[1920px]` (`xl:grid-cols-4`).
 
 #### 2. Scalable Multi-Locale Architecture (`/fr/`, `/de/`, `/es/`, etc.)
 1. **URL & Directory Convention**:
-   - Maintain deterministic static paths per locale: `/{locale}/index.html`, `/{locale}/services/{slug}.html`, `/{locale}/articles/{slug}.html`, `/{locale}/portfolio/index.html`, `/{locale}/tenders/awarded-tenders.html`, `/{locale}/tenders/case-{slug}.html`, `/{locale}/cv/index.html`, `/{locale}/certifications/index.html`, and `/{locale}/contact/index.html` (with slugs kept in canonical English kebab-case across all locales so counterpart resolution is O(1)).
+   - Maintain deterministic static paths per locale: `/{locale}/index.html`, `/{locale}/services/{slug}.html`, `/{locale}/articles/{slug}.html`, `/{locale}/portfolio/index.html`, `/{locale}/tenders/tender-case-studies.html`, `/{locale}/tenders/case-{slug}.html`, `/{locale}/cv/index.html`, `/{locale}/certifications/index.html`, and `/{locale}/contact/index.html` (with slugs kept in canonical English kebab-case across all locales so counterpart resolution is O(1)).
 2. **Centralized Locale Dictionaries & Content Schemas**:
    - Extract UI chrome strings (8-pillar header, mega-menu headings, filter labels, CTAs, footer legal copy, mobile bottom-sheet labels, and mandatory Portfolio `100+` / Tenders `400+` disclaimers) into `scripts/locales/{locale}.ts`.
    - Store structured domain records (`ServiceDef`, `ArticleItem`, `PortfolioProject`, `TenderCase`) keyed by canonical `slug` with per-locale content maps (`Record<LocaleCode, LocalizedFields>`), ensuring adding a new language never duplicates layout HTML or business logic.
@@ -721,7 +721,7 @@ To port today's English enhancements cleanly to **Arabic (`/ar/`)** in the next 
   - فهارس الخدمات: `/ar/services/index.html` و `/en/services/index.html`
   - جميع صفحات الخدمات الفردية الـ 93 في كلا اللغتين (186 صفحة خدمة).
 - **صفحات المناقصات**:
-  - الفهارس والمشاريع الترسية: `/ar/tenders/index.html` و `/en/tenders/index.html` و `awarded-tenders.html`
+  - الفهارس والمشاريع الترسية: `/ar/tenders/index.html` و `/en/tenders/index.html` و `tender-case-studies.html`
   - جميع دراسات الحالة للمناقصات الحكومية (35 حالة دراسية في كل لغة).
 - **صفحات المقالات**:
   - المكتبة المعرفية: `/ar/articles/index.html` و `/en/articles/index.html`
@@ -895,7 +895,7 @@ To port today's English enhancements cleanly to **Arabic (`/ar/`)** in the next 
   - نافذة عرض منبثقة تفاعلية (Modal Case Study) لشرح تفاصيل كل مشروع.
   - لا تحتوي على مناقصات أو شهادات أو مقالات.
 
-#### ج. صفحة المناقصات – Tenders (`/ar/tenders/awarded-tenders.html` & `/en/tenders/awarded-tenders.html`)
+#### ج. صفحة المناقصات – Tenders (`/ar/tenders/tender-case-studies.html` & `/en/tenders/tender-case-studies.html`)
 - **المحتوى**:
   - 34 مناقصة وعطاء حكومي موثق ومدروس عبر منصة اعتماد والجهات السيادية السعودية (سدايا، أمانة الرياض، الهيئة الملكية بينبع، الحرس الوطني، صندوق التنمية العقارية، إلخ).
   - بطاقات مستقلة بأرقام المناقصات المرجعية، نطاق العمل، مدة التعاقد، وفحص الجودة والامتثال (Bid QA).
@@ -928,7 +928,7 @@ To port today's English enhancements cleanly to **Arabic (`/ar/`)** in the next 
 2. **الخدمات – Services** (`/ar/services/index.html` أو `/en/services/index.html`)
 3. **السيرة الذاتية – CV** (`/ar/cv/index.html` أو `/en/cv/index.html`)
 4. **الأعمال والمشاريع – Portfolio** (`/ar/portfolio/index.html` أو `/en/portfolio/index.html`)
-5. **المناقصات – Tenders** (`/ar/tenders/awarded-tenders.html` أو `/en/tenders/awarded-tenders.html`)
+5. **المناقصات – Tenders** (`/ar/tenders/tender-case-studies.html` أو `/en/tenders/tender-case-studies.html`)
 6. **الشهادات – Certifications** (`/ar/certifications/index.html` أو `/en/certifications/index.html`)
 7. **المقالات – Articles** (`/ar/articles/index.html` أو `/en/articles/index.html`)
 8. **تواصل معي – Contact** (`/ar/contact/index.html` أو `/en/contact/index.html`)
@@ -943,7 +943,7 @@ To port today's English enhancements cleanly to **Arabic (`/ar/`)** in the next 
 
 ### 4. مزامنة الصفحتين الرئيسيتين (`ar/index.html` و `index.html`)
 - تم إنهاء قسم `#portfolio` بزر توجيه أنيق لصفحة المشاريع المستقلة.
-- تم فصل قسم `#tenders` ليصبح قسماً مستقلاً تماماً برابط صريح إلى `/ar/tenders/awarded-tenders.html`.
+- تم فصل قسم `#tenders` ليصبح قسماً مستقلاً تماماً برابط صريح إلى `/ar/tenders/tender-case-studies.html`.
 - تم تحويل قسم `#resume` إلى بطاقة نظرة تنفيذية سريعة (Executive Profile Snapshot) تبرز الأرقام الرئيسية (200+ مناقصة، 27+ شهادة، 4+ سنوات خبرة) وتوجه الزائر بزر واضح لصفحة السيرة الذاتية المستقلة `/ar/cv/index.html` مع إتاحة تحميل ملف الـ PDF.
 
 ---
