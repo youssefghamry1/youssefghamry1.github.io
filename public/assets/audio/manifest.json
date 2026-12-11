@@ -97,6 +97,11 @@
     "opencart-multi-store-guide": "opencart-multi-store-guide-en.mp3",
     "drupal-security-best-practices": "drupal-security-best-practices-en.mp3",
     "zid-pay-gateways-and-settlements": "zid-pay-gateways-and-settlements-en.mp3",
-    "joomla-seo-best-practices": "joomla-seo-best-practices-en.mp3"
+    "joomla-seo-best-practices": "joomla-seo-best-practices-en.mp3",
+    "opencart-payment-methods": "opencart-payment-methods-en.mp3",
+    "reactjs-state-management-comparison": "reactjs-state-management-comparison-en.mp3",
+    "opencart-theme-design": "opencart-theme-design-en.mp3",
+    "angular-deferrable-views-guide": "angular-deferrable-views-guide-en.mp3",
+    "nodejs-event-driven-microservices-kafka": "nodejs-event-driven-microservices-kafka-en.mp3"
   }
 }
