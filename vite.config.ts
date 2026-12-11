@@ -29,6 +29,7 @@ function getHtmlInputs(): Record<string, string> {
     'en/seo',
     'ar/seo',
     'en/full-stack',
+    'en/automation',
     'ar/full-stack',
     'en/media-buying',
     'ar/media-buying',
