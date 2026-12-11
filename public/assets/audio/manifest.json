@@ -127,6 +127,11 @@
     "reactjs-testing-strategy": "reactjs-testing-strategy-en.mp3",
     "joomla-multilingual-website-guide": "joomla-multilingual-website-guide-en.mp3",
     "nodejs-rest-api-with-express-and-typescript": "nodejs-rest-api-with-express-and-typescript-en.mp3",
-    "angular-enterprise-architecture-and-nx-monorepo": "angular-enterprise-architecture-and-nx-monorepo-en.mp3"
+    "angular-enterprise-architecture-and-nx-monorepo": "angular-enterprise-architecture-and-nx-monorepo-en.mp3",
+    "woocommerce-store-setup": "woocommerce-store-setup-en.mp3",
+    "reactjs-modern-hooks-guide": "reactjs-modern-hooks-guide-en.mp3",
+    "drupal-headless-decoupled-architecture": "drupal-headless-decoupled-architecture-en.mp3",
+    "what-is-reactjs": "what-is-reactjs-en.mp3",
+    "nodejs-nestjs-enterprise-architecture": "nodejs-nestjs-enterprise-architecture-en.mp3"
   }
 }
