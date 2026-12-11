@@ -107,6 +107,11 @@
     "joomla-security-and-maintenance": "joomla-security-and-maintenance-en.mp3",
     "reactjs-server-components-nextjs": "reactjs-server-components-nextjs-en.mp3",
     "nodejs-security-best-practices": "nodejs-security-best-practices-en.mp3",
-    "nodejs-docker-and-microservices": "nodejs-docker-and-microservices-en.mp3"
+    "nodejs-docker-and-microservices": "nodejs-docker-and-microservices-en.mp3",
+    "joomla-vs-wordpress": "joomla-vs-wordpress-en.mp3",
+    "reactjs-performance-optimization": "reactjs-performance-optimization-en.mp3",
+    "what-is-wordpress": "what-is-wordpress-en.mp3",
+    "nodejs-streams-and-buffers": "nodejs-streams-and-buffers-en.mp3",
+    "joomla-speed-optimization": "joomla-speed-optimization-en.mp3"
   }
 }
