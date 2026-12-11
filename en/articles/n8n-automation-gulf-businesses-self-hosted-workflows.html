@@ -2,6 +2,22 @@
 <html lang="en" dir="ltr" class="dark">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+          var theme = saved || (prefersLight ? 'light' : 'dark');
+          if (theme === 'light') {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.classList.add('light');
+          } else {
+            document.documentElement.classList.remove('light');
+            document.documentElement.classList.add('dark');
+          }
+        } catch(e) {}
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>n8n for Gulf Businesses: Self-Hosted Automation, Data Residency and Workflows That Survive Production | Youssef Ghamry</title>
     <meta name="description" content="A practical guide to running n8n in a Gulf business: self-hosting and data residency, the production setup that holds up, the integrations that matter (Salla, Zid, WhatsApp, ZATCA, Odoo), and how to design workflows that survive real traffic." />

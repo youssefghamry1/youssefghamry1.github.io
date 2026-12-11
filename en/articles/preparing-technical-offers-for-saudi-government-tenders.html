@@ -2,6 +2,22 @@
 <html lang="en" dir="ltr" class="dark">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+          var theme = saved || (prefersLight ? 'light' : 'dark');
+          if (theme === 'light') {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.classList.add('light');
+          } else {
+            document.documentElement.classList.remove('light');
+            document.documentElement.classList.add('dark');
+          }
+        } catch(e) {}
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Preparing Compliant Technical Offers for Saudi Government Tenders on Etimad | Youssef Ghamry</title>
     <meta name="description" content="End-to-end authoring playbook for winning technical proposals under Saudi GTPL &amp; Etimad: technical scorecard alignment, DGA/NCA/NDMO localization, local content narratives, evidence packages, and Red Team compliance assurance." />

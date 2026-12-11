@@ -2,6 +2,22 @@
 <html lang="ar" dir="rtl" class="dark">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+          var theme = saved || (prefersLight ? 'light' : 'dark');
+          if (theme === 'light') {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.classList.add('light');
+          } else {
+            document.documentElement.classList.remove('light');
+            document.documentElement.classList.add('dark');
+          }
+        } catch(e) {}
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>كيف تعد مصفوفة الامتثال (Compliance Matrix) الخالية من الأخطاء لاجتياز تدقيق اللجان؟ | يوسف غمري</title>
     <meta name="description" content="الدليل الهندسي لبناء مصفوفة الامتثال في المناقصات: استخراج أفعال الإلزام، هيكل الأعمدة الستة، تضمين إجابات الملحقات، معالجة الفجوات والبدائل، والربط الآلي بأرقام الصفحات." />

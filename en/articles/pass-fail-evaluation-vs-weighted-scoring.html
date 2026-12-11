@@ -2,6 +2,22 @@
 <html lang="en" dir="ltr" class="dark">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+          var theme = saved || (prefersLight ? 'light' : 'dark');
+          if (theme === 'light') {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.classList.add('light');
+          } else {
+            document.documentElement.classList.remove('light');
+            document.documentElement.classList.add('dark');
+          }
+        } catch(e) {}
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Pass/Fail Evaluation vs. Weighted Technical-Financial Scoring: Procurement Award Models | Youssef Ghamry</title>
     <meta name="description" content="Strategic comparison of procurement award methodologies: Lowest Compliant Bid (Pass/Fail), Two-Envelope Minimum Technical Threshold, and Best-Value Weighted Combined Scoring (e.g. 70/30 or 60/40) with worked math." />

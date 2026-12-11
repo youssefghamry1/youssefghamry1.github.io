@@ -2,6 +2,22 @@
 <html lang="en" dir="ltr" class="dark">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+          var theme = saved || (prefersLight ? 'light' : 'dark');
+          if (theme === 'light') {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.classList.add('light');
+          } else {
+            document.documentElement.classList.remove('light');
+            document.documentElement.classList.add('dark');
+          }
+        } catch(e) {}
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Make vs Zapier vs n8n in 2026: Choosing an Automation Platform for a Gulf Business | Youssef Ghamry</title>
     <meta name="description" content="A working comparison of Make, Zapier and n8n for Gulf businesses in 2026: how each one charges, where each is strongest, what data residency and compliance mean for each, how AI steps changed the picture, and a checklist for choosing between them." />

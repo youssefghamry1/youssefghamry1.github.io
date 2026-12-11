@@ -2,6 +2,22 @@
 <html lang="ar" dir="rtl" class="dark">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+          var theme = saved || (prefersLight ? 'light' : 'dark');
+          if (theme === 'light') {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.classList.add('light');
+          } else {
+            document.documentElement.classList.remove('light');
+            document.documentElement.classList.add('dark');
+          }
+        } catch(e) {}
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>تجنب الاستبعاد الإلزامي في المناقصات: 12 فخاً نظامياً قاتلاً وضوابط الوقاية منها | يوسف غمري</title>
     <meta name="description" content="الدليل النظامي لمنع الاستبعاد التلقائي في المناقصات الحكومية والخاصة: المادة 30 وتسريب الأسعار، أخطاء الضمان البنكي، انتهاء الشهادات، التحفظات المخفية، وتعديل جداول BOQ." />

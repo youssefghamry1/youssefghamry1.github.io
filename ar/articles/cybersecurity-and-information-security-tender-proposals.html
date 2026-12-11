@@ -2,6 +2,22 @@
 <html lang="ar" dir="rtl" class="dark">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+          var theme = saved || (prefersLight ? 'light' : 'dark');
+          if (theme === 'light') {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.classList.add('light');
+          } else {
+            document.documentElement.classList.remove('light');
+            document.documentElement.classList.add('dark');
+          }
+        } catch(e) {}
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>إعداد العروض الفنية لمناقصات الأمن السيبراني وأمن المعلومات: ضوابط NCA ECC وISO 27001 وSOC | يوسف غمري</title>
     <meta name="description" content="الدليل المتخصص لمناقصات الأمن السيبراني (SOC, GRC, IAM, VAPT): مطابقة ضوابط الهيئة الوطنية للأمن السيبراني ECC وCCC، سيادة البيانات PDPL، مؤشرات الاستجابة للحوادث، وتأهيل التراخيص." />

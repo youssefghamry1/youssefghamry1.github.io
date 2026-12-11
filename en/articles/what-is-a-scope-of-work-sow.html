@@ -2,6 +2,22 @@
 <html lang="en" dir="ltr" class="dark">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+          var theme = saved || (prefersLight ? 'light' : 'dark');
+          if (theme === 'light') {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.classList.add('light');
+          } else {
+            document.documentElement.classList.remove('light');
+            document.documentElement.classList.add('dark');
+          }
+        } catch(e) {}
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>What Is a Scope of Work (SOW)? Structure, Deliverables, and Boundary Protection | Youssef Ghamry</title>
     <meta name="description" content="Comprehensive guide to Scope of Work (SOW) architecture: the 6 core SOW pillars, measurable acceptance criteria, managing Out-of-Scope boundaries without triggering rejection, and preventing scope creep." />

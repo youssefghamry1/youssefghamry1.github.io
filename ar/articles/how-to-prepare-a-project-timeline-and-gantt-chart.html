@@ -2,6 +2,22 @@
 <html lang="ar" dir="rtl" class="dark">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+          var theme = saved || (prefersLight ? 'light' : 'dark');
+          if (theme === 'light') {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.classList.add('light');
+          } else {
+            document.documentElement.classList.remove('light');
+            document.documentElement.classList.add('dark');
+          }
+        } catch(e) {}
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>كيف تعد الجدول الزمني ومخطط جانت (Gantt Chart) الاحترافي في العروض الفنية؟ | يوسف غمري</title>
     <meta name="description" content="دليل تخطيط المشاريع في المناقصات: بناء هيكل تجزئة العمل WBS، تحليل المسار الحرج، إدراج بوابات مراجعة العميل، وتنسيق مخطط جانت بصرياً للجان الفحص." />

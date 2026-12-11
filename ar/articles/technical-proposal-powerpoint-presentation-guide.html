@@ -2,6 +2,22 @@
 <html lang="ar" dir="rtl" class="dark">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+          var theme = saved || (prefersLight ? 'light' : 'dark');
+          if (theme === 'light') {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.classList.add('light');
+          } else {
+            document.documentElement.classList.remove('light');
+            document.documentElement.classList.add('dark');
+          }
+        } catch(e) {}
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>دليل تصميم عروض PowerPoint للعرض الفني ومناقشات القائمة المختصرة (Shortlist Defense) | يوسف غمري</title>
     <meta name="description" content="الدليل التنفيذي لبناء عروض الباوربوينت لمناقشات المناقصات: هيكلة 15 شريحة، تجنب حشو النصوص، إخراج التجارب الحية، التوافق مع العرض المكتوب، وإدارة أسئلة اللجنة الفنية." />

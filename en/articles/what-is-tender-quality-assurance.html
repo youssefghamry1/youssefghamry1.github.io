@@ -2,6 +2,22 @@
 <html lang="en" dir="ltr" class="dark">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+          var theme = saved || (prefersLight ? 'light' : 'dark');
+          if (theme === 'light') {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.classList.add('light');
+          } else {
+            document.documentElement.classList.remove('light');
+            document.documentElement.classList.add('dark');
+          }
+        } catch(e) {}
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>What Is Tender Quality Assurance (Tender QA)? Governance, Checklists &amp; Bidding | Youssef Ghamry</title>
     <meta name="description" content="Definitive guide to Tender Quality Assurance (Tender QA): the difference between proofreading and engineering bid QA, the 5-gate inspection framework, eliminating disqualification defects, and protecting technical scores." />

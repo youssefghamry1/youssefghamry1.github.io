@@ -2,6 +2,22 @@
 <html lang="en" dir="ltr" class="dark">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+          var theme = saved || (prefersLight ? 'light' : 'dark');
+          if (theme === 'light') {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.classList.add('light');
+          } else {
+            document.documentElement.classList.remove('light');
+            document.documentElement.classList.add('dark');
+          }
+        } catch(e) {}
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Technical Engineering &amp; Tender Knowledge Hub (172 Guides) | Youssef Ghamry</title>
     <meta name="description" content="Explore 172 authoritative technical engineering and Saudi Etimad tender guides across JavaScript, TypeScript, PHP 8.5, Laravel, Symfony, React.js, Vue.js, Angular, Node.js, WordPress, Drupal, and Shopify." />
