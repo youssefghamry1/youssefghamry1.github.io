@@ -51,7 +51,8 @@
   function build(file) {
     injectStyles();
     var wrap = document.createElement('div');
-    wrap.className = 'p-4 rounded-2xl bg-black/40 border border-[#C6A15B]/40 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4';
+    wrap.className = 'p-4 rounded-2xl border border-[#C6A15B]/40 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4';
+    wrap.style.backgroundColor = '#07130D';
 
     var label = document.createElement('div');
     label.className = 'text-xs font-bold uppercase tracking-widest text-[#E5C78B] shrink-0';
@@ -79,7 +80,7 @@
     track.className = 'ap-range flex-1 min-w-0';
 
     var time = document.createElement('div');
-    time.className = 'ap-time shrink-0 font-mono text-[11px] text-slate-400';
+    time.className = 'ap-time shrink-0 font-mono text-[11px] text-slate-300';
     time.setAttribute('dir', 'ltr');
     time.textContent = '0:00 / 0:00';
 
