@@ -122,6 +122,11 @@
     "angular-security-and-best-practices": "angular-security-and-best-practices-en.mp3",
     "shopify-store-setup": "shopify-store-setup-en.mp3",
     "what-is-angular": "what-is-angular-en.mp3",
-    "angular-testing-best-practices": "angular-testing-best-practices-en.mp3"
+    "angular-testing-best-practices": "angular-testing-best-practices-en.mp3",
+    "what-is-joomla": "what-is-joomla-en.mp3",
+    "reactjs-testing-strategy": "reactjs-testing-strategy-en.mp3",
+    "joomla-multilingual-website-guide": "joomla-multilingual-website-guide-en.mp3",
+    "nodejs-rest-api-with-express-and-typescript": "nodejs-rest-api-with-express-and-typescript-en.mp3",
+    "angular-enterprise-architecture-and-nx-monorepo": "angular-enterprise-architecture-and-nx-monorepo-en.mp3"
   }
 }
