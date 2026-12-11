@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://youssefghamry.com/sitemap.xml
+Sitemap: https://youssefghamry1.github.io/sitemap.xml
