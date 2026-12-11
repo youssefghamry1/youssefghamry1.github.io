@@ -44,7 +44,9 @@
     return m + ':' + (s < 10 ? '0' + s : s);
   }
 
-  fetch('/assets/audio/manifest.json', { cache: 'no-store' })
+  var MANIFEST_URL = isAr ? '/assets/audio/manifest-ar.json' : '/assets/audio/manifest.json';
+
+  fetch(MANIFEST_URL, { cache: 'no-store' })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (m) {
       if (!m || !m.articles || !m.articles[slug]) return;
