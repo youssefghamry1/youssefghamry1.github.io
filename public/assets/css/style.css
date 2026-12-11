@@ -5362,14 +5362,26 @@ html.light .bg-grid-pattern {
 .theme-toggle-pill {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.35rem;
   padding: 0.35rem 0.75rem;
+  min-width: 2.5rem;
+  min-height: 2.5rem;
   border-radius: 0.75rem;
   font-size: 0.75rem;
   font-weight: 700;
   cursor: pointer;
   transition: all 0.2s ease;
   user-select: none;
+}
+
+/* The day / night glyph. Without an explicit size the inline SVG collapses to
+   0x0 inside the pill, which is what left an empty circle in the header. */
+.theme-toggle-icon {
+  width: 1.125rem;
+  height: 1.125rem;
+  flex: none;
+  display: block;
 }
 html.dark .theme-toggle-pill {
   background-color: #07130D;
