@@ -2,6 +2,11 @@
   "note": "slug -> file name inside /assets/audio/. A page shows its player only when its slug appears here.",
   "articles": {
     "n8n-automation-gulf-businesses-self-hosted-workflows": "n8n-automation-gulf-businesses-self-hosted-workflows-en.mp3",
-    "make-vs-zapier-vs-n8n-gulf-business": "make-vs-zapier-vs-n8n-gulf-business-en.mp3"
+    "make-vs-zapier-vs-n8n-gulf-business": "make-vs-zapier-vs-n8n-gulf-business-en.mp3",
+    "arabic-seo-bilingual-sites-gulf": "arabic-seo-bilingual-sites-gulf-en.mp3",
+    "arabic-technical-proposals-saudi-tenders": "arabic-technical-proposals-saudi-tenders-en.mp3",
+    "saudi-etimad-platform-bidding-guide": "saudi-etimad-platform-bidding-guide-en.mp3",
+    "saudi-vendor-registration-classification-guide": "saudi-vendor-registration-classification-guide-en.mp3",
+    "react-vs-vue-architecture-and-ecosystem-comparison": "react-vs-vue-architecture-and-ecosystem-comparison-en.mp3"
   }
 }
