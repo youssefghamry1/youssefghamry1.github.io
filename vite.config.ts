@@ -25,7 +25,15 @@ function getHtmlInputs(): Record<string, string> {
     'en/portfolio',
     'ar/portfolio',
     'en/contact',
-    'ar/contact'
+    'ar/contact',
+    'en/seo',
+    'ar/seo',
+    'en/full-stack',
+    'ar/full-stack',
+    'en/media-buying',
+    'ar/media-buying',
+    'en/wordpress',
+    'ar/wordpress'
   ];
 
   for (const dir of scanDirs) {
