@@ -62,6 +62,11 @@
     "mandatory-vs-optional-tender-requirements": "mandatory-vs-optional-tender-requirements-en.mp3",
     "php-8-5-new-features-and-upgrade-guide": "php-8-5-new-features-and-upgrade-guide-en.mp3",
     "react-ui-component-libraries-shadcn-radix-mui-antd-mantine": "react-ui-component-libraries-shadcn-radix-mui-antd-mantine-en.mp3",
-    "svelte-vs-react-compiler-runes-vs-vdom-comparison": "svelte-vs-react-compiler-runes-vs-vdom-comparison-en.mp3"
+    "svelte-vs-react-compiler-runes-vs-vdom-comparison": "svelte-vs-react-compiler-runes-vs-vdom-comparison-en.mp3",
+    "enterprise-php-api-architecture-api-platform-oauth2-jwt-graphql-reverb": "enterprise-php-api-architecture-api-platform-oauth2-jwt-graphql-reverb-en.mp3",
+    "essential-php-ecosystem-packages-guzzle-monolog-carbon-mailer-spatie": "essential-php-ecosystem-packages-guzzle-monolog-carbon-mailer-spatie-en.mp3",
+    "expressjs-vs-nestjs-nodejs-backend-comparison": "expressjs-vs-nestjs-nodejs-backend-comparison-en.mp3",
+    "typescript-api-layers-trpc-apollo-urql-relay-graphql-yoga-websockets": "typescript-api-layers-trpc-apollo-urql-relay-graphql-yoga-websockets-en.mp3",
+    "javascript-bundlers-and-compilers-vite-rolldown-webpack-rspack-swc": "javascript-bundlers-and-compilers-vite-rolldown-webpack-rspack-swc-en.mp3"
   }
 }
