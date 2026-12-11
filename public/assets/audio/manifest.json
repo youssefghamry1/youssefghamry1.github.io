@@ -7,6 +7,11 @@
     "arabic-technical-proposals-saudi-tenders": "arabic-technical-proposals-saudi-tenders-en.mp3",
     "saudi-etimad-platform-bidding-guide": "saudi-etimad-platform-bidding-guide-en.mp3",
     "saudi-vendor-registration-classification-guide": "saudi-vendor-registration-classification-guide-en.mp3",
-    "react-vs-vue-architecture-and-ecosystem-comparison": "react-vs-vue-architecture-and-ecosystem-comparison-en.mp3"
+    "react-vs-vue-architecture-and-ecosystem-comparison": "react-vs-vue-architecture-and-ecosystem-comparison-en.mp3",
+    "how-to-fix-wordpress-white-screen-of-death": "how-to-fix-wordpress-white-screen-of-death-en.mp3",
+    "laravel-vs-symfony-enterprise-architecture-comparison": "laravel-vs-symfony-enterprise-architecture-comparison-en.mp3",
+    "nextjs-vs-nuxtjs-fullstack-ssr-comparison": "nextjs-vs-nuxtjs-fullstack-ssr-comparison-en.mp3",
+    "prisma-vs-drizzle-orm-typescript-comparison": "prisma-vs-drizzle-orm-typescript-comparison-en.mp3",
+    "redux-toolkit-vs-zustand-react-state-comparison": "redux-toolkit-vs-zustand-react-state-comparison-en.mp3"
   }
 }
