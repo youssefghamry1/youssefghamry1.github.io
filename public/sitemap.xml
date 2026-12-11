@@ -5443,4 +5443,20 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
+  <url>
+    <loc>https://youssefghamry1.github.io/en/articles/how-to-become-a-tender-writer.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry1.github.io/en/articles/how-to-become-a-tender-writer.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry1.github.io/ar/articles/how-to-become-a-tender-writer.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry1.github.io/en/articles/how-to-become-a-tender-writer.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://youssefghamry1.github.io/ar/articles/how-to-become-a-tender-writer.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry1.github.io/en/articles/how-to-become-a-tender-writer.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry1.github.io/ar/articles/how-to-become-a-tender-writer.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry1.github.io/en/articles/how-to-become-a-tender-writer.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
 </urlset>
