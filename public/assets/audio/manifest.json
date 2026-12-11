@@ -117,6 +117,11 @@
     "opencart-essential-extensions": "opencart-essential-extensions-en.mp3",
     "essential-wordpress-plugins": "essential-wordpress-plugins-en.mp3",
     "what-is-nodejs": "what-is-nodejs-en.mp3",
-    "wordpress-corporate-website": "wordpress-corporate-website-en.mp3"
+    "wordpress-corporate-website": "wordpress-corporate-website-en.mp3",
+    "opencart-speed-optimization": "opencart-speed-optimization-en.mp3",
+    "angular-security-and-best-practices": "angular-security-and-best-practices-en.mp3",
+    "shopify-store-setup": "shopify-store-setup-en.mp3",
+    "what-is-angular": "what-is-angular-en.mp3",
+    "angular-testing-best-practices": "angular-testing-best-practices-en.mp3"
   }
 }
