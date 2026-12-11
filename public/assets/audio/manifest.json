@@ -1,4 +1,7 @@
 {
   "note": "slug -> file name inside /assets/audio/. A page shows its player only when its slug appears here.",
-  "articles": {}
+  "articles": {
+    "n8n-automation-gulf-businesses-self-hosted-workflows": "n8n-automation-gulf-businesses-self-hosted-workflows-en.mp3",
+    "make-vs-zapier-vs-n8n-gulf-business": "make-vs-zapier-vs-n8n-gulf-business-en.mp3"
+  }
 }
