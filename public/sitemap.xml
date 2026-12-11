@@ -4464,4 +4464,25 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
+  <url>
+    <loc>https://youssefghamry.com/en/articles/arabic-seo-bilingual-sites-gulf.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry.com/en/articles/arabic-seo-bilingual-sites-gulf.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry.com/en/articles/arabic-seo-bilingual-sites-gulf.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://youssefghamry.com/en/articles/make-vs-zapier-vs-n8n-gulf-business.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry.com/en/articles/make-vs-zapier-vs-n8n-gulf-business.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry.com/en/articles/make-vs-zapier-vs-n8n-gulf-business.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://youssefghamry.com/en/articles/n8n-automation-gulf-businesses-self-hosted-workflows.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry.com/en/articles/n8n-automation-gulf-businesses-self-hosted-workflows.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry.com/en/articles/n8n-automation-gulf-businesses-self-hosted-workflows.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
 </urlset>
