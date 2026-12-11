@@ -102,6 +102,11 @@
     "reactjs-state-management-comparison": "reactjs-state-management-comparison-en.mp3",
     "opencart-theme-design": "opencart-theme-design-en.mp3",
     "angular-deferrable-views-guide": "angular-deferrable-views-guide-en.mp3",
-    "nodejs-event-driven-microservices-kafka": "nodejs-event-driven-microservices-kafka-en.mp3"
+    "nodejs-event-driven-microservices-kafka": "nodejs-event-driven-microservices-kafka-en.mp3",
+    "opencart-seo-guide": "opencart-seo-guide-en.mp3",
+    "joomla-security-and-maintenance": "joomla-security-and-maintenance-en.mp3",
+    "reactjs-server-components-nextjs": "reactjs-server-components-nextjs-en.mp3",
+    "nodejs-security-best-practices": "nodejs-security-best-practices-en.mp3",
+    "nodejs-docker-and-microservices": "nodejs-docker-and-microservices-en.mp3"
   }
 }
