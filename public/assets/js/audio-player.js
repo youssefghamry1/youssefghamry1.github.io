@@ -17,6 +17,10 @@
   // MP3s live at /audio in the repo and are served by jsDelivr so the Pages
   // build artifact stays small. The manifest stays in the published tree.
   var AUDIO_BASE = 'https://cdn.jsdelivr.net/gh/youssefghamry1/youssefghamry1.github.io@main/audio/';
+  // Fallback: jsDelivr can 403 briefly while it warms a fresh commit, and its
+  // size check is unhappy with very large repos. Raw GitHub serves the same
+  // bytes with audio/mpeg and supports range requests.
+  var AUDIO_FALLBACK = 'https://raw.githubusercontent.com/youssefghamry1/youssefghamry1.github.io/main/audio/';
 
   var styled = false;
   function injectStyles() {
@@ -145,7 +149,15 @@
       audio.currentTime = 0;
       paint();
     });
+    var usedFallback = false;
     audio.addEventListener('error', function () {
+      if (!usedFallback && audio.getAttribute('src') && audio.getAttribute('src').indexOf(AUDIO_BASE) === 0) {
+        usedFallback = true;
+        audio.src = AUDIO_FALLBACK + file;
+        audio.load();
+        paint();
+        return;
+      }
       time.textContent = T.loading;
     });
 
