@@ -1,0 +1,358 @@
+/* Print stylesheet for the CV pages.
+   Used by the "Print A4" button and by the headless render that produces
+   /assets/cv/Youssef-Ghamry-CV.pdf. Goal: a clean white A4 CV that matches
+   the page content, without site chrome or dark-theme surfaces. */
+
+@page {
+  size: A4;
+  margin: 11mm 12mm 12mm 12mm;
+}
+
+@media print {
+  /* ---------- page and global colour reset ---------- */
+  html,
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+    font-size: 9.5pt !important;
+  }
+
+  /* ---------- hide site chrome and decoration ---------- */
+  header,
+  footer,
+  nav,
+  button,
+  .no-print,
+  #custom-cursor-container,
+  #mobile-nav-drawer,
+  #bg-aurora-glow,
+  #bg-3d-canvas,
+  canvas,
+  [class*="aurora-blob"],
+  [class*="blob"] {
+    display: none !important;
+  }
+
+  html,
+  body {
+    overflow: hidden !important;
+    width: auto !important;
+    scrollbar-width: none !important;
+  }
+
+  ::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+  }
+
+  /* scroll-reveal blocks start at opacity 0; on paper they are simply there */
+  [data-reveal],
+  .ym-r,
+  .ym-r.ym-in,
+  .ym-mask,
+  .ym-mask > .ym-line {
+    opacity: 1 !important;
+    translate: none !important;
+    transform: none !important;
+    visibility: visible !important;
+  }
+
+  main {
+    max-width: none !important;
+    width: auto !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: block !important;
+  }
+
+  /* ---------- flatten every surface ---------- */
+  * {
+    font-family: 'Cairo', 'Segoe UI', system-ui, sans-serif !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    color: #111111 !important;
+    -webkit-text-fill-color: #111111 !important;
+    animation: none !important;
+    transition: none !important;
+    max-width: 100% !important;
+  }
+
+  section,
+  article,
+  div,
+  ul,
+  li {
+    border-color: #dcdcdc !important;
+  }
+
+  /* ---------- spacing ---------- */
+  main > section,
+  main > div {
+    margin: 0 0 8pt !important;
+  }
+
+  main > section + section {
+    padding-top: 2pt !important;
+  }
+
+  /* ---------- masthead ---------- */
+  .cv-card {
+    padding: 0 0 8pt !important;
+    border: 0 !important;
+    border-bottom: 0.75pt solid #c6a15b !important;
+    border-radius: 0 !important;
+  }
+
+  .cv-card > div:first-child {
+    display: block !important;
+  }
+
+  .cv-card > div:first-child > div:first-child {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 10pt !important;
+  }
+
+  .cv-card img {
+    width: 15mm !important;
+    height: 15mm !important;
+    object-fit: cover !important;
+    border-radius: 2mm !important;
+  }
+
+  .cv-card > div:first-child > div:first-child > div:first-child {
+    width: 16mm !important;
+    height: 16mm !important;
+    padding: 0.4mm !important;
+    border: 0.75pt solid #c6a15b !important;
+    border-radius: 2mm !important;
+    flex: 0 0 auto !important;
+  }
+
+  h1 {
+    font-size: 19pt !important;
+    line-height: 1.1 !important;
+    margin: 1pt 0 0 !important;
+    color: #0b3b2a !important;
+    -webkit-text-fill-color: #0b3b2a !important;
+  }
+
+  /* the "Remote & Saudi Tenders" pill becomes plain small caps */
+  .cv-card .inline-flex {
+    display: block !important;
+    font-size: 7.5pt !important;
+    letter-spacing: 0.06em !important;
+    text-transform: uppercase !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+  }
+
+  /* contact details become one line under the name */
+  .cv-card > div:first-child > div:last-child {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 1pt 12pt !important;
+    width: auto !important;
+    margin: 4pt 0 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    font-size: 8.5pt !important;
+    line-height: 1.4 !important;
+    text-align: left !important;
+  }
+
+  .cv-card > div:first-child > div:last-child > div {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 2pt !important;
+    margin: 0 !important;
+  }
+
+  /* the little map/pin/mail/phone/globe icons do not belong in print */
+  .cv-card > div:first-child > div:last-child > div > span:first-child {
+    display: none !important;
+  }
+
+  /* ---------- headings ---------- */
+  h2 {
+    font-size: 8.5pt !important;
+    letter-spacing: 0.12em !important;
+    text-transform: uppercase !important;
+    color: #8a6418 !important;
+    -webkit-text-fill-color: #8a6418 !important;
+    border-bottom: 0.5pt solid #e5d5ae !important;
+    padding-bottom: 1.5pt !important;
+    margin: 0 0 4pt !important;
+  }
+
+  h2 span:first-child {
+    display: none !important; /* the little gold dot */
+  }
+
+  h3 {
+    font-size: 10pt !important;
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+    margin: 0 !important;
+  }
+
+  p,
+  li,
+  div {
+    font-size: 9pt !important;
+    line-height: 1.4 !important;
+  }
+
+  ul.list-disc {
+    padding-left: 12pt !important;
+    margin: 2pt 0 0 !important;
+  }
+
+  ul.list-disc li {
+    margin: 0 0 1.5pt !important;
+  }
+
+  /* ---------- experience entries ---------- */
+  article {
+    padding: 0 0 0 7pt !important;
+    margin: 0 0 6pt !important;
+    border: 0 !important;
+    border-left: 1.5pt solid #e5d5ae !important;
+    border-radius: 0 !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  article > div:first-child {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    justify-content: space-between !important;
+    align-items: baseline !important;
+    gap: 0 8pt !important;
+  }
+
+  article > div:first-child > span {
+    margin-inline-start: auto !important;
+    white-space: nowrap !important;
+  }
+
+  article > div:nth-child(2) {
+    font-size: 8.8pt !important;
+    margin: 0.5pt 0 1pt !important;
+  }
+
+  /* ---------- grids ---------- */
+  .cv-card .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 4pt 10pt !important;
+    font-size: 8.5pt !important;
+  }
+
+  section ul.grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 4pt !important;
+  }
+
+  section ul.grid li {
+    padding: 3pt 5pt !important;
+    border: 0.5pt solid #e2e2e2 !important;
+    border-radius: 1.5mm !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  section ul.grid li div:first-child {
+    font-size: 8.5pt !important;
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+  }
+
+  section ul.grid li div:last-child {
+    font-size: 8.2pt !important;
+    margin-top: 1pt !important;
+  }
+
+  main > section.grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 10pt !important;
+    align-items: start !important;
+  }
+
+  main > section.grid > div {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  main > section.grid > div > div,
+  main > section.grid > div > ul {
+    padding: 4pt 6pt !important;
+    border: 0.5pt solid #e2e2e2 !important;
+    border-radius: 1.5mm !important;
+    font-size: 8.3pt !important;
+  }
+
+  main > section.grid li {
+    font-size: 8.3pt !important;
+    padding: 1pt 0 !important;
+  }
+
+  /* "view all certificates" style jump links do not belong on paper */
+  main > section.grid a {
+    display: none !important;
+  }
+
+  /* ---------- accents ---------- */
+  .text-\[\#E5C78B\],
+  [class*="text-[#E5C78B]"],
+  [class*="text-[#C6A15B]"] {
+    color: #8a6418 !important;
+    -webkit-text-fill-color: #8a6418 !important;
+  }
+
+  .text-white {
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+  }
+
+  /* ---------- heading colours (must beat the utility classes) ---------- */
+  main h1[class],
+  main h1[class] *,
+  main .cv-card h1 {
+    color: #0b3b2a !important;
+    -webkit-text-fill-color: #0b3b2a !important;
+  }
+
+  main h2[class],
+  main h2[class] *,
+  main section h2 {
+    color: #8a6418 !important;
+    -webkit-text-fill-color: #8a6418 !important;
+  }
+
+  /* ---------- page breaks ---------- */
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  section {
+    break-inside: auto;
+  }
+
+  /* keep the confidentiality note and the closing line together */
+  main > section:last-of-type {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
