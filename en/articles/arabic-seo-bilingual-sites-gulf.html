@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arabic SEO for Bilingual Sites: What Actually Ranks in the Gulf | Youssef Ghamry</title>
+    <meta name="description" content="How Arabic and English sites in the Gulf lose rankings: hreflang done wrong, RTL rendering that search engines read badly, keyword research that ignores dialect, and the indexing problems that only show up in Arabic." />
+
+    <link rel="canonical" href="/en/articles/arabic-seo-bilingual-sites-gulf.html" />
+    <link rel="alternate" hreflang="ar" href="/ar/cv/index.html" />
+    <link rel="alternate" hreflang="en" href="/en/full-stack/index.html" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Arabic SEO for Bilingual Sites: What Actually Ranks in the Gulf" />
+    <meta property="og:description" content="How Arabic and English sites in the Gulf lose rankings: hreflang done wrong, RTL rendering that search engines read badly, keyword research that ignores dialect, and the indexing problems that only show up in Arabic." />
+    <meta property="og:image" content="/assets/aistudio/image_ef5d64bf.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Curriculum Vitae (CV) | Youssef Ghamry" />
+    <meta name="twitter:description" content="Experience in government tender technical proposals, compliance matrices, and proposal QA." />
+
+    <link rel="stylesheet" href="/assets/css/style.css" />
+    <link rel="stylesheet" href="/assets/css/cv-print.css" media="print" />
+    <link rel="stylesheet" href="/assets/css/cairo-selfhost.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Cinzel:wght@600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+
+    
+
+    <style>
+      @media print {
+        header, nav, #global-mobile-bottom-nav, #mobile-nav-drawer, .no-print {
+          display: none !important;
+        }
+        body {
+          background: #ffffff !important;
+          color: #000000 !important;
+          font-size: 11pt !important;
+        }
+        .cv-card {
+          border: 1px solid #d1d5db !important;
+          background: #ffffff !important;
+          box-shadow: none !important;
+          color: #111827 !important;
+          break-inside: avoid;
+        }
+        .cv-text-muted {
+          color: #4b5563 !important;
+        }
+        .cv-accent {
+          color: #047857 !important;
+        }
+      }
+    </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://youssefghamry1.github.io/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "SEO",
+          "item": "https://youssefghamry1.github.io/en/seo/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Arabic SEO for Bilingual Sites: What Actually Ranks in the Gulf",
+          "item": "https://youssefghamry1.github.io/en/articles/arabic-seo-bilingual-sites-gulf.html"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Arabic SEO for Bilingual Sites: What Actually Ranks in the Gulf",
+      "description": "How Arabic and English sites in the Gulf lose rankings: hreflang done wrong, RTL rendering that search engines read badly, keyword research that ignores dialect, and the indexing problems that only show up in Arabic.",
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "inLanguage": "en",
+      "articleSection": "SEO",
+      "keywords": "Arabic SEO",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://youssefghamry1.github.io/en/articles/arabic-seo-bilingual-sites-gulf.html"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Youssef Ghamry",
+        "jobTitle": "Full-Stack Developer"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need a separate Arabic site or a subfolder?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A subfolder on the same domain, such as /ar/, is the usual answer: it inherits the domain's authority and keeps one site to maintain. A separate domain doubles the work and starts from zero, and a subdomain is workable but treated more like a separate site than a folder is."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should the Arabic version be a machine translation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Machine translation is a drafting tool, not a publishing strategy. Thin or awkward Arabic reads as low quality to users and to search engines, and it competes with the English version instead of complementing it. Translate the pages that earn traffic, and write the rest in Arabic from the start."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does RTL affect rankings directly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not directly. It affects them through what crawlers can read and how the page performs on mobile: hidden text, failed fonts, layout that pushes content off screen, and Core Web Vitals measured on real devices."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does fixing hreflang take to show?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Recrawling usually takes days to a few weeks for a small site. Watch Search Console for the canonical Google has chosen and for the appearance of the Arabic URLs in the page indexing report; that tells you the annotation is being read before the rankings move."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script src="/assets/js/audio-player.js" defer></script>
+</head>
+  <body class="theme-gold selection:bg-emerald-600 selection:text-white font-sans bg-[#050806] text-slate-100 min-h-screen">
+    <!-- Global Full-Width Luxury Header Navigation -->
+    <header class="sticky top-0 z-50 glass-panel border-b border-emerald-950/60 bg-[#050806]/95 backdrop-blur-xl">
+      <div class="w-full max-w-[1920px] mx-auto px-4 sm:px-8 lg:px-12 xl:px-16 2xl:px-20 h-20 flex items-center justify-between gap-4 relative">
+        
+        <!-- Brand Logo / Emblem -->
+        <a href="/index.html" class="flex items-center gap-3 text-white no-underline group flex-shrink-0">
+          <div class="relative w-10 h-10 rounded-full border border-[#C6A15B]/50 p-0.5 bg-[#07130D] group-hover:border-[#E5C78B] transition-colors">
+            <img src="/assets/aistudio/image_ef5d64bf.png" alt="Youssef Ghamry Emblem" class="w-full h-full object-cover rounded-full" />
+          </div>
+          <div>
+            <div class="font-cinzel text-sm sm:text-base tracking-wider font-bold gold-gradient-text uppercase">
+              Youssef Ghamry
+            </div>
+            <div class="text-[9px] sm:text-[10px] text-emerald-300/70 tracking-tight sm:tracking-widest uppercase font-mono">
+              Tender &amp; Proposal Specialist | Full-Stack Developer
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation: 8 Core Pillars -->
+        <nav class="hidden lg:flex items-center gap-1.5 xl:gap-3 text-xs font-medium" aria-label="Main Navigation">
+          <a href="/index.html" class="nav-link px-2.5 py-1.5 rounded-md">Home</a>
+          <a href="/en/tenders/tender-case-studies.html" class="nav-link px-2.5 py-1.5 rounded-md">Tenders</a>
+
+          <div class="mega-menu-wrapper static">
+            <button
+              type="button"
+              class="nav-link px-2.5 py-1.5 rounded-md flex items-center gap-1.5 mega-menu-trigger group cursor-pointer focus:outline-none"
+              aria-haspopup="true"
+              aria-expanded="false"
+              id="services-menu-trigger"
+            >
+              <span>Services</span>
+              <svg class="w-3.5 h-3.5 text-emerald-400 group-hover:text-[#E5C78B] transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </button>
+
+            <div class="mega-menu-dropdown p-6 space-y-4 text-start">
+              <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-emerald-950/80">
+                <div class="flex items-center gap-2.5">
+                  <span class="w-2.5 h-2.5 rounded-full bg-[#C6A15B] animate-pulse"></span>
+                  <span class="text-xs font-bold uppercase tracking-wider text-white">
+                    Comprehensive Engineering &amp; Tender Services Directory
+                  </span>
+                </div>
+                <a href="/en/services/index.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#C6A15B]/50 hover:border-[#E5C78B] bg-[#C6A15B]/15 text-xs font-bold text-[#E5C78B] hover:text-white transition-all shadow-sm">
+                  <span>Explore All 112 Services →</span>
+                </a>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5 text-xs">
+                <div class="space-y-2 p-3 rounded-xl bg-[#07130D]/70 border border-emerald-950/80 hover:border-emerald-500/30 transition-colors">
+                  <div class="flex items-center justify-between gap-2 pb-1.5 border-b border-emerald-950/80">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span class="text-base">🌐</span>
+                      <span class="text-xs font-bold text-white tracking-wide truncate">Website Design &amp; Development</span>
+                    </div>
+                    <a href="/en/services/index.html#web-development" class="text-[10px] font-mono text-[#E5C78B] hover:underline shrink-0">View</a>
+                  </div>
+                  <div class="space-y-1">
+                    <a href="/en/services/wordpress-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">WordPress Website Development</span>
+                    </a>
+                    <a href="/en/services/shopify-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Shopify Website Development</span>
+                    </a>
+                    <a href="/en/services/drupal-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Drupal Website Development</span>
+                    </a>
+                    <a href="/en/services/magento-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Magento / Adobe Commerce Development</span>
+                    </a>
+                    <a href="/en/services/opencart-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">OpenCart Store Development</span>
+                    </a>
+                    <a href="/en/services/salla-store-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Salla Store Design &amp; Development</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="space-y-2 p-3 rounded-xl bg-[#07130D]/70 border border-emerald-950/80 hover:border-emerald-500/30 transition-colors">
+                  <div class="flex items-center justify-between gap-2 pb-1.5 border-b border-emerald-950/80">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span class="text-base">⚙️</span>
+                      <span class="text-xs font-bold text-white tracking-wide truncate">Software &amp; Business Systems</span>
+                    </div>
+                    <a href="/en/services/index.html#software-systems" class="text-[10px] font-mono text-[#E5C78B] hover:underline shrink-0">View</a>
+                  </div>
+                  <div class="space-y-1">
+                    <a href="/en/services/erp-system-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">ERP System Development &amp; Implementation</span>
+                    </a>
+                    <a href="/en/services/crm-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">CRM Development &amp; Sales Pipeline Engineering</span>
+                    </a>
+                    <a href="/en/services/pos-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Point of Sale (POS) Systems Development</span>
+                    </a>
+                    <a href="/en/services/hr-systems-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">HR Management &amp; Payroll Systems Development</span>
+                    </a>
+                    <a href="/en/services/inventory-systems-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Inventory &amp; Warehouse Management Systems (WMS)</span>
+                    </a>
+                    <a href="/en/services/accounting-systems-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Accounting &amp; Financial Software Development</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="space-y-2 p-3 rounded-xl bg-[#07130D]/70 border border-emerald-950/80 hover:border-emerald-500/30 transition-colors">
+                  <div class="flex items-center justify-between gap-2 pb-1.5 border-b border-emerald-950/80">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span class="text-base">📱</span>
+                      <span class="text-xs font-bold text-white tracking-wide truncate">Mobile Application Development</span>
+                    </div>
+                    <a href="/en/services/index.html#mobile-applications" class="text-[10px] font-mono text-[#E5C78B] hover:underline shrink-0">View</a>
+                  </div>
+                  <div class="space-y-1">
+                    <a href="/en/services/android-app-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Native Android Application Development</span>
+                    </a>
+                    <a href="/en/services/ios-app-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Native iOS Application Development</span>
+                    </a>
+                    <a href="/en/services/cross-platform-app-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Cross-Platform Mobile App Development (Flutter &amp; React Native)</span>
+                    </a>
+                    <a href="/en/services/business-mobile-applications.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Business &amp; Enterprise Mobile Applications</span>
+                    </a>
+                    <a href="/en/services/ecommerce-mobile-applications.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">E-Commerce Mobile Application Development</span>
+                    </a>
+                    <a href="/en/services/mobile-ui-ux-design.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Mobile UI/UX Design &amp; Prototyping</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="space-y-2 p-3 rounded-xl bg-[#07130D]/70 border border-emerald-950/80 hover:border-emerald-500/30 transition-colors">
+                  <div class="flex items-center justify-between gap-2 pb-1.5 border-b border-emerald-950/80">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span class="text-base">📜</span>
+                      <span class="text-xs font-bold text-white tracking-wide truncate">Tender &amp; Proposal Services</span>
+                    </div>
+                    <a href="/en/services/index.html#tender-services" class="text-[10px] font-mono text-[#E5C78B] hover:underline shrink-0">View</a>
+                  </div>
+                  <div class="space-y-1">
+                    <a href="/en/services/tender-proposal-writing.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Tender &amp; Technical Proposal Writing</span>
+                    </a>
+                    <a href="/en/services/technical-proposal-preparation.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Technical Proposal Preparation &amp; Engineering</span>
+                    </a>
+                    <a href="/en/services/financial-proposal-preparation.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Financial Proposal &amp; BOQ Preparation</span>
+                    </a>
+                    <a href="/en/services/tender-document-analysis.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Tender Document &amp; RFP In-Depth Analysis</span>
+                    </a>
+                    <a href="/en/services/rfp-analysis.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">RFP (Request for Proposal) Breakdown &amp; Strategy</span>
+                    </a>
+                    <a href="/en/services/rfq-analysis.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">RFQ (Request for Quotation) Rapid Assessment</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="space-y-2 p-3 rounded-xl bg-[#07130D]/70 border border-emerald-950/80 hover:border-emerald-500/30 transition-colors">
+                  <div class="flex items-center justify-between gap-2 pb-1.5 border-b border-emerald-950/80">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span class="text-base">🚀</span>
+                      <span class="text-xs font-bold text-white tracking-wide truncate">Digital Marketing &amp; SEO</span>
+                    </div>
+                    <a href="/en/services/index.html#digital-marketing-seo" class="text-[10px] font-mono text-[#E5C78B] hover:underline shrink-0">View</a>
+                  </div>
+                  <div class="space-y-1">
+                    <a href="/en/services/on-page-seo.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">On-Page SEO Optimization</span>
+                    </a>
+                    <a href="/en/services/off-page-seo.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Off-Page SEO &amp; Authority Building</span>
+                    </a>
+                    <a href="/en/services/seo-audits.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Comprehensive SEO Audits &amp; Health Inspections</span>
+                    </a>
+                    <a href="/en/services/keyword-research.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Keyword Research &amp; Search Intent Mapping</span>
+                    </a>
+                    <a href="/en/services/seo-content-strategy.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">SEO Content Strategy &amp; Topic Clustering</span>
+                    </a>
+                    <a href="/en/services/website-indexing-optimization.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Website Indexing &amp; Google Search Console Optimization</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="space-y-2 p-3 rounded-xl bg-[#07130D]/70 border border-emerald-950/80 hover:border-emerald-500/30 transition-colors">
+                  <div class="flex items-center justify-between gap-2 pb-1.5 border-b border-emerald-950/80">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span class="text-base">💼</span>
+                      <span class="text-xs font-bold text-white tracking-wide truncate">Business Development &amp; Consulting</span>
+                    </div>
+                    <a href="/en/services/index.html#business-consulting" class="text-[10px] font-mono text-[#E5C78B] hover:underline shrink-0">View</a>
+                  </div>
+                  <div class="space-y-1">
+                    <a href="/en/services/business-development-consulting.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Business Development Consulting &amp; Market Expansion</span>
+                    </a>
+                    <a href="/en/services/it-pre-sales-support.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">IT Pre-Sales Consulting &amp; Solution Engineering</span>
+                    </a>
+                    <a href="/en/services/solution-consulting.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Enterprise Solution Consulting &amp; Digital Architecture</span>
+                    </a>
+                    <a href="/en/services/opportunity-assessment.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Commercial Opportunity Assessment &amp; Feasibility Studies</span>
+                    </a>
+                    <a href="/en/services/bid-no-bid-support.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Strategic Bid / No-Bid Governance Support</span>
+                    </a>
+                    <a href="/en/services/business-process-analysis.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">Business Process Analysis &amp; Operational Mapping</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a href="/en/cv/index.html" class="nav-link active px-2.5 py-1.5 rounded-md">CV</a>
+          <a href="/en/portfolio/index.html" class="nav-link px-2.5 py-1.5 rounded-md">Portfolio</a>
+          <a href="/en/certifications/index.html" class="nav-link px-2.5 py-1.5 rounded-md">Certifications</a>
+          <a href="/en/articles/index.html" class="nav-link px-2.5 py-1.5 rounded-md">Articles</a>
+          <a href="/en/contact/index.html" class="nav-link px-2.5 py-1.5 rounded-md">Contact</a>
+        </nav>
+
+        <!-- Right Controls -->
+        <div class="flex items-center gap-2.5">
+          <a
+            href="/ar/cv/index.html"
+            class="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-[#C6A15B]/40 hover:border-[#E5C78B] bg-[#07130D]/90 text-xs font-bold text-[#E5C78B] hover:text-white transition-all"
+            title="Switch to Arabic"
+          >
+            <span>🇸🇦</span>
+            <span>Arabic (AR)</span>
+          </a>
+
+          <a
+            href="/en/contact/index.html"
+            class="hidden sm:inline-flex btn-gold text-xs py-2 px-4 font-bold items-center gap-1.5 shadow-md"
+          >
+            <span>Request Consultation</span>
+          </a>
+
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="lg:hidden p-2 rounded-xl border border-emerald-800/60 bg-[#07130D] text-[#E5C78B] hover:text-white focus:outline-none cursor-pointer"
+            aria-label="Toggle Menu"
+            aria-expanded="false"
+          >
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav-drawer" class="hidden lg:hidden glass-panel border-t border-emerald-950/80 px-4 py-5 space-y-3.5 max-h-[85vh] overflow-y-auto">
+        <a href="/index.html" class="flex items-center gap-2.5 text-xs sm:text-sm text-emerald-200/90 hover:text-[#E5C78B] py-2 transition-colors">
+          <span>🏠</span>
+          <span>Home</span>
+        </a>
+
+        <div class="border-y border-emerald-950/70 py-2">
+          <button
+            type="button"
+            class="mobile-accordion-btn w-full flex items-center justify-between text-xs sm:text-sm text-emerald-200/90 hover:text-[#E5C78B] py-1.5 focus:outline-none"
+            data-target="mobile-services-accordion"
+            aria-expanded="false"
+          >
+            <span class="flex items-center gap-2.5">
+              <span>🌐</span>
+              <span>Services Directory (112 Services)</span>
+            </span>
+            <svg class="accordion-chevron w-4 h-4 transition-transform duration-200 text-[#E5C78B]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div id="mobile-services-accordion" class="mobile-accordion-content space-y-3 ps-2 my-2 border-s-2 border-emerald-900/60 text-xs">
+            <div class="pt-1 pb-1">
+              <a href="/en/services/index.html" class="block py-1.5 px-2.5 rounded-lg bg-[#C6A15B]/15 border border-[#C6A15B]/40 text-[#E5C78B] font-bold">
+                View Complete Services Directory (112 Services) →
+              </a>
+            </div>
+            <div class="space-y-1">
+              <div class="font-bold text-white flex items-center gap-1.5 text-[11px] text-[#E5C78B]">
+                <span>🌐</span>
+                <span>Website Design &amp; Development</span>
+              </div>
+              <div class="ms-3 space-y-1">
+                <a href="/en/services/wordpress-development.html" class="block py-1 text-emerald-200/80 hover:text-white">WordPress Website Development</a>
+                <a href="/en/services/shopify-development.html" class="block py-1 text-emerald-200/80 hover:text-white">Shopify Website Development</a>
+                <a href="/en/services/drupal-development.html" class="block py-1 text-emerald-200/80 hover:text-white">Drupal Website Development</a>
+                <a href="/en/services/magento-development.html" class="block py-1 text-emerald-200/80 hover:text-white">Magento / Adobe Commerce Development</a>
+              </div>
+            </div>
+            <div class="space-y-1">
+              <div class="font-bold text-white flex items-center gap-1.5 text-[11px] text-[#E5C78B]">
+                <span>⚙️</span>
+                <span>Software &amp; Business Systems</span>
+              </div>
+              <div class="ms-3 space-y-1">
+                <a href="/en/services/erp-system-development.html" class="block py-1 text-emerald-200/80 hover:text-white">ERP System Development &amp; Implementation</a>
+                <a href="/en/services/crm-development.html" class="block py-1 text-emerald-200/80 hover:text-white">CRM Development &amp; Sales Pipeline Engineering</a>
+                <a href="/en/services/pos-development.html" class="block py-1 text-emerald-200/80 hover:text-white">Point of Sale (POS) Systems Development</a>
+                <a href="/en/services/hr-systems-development.html" class="block py-1 text-emerald-200/80 hover:text-white">HR Management &amp; Payroll Systems Development</a>
+              </div>
+            </div>
+            <div class="space-y-1">
+              <div class="font-bold text-white flex items-center gap-1.5 text-[11px] text-[#E5C78B]">
+                <span>📱</span>
+                <span>Mobile Application Development</span>
+              </div>
+              <div class="ms-3 space-y-1">
+                <a href="/en/services/android-app-development.html" class="block py-1 text-emerald-200/80 hover:text-white">Native Android Application Development</a>
+                <a href="/en/services/ios-app-development.html" class="block py-1 text-emerald-200/80 hover:text-white">Native iOS Application Development</a>
+                <a href="/en/services/cross-platform-app-development.html" class="block py-1 text-emerald-200/80 hover:text-white">Cross-Platform Mobile App Development (Flutter &amp; React Native)</a>
+                <a href="/en/services/business-mobile-applications.html" class="block py-1 text-emerald-200/80 hover:text-white">Business &amp; Enterprise Mobile Applications</a>
+              </div>
+            </div>
+            <div class="space-y-1">
+              <div class="font-bold text-white flex items-center gap-1.5 text-[11px] text-[#E5C78B]">
+                <span>📜</span>
+                <span>Tender &amp; Proposal Services</span>
+              </div>
+              <div class="ms-3 space-y-1">
+                <a href="/en/services/tender-proposal-writing.html" class="block py-1 text-emerald-200/80 hover:text-white">Tender &amp; Technical Proposal Writing</a>
+                <a href="/en/services/technical-proposal-preparation.html" class="block py-1 text-emerald-200/80 hover:text-white">Technical Proposal Preparation &amp; Engineering</a>
+                <a href="/en/services/financial-proposal-preparation.html" class="block py-1 text-emerald-200/80 hover:text-white">Financial Proposal &amp; BOQ Preparation</a>
+                <a href="/en/services/tender-document-analysis.html" class="block py-1 text-emerald-200/80 hover:text-white">Tender Document &amp; RFP In-Depth Analysis</a>
+              </div>
+            </div>
+            <div class="space-y-1">
+              <div class="font-bold text-white flex items-center gap-1.5 text-[11px] text-[#E5C78B]">
+                <span>🚀</span>
+                <span>Digital Marketing &amp; SEO</span>
+              </div>
+              <div class="ms-3 space-y-1">
+                <a href="/en/services/on-page-seo.html" class="block py-1 text-emerald-200/80 hover:text-white">On-Page SEO Optimization</a>
+                <a href="/en/services/off-page-seo.html" class="block py-1 text-emerald-200/80 hover:text-white">Off-Page SEO &amp; Authority Building</a>
+                <a href="/en/services/seo-audits.html" class="block py-1 text-emerald-200/80 hover:text-white">Comprehensive SEO Audits &amp; Health Inspections</a>
+                <a href="/en/services/keyword-research.html" class="block py-1 text-emerald-200/80 hover:text-white">Keyword Research &amp; Search Intent Mapping</a>
+              </div>
+            </div>
+            <div class="space-y-1">
+              <div class="font-bold text-white flex items-center gap-1.5 text-[11px] text-[#E5C78B]">
+                <span>💼</span>
+                <span>Business Development &amp; Consulting</span>
+              </div>
+              <div class="ms-3 space-y-1">
+                <a href="/en/services/business-development-consulting.html" class="block py-1 text-emerald-200/80 hover:text-white">Business Development Consulting &amp; Market Expansion</a>
+                <a href="/en/services/it-pre-sales-support.html" class="block py-1 text-emerald-200/80 hover:text-white">IT Pre-Sales Consulting &amp; Solution Engineering</a>
+                <a href="/en/services/solution-consulting.html" class="block py-1 text-emerald-200/80 hover:text-white">Enterprise Solution Consulting &amp; Digital Architecture</a>
+                <a href="/en/services/opportunity-assessment.html" class="block py-1 text-emerald-200/80 hover:text-white">Commercial Opportunity Assessment &amp; Feasibility Studies</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="/en/cv/index.html" class="flex items-center gap-2.5 text-xs sm:text-sm text-[#E5C78B] font-bold hover:text-[#E5C78B] py-2 transition-colors">
+          <span>📄</span>
+          <span>Curriculum Vitae (CV)</span>
+        </a>
+
+        <a href="/en/portfolio/index.html" class="flex items-center gap-2.5 text-xs sm:text-sm text-emerald-200/90 hover:text-[#E5C78B] py-2 transition-colors">
+          <span>💼</span>
+          <span>Portfolio (29 Selected / 100+ Projects)</span>
+        </a>
+
+        <a href="/en/tenders/tender-case-studies.html" class="flex items-center gap-2.5 text-xs sm:text-sm text-emerald-200/90 hover:text-[#E5C78B] py-2 transition-colors">
+          <span>🏛️</span>
+          <span>Government Tenders (200+ Experience)</span>
+        </a>
+
+        <a href="/en/certifications/index.html" class="flex items-center gap-2.5 text-xs sm:text-sm text-emerald-200/90 hover:text-[#E5C78B] py-2 transition-colors">
+          <span>🎓</span>
+          <span>Certifications &amp; Credentials (27+)</span>
+        </a>
+
+        <a href="/en/articles/index.html" class="flex items-center gap-2.5 text-xs sm:text-sm text-emerald-200/90 hover:text-[#E5C78B] py-2 transition-colors">
+          <span>📚</span>
+          <span>Knowledge Hub &amp; Articles (172 Guides)</span>
+        </a>
+
+        <a href="/en/contact/index.html" class="flex items-center gap-2.5 text-xs sm:text-sm text-emerald-200/90 hover:text-[#E5C78B] py-2 transition-colors">
+          <span>✉️</span>
+          <span>Contact &amp; Proposal Inquiry</span>
+        </a>
+
+        <div class="pt-3 border-t border-emerald-950/80 flex items-center justify-between">
+          <span class="text-xs text-emerald-400/80">Language:</span>
+          <a href="/ar/cv/index.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#C6A15B]/50 bg-[#07130D] text-xs font-bold text-[#E5C78B]">
+            <span>🇸🇦</span>
+            <span>Switch to Arabic (AR)</span>
+          </a>
+        </div>
+
+        <div class="pt-1">
+          <a href="/en/contact/index.html" class="block w-full py-2.5 px-4 text-center rounded-xl btn-gold text-xs font-bold shadow-md">
+            Request Proposal &amp; Consultation
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="w-full max-w-[1100px] mx-auto px-4 sm:px-8 py-12 lg:py-16">
+  <nav class="text-[11px] font-mono text-emerald-300/70 mb-6" aria-label="Breadcrumb"><a href="/en/articles/index.html" class="hover:text-[#E5C78B]">Articles</a> <span class="text-slate-600">/</span> <a href="/en/seo/index.html" class="hover:text-[#E5C78B]">SEO</a></nav>
+  <header class="space-y-4 mb-10">
+    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-950/80 border border-emerald-500/40 text-[11px] font-bold text-[#E5C78B]">SEO</div>
+    <h1 class="text-2xl sm:text-4xl font-extrabold text-white leading-tight">Arabic SEO for bilingual sites: what actually ranks in the Gulf</h1>
+    <p class="text-xs text-slate-400 font-mono">Youssef Ghamry &middot; 2026-12-11 &middot; about 1900 words</p>
+    <div class="p-5 rounded-2xl bg-black/40 border border-[#C6A15B]/40">
+      <div class="text-[11px] font-bold uppercase tracking-widest text-[#E5C78B] mb-2">Short answer</div>
+      <p class="text-sm text-slate-200 leading-relaxed">Most bilingual Gulf sites do not have an Arabic content problem. They have an Arabic plumbing problem: the two language versions compete with each other because hreflang is missing or wrong, the Arabic pages render in a way that hides content from crawlers, and the keyword research was an English list translated word for word. Fix those three and the same content that was invisible starts ranking, often within weeks. The content work comes after, and it is easier once the plumbing is not fighting you.</p>
+    </div>
+  </header>
+<div id="article-audio" data-article="arabic-seo-bilingual-sites-gulf" hidden></div>
+<article class="space-y-10 text-sm sm:text-base text-slate-300 leading-relaxed">
+<section class="space-y-4">
+<h2 class="text-lg sm:text-2xl font-bold text-white border-s-2 border-[#C6A15B] ps-3">Why bilingual sites in this region underperform</h2>
+<p>A company builds an English site, ranks reasonably, then adds an Arabic version and expects the Arabic traffic to follow. What usually happens is that the English pages keep ranking for Arabic queries, the Arabic pages sit unindexed or duplicate, and the team concludes that Arabic search is different in some mysterious way.</p>
+<p>It is different, but not mysterious. Three mechanical failures account for most of it, and each one is diagnosable in an afternoon with Search Console and a crawler.</p>
+<p><strong class="text-white">The versions compete instead of pairing.</strong> Without correct hreflang annotations both ways, and a self-referencing canonical on each, Google picks one version to show and it is often the wrong one for the query. The Arabic page exists, ranks for nothing, and looks like a content failure.</p>
+<p><strong class="text-white">The Arabic pages are technically harder to read.</strong> Right-to-left rendering, web fonts that fail to load, content injected by JavaScript, text baked into images: each of these can hide the actual Arabic text from a crawler. A page that looks perfect to a person can be a near-empty document to a bot.</p>
+<p><strong class="text-white">The keyword research was translated, not researched.</strong> Arabic search behaviour is not the English list in another language. People search in dialect, in Modern Standard Arabic, in Arabizi, and in English mixed into Arabic sentences. A translated list misses the queries that carry the volume.</p>
+<p>There is a fourth failure that is organisational rather than technical: the Arabic site is treated as a translation deliverable rather than a product. It gets built once, launched quietly, and never updated, while the English side keeps getting new pages. Two years later the Arabic version is a thin snapshot of an old site, and no amount of hreflang repair will make it competitive.</p>
+</section>
+<section class="space-y-4">
+<h2 class="text-lg sm:text-2xl font-bold text-white border-s-2 border-[#C6A15B] ps-3">Hreflang, done properly</h2>
+<p>Hreflang is the part everyone thinks they have done and almost nobody has done completely. The rules are simple and unforgiving.</p>
+<p>Every page in the pair carries a canonical pointing at itself, and a set of hreflang links that includes a self-reference. If the English page lists the Arabic version but the Arabic page does not list the English one, the annotation is ignored. Reciprocity is not optional.</p>
+<p>Use the right codes. <code class="px-1 rounded bg-black/60 text-[#E5C78B] text-[0.9em]">ar</code> for Arabic, and <code class="px-1 rounded bg-black/60 text-[#E5C78B] text-[0.9em]">ar-SA</code>, <code class="px-1 rounded bg-black/60 text-[#E5C78B] text-[0.9em]">ar-AE</code>, <code class="px-1 rounded bg-black/60 text-[#E5C78B] text-[0.9em]">ar-EG</code> when the content genuinely differs by country. <code class="px-1 rounded bg-black/60 text-[#E5C78B] text-[0.9em]">ar</code> alone is correct when one Arabic version serves the whole region, which is usually the right choice for a business site rather than five near-identical country versions competing with each other.</p>
+<p>Add <code class="px-1 rounded bg-black/60 text-[#E5C78B] text-[0.9em]">x-default</code> for the version served to everyone else, normally the English page. It is what a search engine shows when no language matches.</p>
+<p>Then verify it, because a broken hreflang set is invisible in the browser. Screaming Frog reports hreflang errors and conflicts directly, and Search Console will tell you when it has chosen a different canonical than the one you declared. If the two disagree, the site is telling search engines two different stories.</p>
+<p>One more rule that saves months: do not mix hreflang with a language selector that sets a cookie and redirects. If a crawler from one country gets redirected away from the page it was about to index, the annotation never gets read.</p>
+</section>
+<section class="space-y-4">
+<h2 class="text-lg sm:text-2xl font-bold text-white border-s-2 border-[#C6A15B] ps-3">The RTL rendering problems that only show up in Arabic</h2>
+<p>Arabic pages fail in ways English pages do not, and the failures are usually invisible on a fast connection with a warm cache.</p>
+<p><strong class="text-white">Fonts.</strong> Arabic web fonts are heavy, and a font that fails to load can leave text invisible until it does, or render a fallback with different metrics that breaks the layout. Subset the font, self-host it, and set a fallback stack that is readable before the custom font arrives.</p>
+<p><strong class="text-white">Content inside images.</strong> Arabic headlines set as images are common because they look better with a specific typeface. They are also invisible to search and to translation. Use real text with a proper font, and keep images for decoration.</p>
+<p><strong class="text-white">JavaScript-rendered content.</strong> If the Arabic body text arrives only after a client-side fetch, indexing depends on rendering that may be delayed or partial. Server-render or pre-render the content, and confirm what a crawler sees by fetching the page with JavaScript disabled.</p>
+<p><strong class="text-white">Direction and structure.</strong> Set dir="rtl" on the document and use logical CSS properties such as margin-inline-start rather than margin-left, so the layout mirrors instead of being patched. When direction is handled with a pile of overrides, the layout breaks in ways that push content out of the viewport on mobile, which is where most of this traffic is.</p>
+<p><strong class="text-white">Mixed-direction strings.</strong> Phone numbers, prices, URLs and Latin brand names inside Arabic sentences reorder unpredictably. Wrap them in isolation spans or set direction on the element. It reads as carelessness to a customer and it confuses extraction for anything downstream.</p>
+</section>
+<section class="space-y-4">
+<h2 class="text-lg sm:text-2xl font-bold text-white border-s-2 border-[#C6A15B] ps-3">Keyword research that respects how people search</h2>
+<p>The English list translated into Arabic is a starting hypothesis, not a keyword set. The research happens in Arabic, with Arabic tools and Arabic autocomplete.</p>
+<p>Start with the seed terms in Modern Standard Arabic, because that is how the category is usually described. Then mine the variants: the dialect phrasing common in Saudi or Egyptian search, the transliterated Latin spellings people type when their keyboard is in English, and the hybrid queries where an English product name sits inside an Arabic sentence.</p>
+<p>Volume estimates for Arabic queries are less reliable than for English, especially at country level. Treat the numbers as relative, not absolute, and lean more on Search Console data once pages start ranking: the queries you actually appear for are the only volume figures that are true for your site.</p>
+<p>Then map intent carefully. Arabic search often mixes informational and transactional phrasing in one query, and the results page shows it: if the top results are service pages, a blog post will not win. Check the results page for the query before deciding what to build.</p>
+<p>Finally, do not ignore the English queries that Gulf users type. In the UAE and Saudi Arabia a large share of commercial searches happen in English even when the searcher's first language is Arabic. A bilingual site should be ranking for both, which is the entire reason for having two versions.</p>
+</section>
+<section class="space-y-4">
+<h2 class="text-lg sm:text-2xl font-bold text-white border-s-2 border-[#C6A15B] ps-3">The indexing problems that hide in Arabic sites</h2>
+<p>Search Console shows the same categories for every site, but the causes differ. On Arabic sites the recurring ones are:</p>
+<p><strong class="text-white">Duplicate content between the language versions.</strong> A machine translation of the same page, published under a different URL with no hreflang, reads as duplication. If the Arabic version is thin or auto-translated, it is often better not to publish it than to publish it badly.</p>
+<p><strong class="text-white">Crawl budget spent on parameter URLs.</strong> Faceted navigation, session parameters and sort orders multiplied by two languages produce a crawl space nobody intended. Canonicalise and block the parameters that do not deserve indexing.</p>
+<p><strong class="text-white">Sitemaps that list only one language.</strong> Both versions belong in the sitemap, with hreflang annotations if you declare them there. A sitemap that lists only English is a strong hint about which version the site cares about.</p>
+<p><strong class="text-white">Broken Arabic URLs.</strong> Arabic slugs percent-encode into long, unreadable strings. That is not fatal for ranking, but it is bad for sharing and for anyone reading the URL. Decide one convention and keep it: transliterated Latin slugs are the pragmatic choice for a business site.</p>
+</section>
+<section class="space-y-4">
+<h2 class="text-lg sm:text-2xl font-bold text-white border-s-2 border-[#C6A15B] ps-3">Local signals that matter here</h2>
+<p>For any business serving a city rather than a region, the local layer does more work than the on-page work. A complete Google Business Profile, in Arabic with an English secondary description, consistent name, address and phone across the site and the directories that matter locally, and reviews that mention the service rather than just the company.</p>
+<p>City landing pages work when they are genuinely different: the branch, the delivery area, the local phone number, the projects done there. They fail when they are one template with the city name swapped, which is the most common way a Gulf site gets itself filtered.</p>
+<p>Reviews deserve their own note. In this market they are read in Arabic and often decide the click before the site is visited. Asking for them at the moment the work is delivered, in the customer's language, and answering them in the same language, does more for local visibility than another hundred words on a landing page.</p>
+</section>
+<section class="space-y-4">
+<h2 class="text-lg sm:text-2xl font-bold text-white border-s-2 border-[#C6A15B] ps-3">A checklist before any Arabic page goes live</h2>
+<p>Six checks, in this order, catch most of what goes wrong.</p>
+<p><strong class="text-white">Self-canonical and reciprocal hreflang.</strong> Both versions point at themselves and at each other, with x-default set. Verify in the rendered source, not in the CMS setting.</p>
+<p><strong class="text-white">The Arabic text is in the HTML.</strong> Fetch the page with JavaScript off and search for a phrase from the middle of the body. If it is not there, a crawler may not see it either.</p>
+<p><strong class="text-white">The font loads or degrades cleanly.</strong> Test on a throttled connection. Text that is invisible for two seconds is text that some users never read.</p>
+<p><strong class="text-white">Direction is handled with logical properties.</strong> Check that the layout mirrors without a pile of overrides, and that numbers, prices and phone numbers inside Arabic sentences stay in the right order.</p>
+<p><strong class="text-white">Slugs follow one convention.</strong> Transliterated Latin slugs for a business site, consistent across the whole Arabic side, and stable once published.</p>
+<p><strong class="text-white">The sitemap lists both languages.</strong> With the hreflang annotations if you declare them there, and without parameter URLs that should not be indexed.</p>
+</section>
+<section class="space-y-4">
+<h2 class="text-lg sm:text-2xl font-bold text-white border-s-2 border-[#C6A15B] ps-3">If you inherit a bilingual site, fix in this order</h2>
+<p>The temptation is to start with content, because content is the visible part. It is the wrong first move on a site where the Arabic side gets no impressions at all, because new content will inherit the same plumbing problem.</p>
+<p>Start with indexation: how many Arabic URLs are indexed, and do they appear in Search Console at all. Then hreflang and canonicals, checked on a sample of ten page pairs rather than the whole site. Then rendering, on the pages that matter commercially. Only after those three does keyword mapping and content make sense, because that is the point where a new page can actually rank.</p>
+<p>The timeline is usually shorter than teams expect: the technical fixes show up in Search Console within a couple of weeks on a small site, and rankings follow within a month or two on pages that already have authority behind them.</p>
+</section>
+<section class="space-y-4">
+<h2 class="text-lg sm:text-2xl font-bold text-white border-s-2 border-[#C6A15B] ps-3">What to measure, and in what order</h2>
+<p>Before content work, measure the plumbing: indexed pages per language, hreflang errors, the canonical Google actually chose, and the share of Arabic pages that receive any impressions at all. If that share is near zero while the English pages get impressions for Arabic queries, the problem is technical and content will not fix it.</p>
+<p>After the plumbing, measure the content: impressions and average position by language, click-through rate on the Arabic pages, and which queries each version appears for. The interesting number is overlap: queries where both versions appear, because that is where hreflang and intent are still fighting.</p>
+<p>Then measure the outcome the business cares about, in Arabic as well as English. Traffic that never reaches a form is a vanity metric in either language.</p>
+</section>
+<section class="space-y-4">
+<h2 class="text-lg sm:text-2xl font-bold text-white border-s-2 border-[#C6A15B] ps-3">Frequently asked questions</h2>
+<div class="p-4 rounded-xl bg-black/30 border border-emerald-950"><div class="text-sm font-bold text-[#E5C78B] mb-1">Do I need a separate Arabic site or a subfolder?</div><p class="text-sm text-slate-300">A subfolder on the same domain, such as /ar/, is the usual answer: it inherits the domain's authority and keeps one site to maintain. A separate domain doubles the work and starts from zero, and a subdomain is workable but treated more like a separate site than a folder is.</p></div>
+<div class="p-4 rounded-xl bg-black/30 border border-emerald-950"><div class="text-sm font-bold text-[#E5C78B] mb-1">Should the Arabic version be a machine translation?</div><p class="text-sm text-slate-300">Machine translation is a drafting tool, not a publishing strategy. Thin or awkward Arabic reads as low quality to users and to search engines, and it competes with the English version instead of complementing it. Translate the pages that earn traffic, and write the rest in Arabic from the start.</p></div>
+<div class="p-4 rounded-xl bg-black/30 border border-emerald-950"><div class="text-sm font-bold text-[#E5C78B] mb-1">Does RTL affect rankings directly?</div><p class="text-sm text-slate-300">Not directly. It affects them through what crawlers can read and how the page performs on mobile: hidden text, failed fonts, layout that pushes content off screen, and Core Web Vitals measured on real devices.</p></div>
+<div class="p-4 rounded-xl bg-black/30 border border-emerald-950"><div class="text-sm font-bold text-[#E5C78B] mb-1">How long does fixing hreflang take to show?</div><p class="text-sm text-slate-300">Recrawling usually takes days to a few weeks for a small site. Watch Search Console for the canonical Google has chosen and for the appearance of the Arabic URLs in the page indexing report; that tells you the annotation is being read before the rankings move.</p></div>
+</section>
+<section class="p-6 rounded-2xl bg-black/40 border border-[#C6A15B]/40 space-y-3">
+    <h2 class="text-base font-bold text-white">Where this work sits</h2>
+    <p class="text-sm text-slate-300">The SEO track on this site carries the tools, the platforms and the skills behind this article, with its own CV.</p>
+    <div class="flex flex-wrap gap-2 pt-1">
+      <a href="/en/seo/index.html" class="px-3 py-2 rounded-xl bg-[#C6A15B] text-[#050806] text-xs font-bold">SEO &rarr;</a>
+      <a href="/en/cv/seo.html" class="px-3 py-2 rounded-xl border border-[#C6A15B]/50 text-[#E5C78B] text-xs font-semibold">Track CV &rarr;</a>
+      <a href="/en/articles/index.html" class="px-3 py-2 rounded-xl border border-emerald-900 text-emerald-300 text-xs font-semibold">All articles &rarr;</a>
+    </div>
+  </section>
+</article>
+</main></main>
+
+    <!-- Global Footer -->
+                        <footer class="border-t border-emerald-950/80 bg-[#050806] py-12 pb-28 lg:pb-12 text-xs text-emerald-300/60 relative z-10">
+      <div class="w-full max-w-[1920px] mx-auto px-4 sm:px-8 lg:px-12 xl:px-16 2xl:px-20 space-y-8">
+        <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full border border-[#C6A15B]/50 p-0.5 bg-[#07130D]">
+              <img src="/assets/aistudio/image_ef5d64bf.png" alt="Youssef Ghamry Emblem" class="w-full h-full object-cover rounded-full" />
+            </div>
+            <div>
+              <span class="font-cinzel font-bold text-white gold-gradient-text tracking-wider">YOUSSEF GHAMRY</span>
+              <span class="text-slate-500"> — Full-Stack Developer &amp; Bid QA Specialist</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-5">
+            <a href="/index.html" class="hover:text-[#E5C78B] transition-colors">Home</a>
+            <a href="/en/services/index.html" class="hover:text-[#E5C78B] transition-colors">Services (112)</a>
+            <a href="/en/cv/index.html" class="hover:text-[#E5C78B] transition-colors">CV</a>
+            <a href="/en/portfolio/index.html" class="hover:text-[#E5C78B] transition-colors">Portfolio (29 / 100+)</a>
+            <a href="/en/tenders/tender-case-studies.html" class="hover:text-[#E5C78B] transition-colors">Tenders (200+)</a>
+            <a href="/en/certifications/index.html" class="hover:text-[#E5C78B] transition-colors">Certifications (27+)</a>
+            <a href="/en/articles/index.html" class="hover:text-[#E5C78B] transition-colors">Articles (172)</a>
+            <a href="/en/contact/index.html" class="hover:text-white transition-colors">Contact</a>
+            <a href="/ar/cv/index.html" class="text-[#E5C78B] font-bold">Arabic Edition (AR)</a>
+          </div>
+        </div>
+
+        <div class="pt-6 border-t border-emerald-950/60 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-500">
+          <div>© 2026 Youssef Ghamry. All rights reserved. Full-Stack Digital Engineering &amp; Government Tender Advisory.</div>
+          <div>Cairo, Egypt · Saudi Arabia (Etimad) &amp; Global Remote Engagements</div>
+        </div>
+      </div>
+    </footer>
+
+
+
+
+
+
+    <script src="/assets/js/main.js"></script>
+  </body>
+</html>
