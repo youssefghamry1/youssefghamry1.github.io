@@ -14,6 +14,10 @@
     loading: isAr ? 'جارٍ التحميل' : 'Loading'
   };
 
+  // MP3s live at /audio in the repo and are served by jsDelivr so the Pages
+  // build artifact stays small. The manifest stays in the published tree.
+  var AUDIO_BASE = 'https://cdn.jsdelivr.net/gh/youssefghamry1/youssefghamry1.github.io@main/audio/';
+
   var styled = false;
   function injectStyles() {
     if (styled || document.getElementById('ap-audio-styles')) return;
@@ -86,7 +90,7 @@
 
     var audio = document.createElement('audio');
     audio.preload = 'none';
-    audio.src = '/assets/audio/' + file;
+    audio.src = AUDIO_BASE + file;
     audio.setAttribute('aria-hidden', 'true');
     audio.tabIndex = -1;
 
