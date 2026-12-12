@@ -1,0 +1,1296 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+          var theme = saved || (prefersLight ? 'light' : 'dark');
+          if (theme === 'light') {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.classList.add('light');
+          } else {
+            document.documentElement.classList.remove('light');
+            document.documentElement.classList.add('dark');
+          }
+        } catch(e) {}
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>How to Write a Website Development RFQ Response That Wins the Work | Youssef Ghamry</title>
+    <meta name="description" content="What a website development RFQ actually asks for, how to structure the response so a buyer can score it, and how assumptions and a price schedule keep a fixed-price web quote from turning into a loss." />
+    <link rel="canonical" href="/en/articles/how-to-respond-to-a-website-development-rfq.html" />
+    <link rel="alternate" hreflang="en" href="/en/articles/how-to-respond-to-a-website-development-rfq.html" />
+    <link rel="alternate" hreflang="ar" href="/ar/articles/how-to-respond-to-a-website-development-rfq.html" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Youssef Ghamry" />
+    <meta property="og:url" content="/en/articles/how-to-respond-to-a-website-development-rfq.html" />
+    <meta property="og:title" content="How to Write a Website Development RFQ Response That Wins the Work" />
+    <meta property="og:description" content="What a website development RFQ actually asks for, how to structure the response so a buyer can score it, and how assumptions and a price schedule keep a fixed-price web quote from turning into a loss." />
+    <meta property="og:image" content="/assets/aistudio/image_ef5d64bf.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="How to Write a Website Development RFQ Response That Wins the Work" />
+    <meta name="twitter:description" content="What a website development RFQ actually asks for, how to structure the response so a buyer can score it, and how assumptions and a price schedule keep a fixed-price web quote from turning into a loss." />
+    <meta name="twitter:image" content="/assets/aistudio/image_ef5d64bf.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/style.css?v=20261211b" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Knowledge Hub",
+          "item": "/en/articles/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Write a Website Development RFQ Response That Wins the Work",
+          "item": "/en/articles/how-to-respond-to-a-website-development-rfq.html"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "How to Write a Website Development RFQ Response That Wins the Work",
+      "description": "What a website development RFQ actually asks for, how to structure the response so a buyer can score it, and how assumptions and a price schedule keep a fixed-price web quote from turning into a loss.",
+      "wordCount": 2463,
+      "articleSection": "Website Development Bids",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "inLanguage": "en",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "/en/articles/how-to-respond-to-a-website-development-rfq.html"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Youssef Ghamry",
+        "jobTitle": "Tender & Proposal Specialist | Bid QA"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is an RFQ response different from a proposal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in emphasis. An RFQ asks for a price against a defined scope, so the response is a quotation with the scope, assumptions and delivery plan that make the price meaningful. A proposal answers an RFP, where the buyer is asking you to define the solution. When the document blurs the two, answer what it asks for and add a short section on approach so the buyer can still judge how you work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should a website development RFQ response be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As long as the RFQ's requirements need, and no longer. A typical mid-size website response lands between eight and fifteen pages once the compliance matrix and price schedule are in. What matters is that every page is answering a requirement the buyer wrote down; a long response that wanders reads as an inability to scope."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the RFQ gives no page count or scope detail?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Price a discovery phase as a fixed line item and make the build price conditional on its output. State the assumption that the price covers a defined number of templates and pages, and price additional ones as an option. Guessing a scope and hoping is how fixed-price website work turns into unpaid delivery."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I give a fixed price or a range?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Give a fixed price against a stated scope, with options for the parts that are genuinely optional. A range invites the buyer to assume the bottom of it and gives you no protection at the top. If the requirement is too unclear to fix a price, the honest answer is a fixed price for discovery plus an estimate range for the build."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How should I handle Arabic and right-to-left in the response?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Treat it as an engineering and design requirement from the start: separate content trees, direction-aware components, mirrored layout, typography that works in both scripts, and a QA pass that checks the Arabic pages as pages rather than as translated text. Say which of those are in the base price, and what happens if the Arabic content arrives after the build phase."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  <script src="/assets/js/audio-player.js?v=20261211b" defer></script>
+</head>
+  <body class="theme-gold selection:bg-emerald-600 selection:text-white bg-[#050806] text-slate-100 min-h-screen">
+    <div id="article-reading-progress" aria-hidden="true"></div>
+    
+    <header class="sticky top-0 z-50 glass-panel border-b border-emerald-950/60 bg-[#050806]/95 backdrop-blur-xl">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between relative">
+        
+        <!-- Brand Logo / Emblem -->
+        <a href="/index.html" class="flex items-center gap-3 text-white no-underline group flex-shrink-0">
+          <div class="relative w-10 h-10 rounded-full border border-[#C6A15B]/50 p-0.5 bg-[#07130D] group-hover:border-[#E5C78B] transition-colors">
+            <img src="/assets/aistudio/image_ef5d64bf.png" alt="Youssef Ghamry Emblem" class="w-full h-full object-cover rounded-full" />
+          </div>
+          <div>
+            <div class="text-sm sm:text-base tracking-wide font-extrabold gold-gradient-text uppercase">
+              Youssef Ghamry
+            </div>
+            <div class="text-xs text-emerald-300/75 tracking-tight">
+              Tender & Proposal Specialist | Bid QA
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation: ALL 8 CORE PILLARS IN EXACT PARITY -->
+        <nav class="hidden lg:flex items-center gap-2 xl:gap-3 text-xs font-medium" aria-label="Main Navigation">
+          <!-- 1. Home -->
+          <a href="/index.html" class="nav-link px-2 py-1 rounded-md">Home</a>
+          <a href="/en/tenders/tender-case-studies.html" class="nav-link flex items-center gap-1.5 px-2 py-1 rounded-md">
+            <svg class="w-3.5 h-3.5 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            <span class="font-bold text-white hover:text-[#E5C78B] transition-colors">Tenders</span>
+          </a>
+
+          <!-- 2. Services (with Mega Menu Dropdown) -->
+          <div class="mega-menu-wrapper static">
+            <a href="/en/services/index.html" class="nav-link flex items-center gap-1 mega-menu-trigger group cursor-pointer px-2 py-1 rounded-md" aria-haspopup="true">
+              <span>Services</span>
+              <svg class="w-3.5 h-3.5 text-emerald-400 group-hover:text-[#E5C78B] transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </a>
+
+            <!-- Mega Menu Dropdown Panel -->
+            <div class="mega-menu-dropdown p-6 space-y-4 text-start">
+              <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-emerald-950/80">
+                <div class="flex items-center gap-2.5">
+                  <span class="w-2.5 h-2.5 rounded-full bg-[#C6A15B] animate-pulse"></span>
+                  <span class="text-xs font-bold uppercase tracking-wider text-white">
+                    Comprehensive Professional Services Directory (90+ Services)
+                  </span>
+                </div>
+                <a href="/en/services/index.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#C6A15B]/50 hover:border-[#E5C78B] bg-[#C6A15B]/15 text-xs font-bold text-[#E5C78B] hover:text-white transition-all shadow-sm">
+                  <span>Explore All Services (94 Services) →</span>
+                </a>
+              </div>
+
+              <!-- 6 Category Grid -->
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5 text-xs">
+                
+      <div class="space-y-2 p-3 rounded-xl bg-[#07130D]/70 border border-emerald-950/80 hover:border-emerald-500/30 transition-colors">
+        <div class="flex items-center gap-2 pb-1.5 border-b border-emerald-950/80">
+          <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9"/></svg>
+          <span class="text-xs font-bold text-white tracking-wide truncate">Website Design &amp; Development</span>
+        </div>
+        <div class="space-y-1">
+          
+          <a href="/en/services/wordpress-development.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">WordPress Website Development</span>
+          </a>
+        
+          <a href="/en/services/shopify-development.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">Shopify Website Development</span>
+          </a>
+        
+          <a href="/en/services/drupal-development.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">Drupal Website Development</span>
+          </a>
+        
+          <a href="/en/services/magento-development.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">Magento / Adobe Commerce Development</span>
+          </a>
+        
+          <a href="/en/services/opencart-development.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">OpenCart Store Development</span>
+          </a>
+        
+        </div>
+      </div>
+    
+      <div class="space-y-2 p-3 rounded-xl bg-[#07130D]/70 border border-emerald-950/80 hover:border-emerald-500/30 transition-colors">
+        <div class="flex items-center gap-2 pb-1.5 border-b border-emerald-950/80">
+          <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <span class="text-xs font-bold text-white tracking-wide truncate">Software &amp; Business Systems</span>
+        </div>
+        <div class="space-y-1">
+          
+          <a href="/en/services/erp-system-development.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">ERP System Development &amp; Implementation</span>
+          </a>
+        
+          <a href="/en/services/crm-development.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">CRM Development &amp; Sales Pipeline Engineering</span>
+          </a>
+        
+          <a href="/en/services/pos-development.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">Point of Sale (POS) Systems Development</span>
+          </a>
+        
+          <a href="/en/services/hr-systems-development.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">HR Management &amp; Payroll Systems Development</span>
+          </a>
+        
+          <a href="/en/services/inventory-systems-development.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">Inventory &amp; Warehouse Management Systems (WMS)</span>
+          </a>
+        
+        </div>
+      </div>
+    
+      <div class="space-y-2 p-3 rounded-xl bg-[#07130D]/70 border border-emerald-950/80 hover:border-emerald-500/30 transition-colors">
+        <div class="flex items-center gap-2 pb-1.5 border-b border-emerald-950/80">
+          <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+          <span class="text-xs font-bold text-white tracking-wide truncate">Mobile Application Development</span>
+        </div>
+        <div class="space-y-1">
+          
+          <a href="/en/services/android-app-development.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">Native Android Application Development</span>
+          </a>
+        
+          <a href="/en/services/ios-app-development.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">Native iOS Application Development</span>
+          </a>
+        
+          <a href="/en/services/cross-platform-app-development.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">Cross-Platform Mobile App Development (Flutter &amp; React Native)</span>
+          </a>
+        
+          <a href="/en/services/business-mobile-applications.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">Business &amp; Enterprise Mobile Applications</span>
+          </a>
+        
+          <a href="/en/services/ecommerce-mobile-applications.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">E-Commerce Mobile Application Development</span>
+          </a>
+        
+        </div>
+      </div>
+    
+      <div class="space-y-2 p-3 rounded-xl bg-[#07130D]/70 border border-emerald-950/80 hover:border-emerald-500/30 transition-colors">
+        <div class="flex items-center gap-2 pb-1.5 border-b border-emerald-950/80">
+          <svg class="w-4 h-4 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+          <span class="text-xs font-bold text-white tracking-wide truncate">Digital Marketing &amp; SEO</span>
+        </div>
+        <div class="space-y-1">
+          
+          <a href="/en/services/on-page-seo.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">On-Page SEO Optimization</span>
+          </a>
+        
+          <a href="/en/services/off-page-seo.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">Off-Page SEO &amp; Authority Building</span>
+          </a>
+        
+          <a href="/en/services/seo-audits.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">Comprehensive SEO Audits &amp; Health Inspections</span>
+          </a>
+        
+          <a href="/en/services/keyword-research.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">Keyword Research &amp; Search Intent Mapping</span>
+          </a>
+        
+          <a href="/en/services/seo-content-strategy.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">SEO Content Strategy &amp; Topic Clustering</span>
+          </a>
+        
+        </div>
+      </div>
+    
+      <div class="space-y-2 p-3 rounded-xl bg-[#07130D]/70 border border-emerald-950/80 hover:border-emerald-500/30 transition-colors">
+        <div class="flex items-center gap-2 pb-1.5 border-b border-emerald-950/80">
+          <svg class="w-4 h-4 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          <span class="text-xs font-bold text-white tracking-wide truncate">Business Development &amp; Consulting</span>
+        </div>
+        <div class="space-y-1">
+          
+          <a href="/en/services/business-development-consulting.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">Business Development Consulting &amp; Market Expansion</span>
+          </a>
+        
+          <a href="/en/services/it-pre-sales-support.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">IT Pre-Sales Consulting &amp; Solution Engineering</span>
+          </a>
+        
+          <a href="/en/services/solution-consulting.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">Enterprise Solution Consulting &amp; Digital Architecture</span>
+          </a>
+        
+          <a href="/en/services/opportunity-assessment.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">Commercial Opportunity Assessment &amp; Feasibility Studies</span>
+          </a>
+        
+          <a href="/en/services/bid-no-bid-support.html" class="mega-menu-link">
+            <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60 transition-all"></span>
+            <span class="truncate">Strategic Bid / No-Bid Governance Support</span>
+          </a>
+        
+        </div>
+      </div>
+    
+              </div>
+
+              <!-- Mega Menu Footer -->
+              <div class="pt-3 border-t border-emerald-950/80 flex items-center justify-between text-xs text-emerald-400/85">
+                <span class="flex items-center gap-1.5">
+                  <svg class="w-4 h-4 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  <span>Full compliance with Saudi Etimad procurement frameworks & enterprise standards</span>
+                </span>
+                <a href="/index.html#contact" class="text-[#E5C78B] hover:text-white font-semibold transition-colors">
+                  Get Bid Consultation →
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Awarded Tenders & Bid Experience -->
+
+          <!-- 4. Portfolio & Projects -->
+          <a href="/index.html#portfolio" class="nav-link px-2 py-1 rounded-md">Portfolio</a>
+
+          <!-- 5. Certifications -->
+          <a href="/en/certifications/index.html" class="nav-link px-2 py-1 rounded-md">Certifications</a>
+
+          <!-- 6. Articles & Knowledge Hub -->
+          <a href="/en/articles/index.html" class="nav-link px-2 py-1 rounded-md">Knowledge Hub</a>
+
+          <!-- 7. CV -->
+          <a href="/index.html#resume" class="nav-link px-2 py-1 rounded-md">CV / Resume</a>
+
+          <!-- 8. Contact -->
+          <a href="/index.html#contact" class="nav-link px-2 py-1 rounded-md">Contact</a>
+        </nav>
+
+        <!-- Right Side: Language Switcher & Request CTA -->
+        <div class="flex items-center gap-2.5 sm:gap-3 flex-shrink-0">
+          <!-- Language Switcher -->
+          <a 
+            href="/ar/articles/saudi-etimad-platform-bidding-guide.html" 
+            class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg border border-[#C6A15B]/40 hover:border-[#E5C78B] bg-[#07130D] text-[11px] sm:text-xs font-semibold text-[#E5C78B] hover:text-white transition-all shadow-sm" 
+            title="التبديل إلى النسخة العربية لهذه الصفحة"
+          >
+            <svg class="w-3.5 h-3.5 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <span class="hidden xs:inline">العربية (AR)</span>
+            <span class="xs:hidden">عربي</span>
+          </a>
+
+          <a href="/index.html#contact" class="hidden sm:inline-flex btn-gold text-xs py-2 px-3 sm:px-4 shadow-sm font-bold">
+            <span>Request Proposal</span>
+          </a>
+
+          <!-- Mobile Nav Toggle -->
+          <button id="mobile-nav-toggle" class="lg:hidden p-2 text-emerald-300 hover:text-white rounded-lg focus:outline-none" aria-label="Toggle Mobile Menu" aria-expanded="false">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav-drawer" class="hidden lg:hidden glass-panel border-t border-emerald-950/80 px-6 py-6 space-y-4 max-h-[85vh] overflow-y-auto">
+        <!-- 1. Home -->
+        <a href="/index.html" class="block text-sm text-emerald-200 hover:text-[#E5C78B] py-1.5 font-medium">Home</a>
+
+        <!-- 2. Services Accordion -->
+        <div class="border-y border-emerald-950/60 py-2">
+          <button class="mobile-accordion-btn w-full flex items-center justify-between text-sm text-emerald-200 hover:text-[#E5C78B] py-1.5 font-bold" data-target="mobile-services-accordion" aria-expanded="false">
+            <span>Services Directory (90+ Services)</span>
+            <svg class="accordion-chevron w-4 h-4 transition-transform duration-200 text-[#E5C78B]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          
+          <div id="mobile-services-accordion" class="mobile-accordion-content space-y-3 ps-2 my-2 border-s-2 border-emerald-900/60">
+            
+      <div class="space-y-1.5">
+        <div class="text-xs font-bold text-[#E5C78B] flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9"/></svg>
+          <span>Website Design &amp; Development</span>
+        </div>
+        <div class="space-y-1 ms-4">
+          
+          <a href="/en/services/wordpress-development.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            WordPress Website Development
+          </a>
+        
+          <a href="/en/services/shopify-development.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            Shopify Website Development
+          </a>
+        
+          <a href="/en/services/drupal-development.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            Drupal Website Development
+          </a>
+        
+          <a href="/en/services/magento-development.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            Magento / Adobe Commerce Development
+          </a>
+        
+        </div>
+      </div>
+    
+      <div class="space-y-1.5">
+        <div class="text-xs font-bold text-[#E5C78B] flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <span>Software &amp; Business Systems</span>
+        </div>
+        <div class="space-y-1 ms-4">
+          
+          <a href="/en/services/erp-system-development.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            ERP System Development &amp; Implementation
+          </a>
+        
+          <a href="/en/services/crm-development.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            CRM Development &amp; Sales Pipeline Engineering
+          </a>
+        
+          <a href="/en/services/pos-development.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            Point of Sale (POS) Systems Development
+          </a>
+        
+          <a href="/en/services/hr-systems-development.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            HR Management &amp; Payroll Systems Development
+          </a>
+        
+        </div>
+      </div>
+    
+      <div class="space-y-1.5">
+        <div class="text-xs font-bold text-[#E5C78B] flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+          <span>Mobile Application Development</span>
+        </div>
+        <div class="space-y-1 ms-4">
+          
+          <a href="/en/services/android-app-development.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            Native Android Application Development
+          </a>
+        
+          <a href="/en/services/ios-app-development.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            Native iOS Application Development
+          </a>
+        
+          <a href="/en/services/cross-platform-app-development.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            Cross-Platform Mobile App Development (Flutter &amp; React Native)
+          </a>
+        
+          <a href="/en/services/business-mobile-applications.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            Business &amp; Enterprise Mobile Applications
+          </a>
+        
+        </div>
+      </div>
+    
+      <div class="space-y-1.5">
+        <div class="text-xs font-bold text-[#E5C78B] flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          <span>Tender &amp; Proposal Services</span>
+        </div>
+        <div class="space-y-1 ms-4">
+          
+          <a href="/en/services/tender-proposal-writing.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            Tender &amp; Technical Proposal Writing
+          </a>
+        
+          <a href="/en/services/technical-proposal-preparation.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            Technical Proposal Preparation &amp; Engineering
+          </a>
+        
+          <a href="/en/services/financial-proposal-preparation.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            Financial Proposal &amp; BOQ Preparation
+          </a>
+        
+          <a href="/en/services/tender-document-analysis.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            Tender Document &amp; RFP In-Depth Analysis
+          </a>
+        
+        </div>
+      </div>
+    
+      <div class="space-y-1.5">
+        <div class="text-xs font-bold text-[#E5C78B] flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+          <span>Digital Marketing &amp; SEO</span>
+        </div>
+        <div class="space-y-1 ms-4">
+          
+          <a href="/en/services/on-page-seo.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            On-Page SEO Optimization
+          </a>
+        
+          <a href="/en/services/off-page-seo.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            Off-Page SEO &amp; Authority Building
+          </a>
+        
+          <a href="/en/services/seo-audits.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            Comprehensive SEO Audits &amp; Health Inspections
+          </a>
+        
+          <a href="/en/services/keyword-research.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            Keyword Research &amp; Search Intent Mapping
+          </a>
+        
+        </div>
+      </div>
+    
+      <div class="space-y-1.5">
+        <div class="text-xs font-bold text-[#E5C78B] flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          <span>Business Development &amp; Consulting</span>
+        </div>
+        <div class="space-y-1 ms-4">
+          
+          <a href="/en/services/business-development-consulting.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            Business Development Consulting &amp; Market Expansion
+          </a>
+        
+          <a href="/en/services/it-pre-sales-support.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            IT Pre-Sales Consulting &amp; Solution Engineering
+          </a>
+        
+          <a href="/en/services/solution-consulting.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            Enterprise Solution Consulting &amp; Digital Architecture
+          </a>
+        
+          <a href="/en/services/opportunity-assessment.html" class="block text-xs text-emerald-300/80 hover:text-[#E5C78B] py-1 ps-2 border-s border-emerald-900/60">
+            Commercial Opportunity Assessment &amp; Feasibility Studies
+          </a>
+        
+        </div>
+      </div>
+    
+            <div class="pt-2">
+              <a href="/en/services/index.html" class="block text-xs font-bold text-[#E5C78B] hover:text-white py-1">
+                → Browse Complete Services Directory (90+)
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Awarded Tenders -->
+        <a href="/en/tenders/tender-case-studies.html" class="flex items-center gap-1.5 text-sm font-bold text-white hover:text-[#E5C78B] py-1.5">
+          <svg class="w-4 h-4 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          <span>Tenders</span>
+        </a>
+
+        <!-- 4. Portfolio & Projects -->
+        <a href="/index.html#portfolio" class="block text-sm text-emerald-200 hover:text-[#E5C78B] py-1.5 font-medium">Portfolio</a>
+
+        <!-- 5. Certifications -->
+        <a href="/en/certifications/index.html" class="block text-sm text-emerald-200 hover:text-[#E5C78B] py-1.5 font-medium">Certifications</a>
+
+        <!-- 6. Articles & Knowledge Hub -->
+        <a href="/en/articles/index.html" class="block text-sm text-emerald-200 hover:text-[#E5C78B] py-1.5 font-medium">Knowledge Hub</a>
+
+        <!-- 7. CV -->
+        <a href="/index.html#resume" class="block text-sm text-emerald-200 hover:text-[#E5C78B] py-1.5 font-medium">CV / Resume</a>
+
+        <!-- 8. Contact -->
+        <a href="/index.html#contact" class="block text-sm text-[#E5C78B] hover:text-white py-1.5 font-bold">Contact</a>
+
+        <!-- Mobile Language Switcher Link -->
+        <div class="pt-3 border-t border-emerald-950/80 flex items-center justify-between text-xs">
+          <span class="text-emerald-400">Language:</span>
+          <a href="/ar/articles/saudi-etimad-platform-bidding-guide.html" class="text-[#E5C78B] font-bold">
+            العربية (RTL)
+          </a>
+        </div>
+      </div>
+    </header>
+  
+
+    <!-- Editorial Hero Header -->
+    <section class="border-b border-emerald-950/70 bg-gradient-to-b from-[#07130D]/90 via-[#050806] to-[#050806]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
+        <nav class="flex flex-wrap items-center gap-2 text-xs text-emerald-300/70 mb-5" aria-label="Breadcrumb">
+          <a href="/index.html" class="hover:text-[#E5C78B]">Home</a>
+          <span>/</span>
+          <a href="/en/articles/index.html" class="hover:text-[#E5C78B]">Knowledge Hub</a>
+          <span>/</span>
+          <span class="text-white font-semibold truncate max-w-xs sm:max-w-md">How to Write a Website Development RFQ Response That Wins the Work</span>
+        </nav>
+
+        <div class="space-y-4 max-w-4xl">
+          <!-- Unboxed Editorial Metadata Row -->
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-slate-300 tabular-nums">
+            <span class="inline-flex items-center gap-1.5 text-[#E5C78B] font-bold">
+              <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              <span>Domain H · Domain G · Website &amp; Digital Delivery Bids</span>
+            </span>
+            <span class="text-emerald-800" aria-hidden="true">·</span>
+            <span class="inline-flex items-center gap-1.5 text-emerald-300">
+              <svg class="w-3.5 h-3.5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span>11 min read</span>
+            </span>
+            <span class="text-emerald-800" aria-hidden="true">·</span>
+            <span class="inline-flex items-center gap-1.5 text-slate-300">
+              <svg class="w-3.5 h-3.5 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+              <span>2,463 words</span>
+            </span>
+            <span class="text-emerald-800" aria-hidden="true">·</span>
+            <span class="inline-flex items-center gap-1.5 text-slate-400">
+              <svg class="w-3.5 h-3.5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+              <span>2026-12-12</span>
+            </span>
+          </div>
+
+          <h1 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight">
+            How to Write a Website Development RFQ Response That Wins the Work
+          </h1>
+
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed max-w-3xl">
+            What a website development RFQ actually asks for, how to structure the response so a buyer can score it, and how assumptions and a price schedule keep a fixed-price web quote from turning into a loss.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-4 border-t border-emerald-950/70">
+            <div class="flex items-center gap-3">
+              <img src="/assets/aistudio/image_ef5d64bf.png" alt="Youssef Ghamry" class="w-10 h-10 rounded-full border border-[#C6A15B]/50 p-0.5 bg-[#07130D]" />
+              <div>
+                <div class="text-xs font-bold text-white">By Youssef Ghamry</div>
+                <div class="text-xs text-emerald-300/80">Tender & Proposal Specialist · Bid QA (200+ Tenders)</div>
+              </div>
+            </div>
+            <a href="/ar/articles/how-to-respond-to-a-website-development-rfq.html" class="ml-auto inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#07130D] border border-[#C6A15B]/40 hover:border-[#E5C78B] text-xs font-bold text-[#E5C78B] hover:text-white transition-all">
+              <svg class="w-3.5 h-3.5 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span>النسخة العربية</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Content Grid -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+        <!-- Sticky Left Sidebar: TOC & Direct Consult CTA -->
+        <aside class="hidden lg:block lg:col-span-3 sticky top-28 space-y-5">
+          <div class="p-4 rounded-2xl glass-panel border border-emerald-950/80 space-y-3">
+            <div class="text-xs font-bold text-[#E5C78B] flex items-center gap-2 pb-2 border-b border-emerald-950/70">
+              <svg class="w-4 h-4 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 10h16M4 14h10M4 18h7"/></svg>
+              <span>Article Index</span>
+            </div>
+            <nav class="space-y-1">
+      <a href="#what-the-rfq-asks" class="article-toc-link block py-2 px-3 rounded-lg text-xs text-emerald-200/80 hover:text-[#E5C78B] hover:bg-[#07130D] border-s-2 border-transparent hover:border-[#E5C78B]">
+        1. What a Website Development RFQ Is Actually Asking For
+      </a>
+      <a href="#read-the-rfq" class="article-toc-link block py-2 px-3 rounded-lg text-xs text-emerald-200/80 hover:text-[#E5C78B] hover:bg-[#07130D] border-s-2 border-transparent hover:border-[#E5C78B]">
+        2. Read the RFQ Before You Write a Single Line
+      </a>
+      <a href="#response-structure" class="article-toc-link block py-2 px-3 rounded-lg text-xs text-emerald-200/80 hover:text-[#E5C78B] hover:bg-[#07130D] border-s-2 border-transparent hover:border-[#E5C78B]">
+        3. The Structure That Makes a Response Scorable
+      </a>
+      <a href="#assumptions" class="article-toc-link block py-2 px-3 rounded-lg text-xs text-emerald-200/80 hover:text-[#E5C78B] hover:bg-[#07130D] border-s-2 border-transparent hover:border-[#E5C78B]">
+        4. Assumptions and Exclusions Are the Professional Part
+      </a>
+      <a href="#pricing-schedule" class="article-toc-link block py-2 px-3 rounded-lg text-xs text-emerald-200/80 hover:text-[#E5C78B] hover:bg-[#07130D] border-s-2 border-transparent hover:border-[#E5C78B]">
+        5. Pricing: Give a Schedule, Not a Number in a Paragraph
+      </a>
+      <a href="#technical-answer" class="article-toc-link block py-2 px-3 rounded-lg text-xs text-emerald-200/80 hover:text-[#E5C78B] hover:bg-[#07130D] border-s-2 border-transparent hover:border-[#E5C78B]">
+        6. The Technical Answer: Justify, Do Not List
+      </a>
+      <a href="#timeline-proof" class="article-toc-link block py-2 px-3 rounded-lg text-xs text-emerald-200/80 hover:text-[#E5C78B] hover:bg-[#07130D] border-s-2 border-transparent hover:border-[#E5C78B]">
+        7. Timeline, Team and the Proof That Decides It
+      </a>
+      <a href="#how-they-lose" class="article-toc-link block py-2 px-3 rounded-lg text-xs text-emerald-200/80 hover:text-[#E5C78B] hover:bg-[#07130D] border-s-2 border-transparent hover:border-[#E5C78B]">
+        8. How Website RFQ Responses Lose
+      </a>
+      <a href="#faqs" class="article-toc-link block py-2 px-3 rounded-lg text-xs text-emerald-200/80 hover:text-[#E5C78B] hover:bg-[#07130D] border-s-2 border-transparent hover:border-[#E5C78B]">
+        Frequently Asked Questions
+      </a>
+      <a href="#article-direct-inquiry" class="article-toc-link block py-2 px-3 rounded-lg text-xs text-emerald-200/80 hover:text-[#E5C78B] hover:bg-[#07130D] border-s-2 border-transparent hover:border-[#E5C78B]">
+        Direct WhatsApp Q&A
+      </a>
+            </nav>
+          </div>
+
+          <!-- Connected Dedicated Service Card -->
+          <div class="p-4 rounded-2xl bg-[#07130D]/90 border border-[#C6A15B]/40 space-y-3">
+            <div class="flex items-center gap-2 text-xs text-[#E5C78B] font-bold">
+              <svg class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              <span>Connected Dedicated Service</span>
+            </div>
+            <h4 class="text-xs font-bold text-white leading-snug">IT Pre-Sales &amp; Solution Engineering</h4>
+            <a href="/en/services/it-pre-sales-support.html" class="w-full py-2.5 px-3 rounded-xl btn-gold text-xs font-bold flex items-center justify-center gap-2">
+              <span>Explore Service</span>
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </a>
+          </div>
+
+          <!-- Direct Consultation Card -->
+          <div class="p-4 rounded-2xl bg-emerald-950/30 border border-emerald-500/30 space-y-3">
+            <div class="text-xs font-bold text-white">Preparing a Live Bid?</div>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Request a technical consultation or Red Team review directly via WhatsApp.
+            </p>
+            <a href="/en/contact/index.html" class="w-full py-2.5 px-3 rounded-xl btn-emerald text-xs font-bold flex items-center justify-center gap-2">
+              <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.275.072.376-.044c.101-.116.433-.506.549-.68.116-.174.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.043.073.043.419-.101.824z"/></svg>
+              <span>Request Consultation</span>
+            </a>
+          </div>
+        </aside>
+
+        <!-- Center Column: Full Editorial Narrative (~1,000+ Words) -->
+<article class="lg:col-span-9 space-y-8 article-prose">
+<div id="article-audio" data-article="how-to-respond-to-a-website-development-rfq" hidden></div>
+          <!-- Mobile Collapsible TOC -->
+          <details class="lg:hidden rounded-2xl glass-panel border border-emerald-500/25 p-4 group">
+            <summary class="flex items-center justify-between cursor-pointer text-xs font-bold text-[#E5C78B] list-none">
+              <span class="flex items-center gap-2">
+                <svg class="w-4 h-4 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 10h16M4 14h10M4 18h7"/></svg>
+                <span>Jump to Article Sections</span>
+              </span>
+              <svg class="faq-chevron w-4 h-4 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </summary>
+            <nav class="mt-3 pt-3 border-t border-emerald-950/70 space-y-1">
+      <a href="#what-the-rfq-asks" class="article-toc-link block py-2 px-3 rounded-lg text-xs text-emerald-200/80 hover:text-[#E5C78B] hover:bg-[#07130D] border-s-2 border-transparent hover:border-[#E5C78B]">
+        1. What a Website Development RFQ Is Actually Asking For
+      </a>
+      <a href="#read-the-rfq" class="article-toc-link block py-2 px-3 rounded-lg text-xs text-emerald-200/80 hover:text-[#E5C78B] hover:bg-[#07130D] border-s-2 border-transparent hover:border-[#E5C78B]">
+        2. Read the RFQ Before You Write a Single Line
+      </a>
+      <a href="#response-structure" class="article-toc-link block py-2 px-3 rounded-lg text-xs text-emerald-200/80 hover:text-[#E5C78B] hover:bg-[#07130D] border-s-2 border-transparent hover:border-[#E5C78B]">
+        3. The Structure That Makes a Response Scorable
+      </a>
+      <a href="#assumptions" class="article-toc-link block py-2 px-3 rounded-lg text-xs text-emerald-200/80 hover:text-[#E5C78B] hover:bg-[#07130D] border-s-2 border-transparent hover:border-[#E5C78B]">
+        4. Assumptions and Exclusions Are the Professional Part
+      </a>
+      <a href="#pricing-schedule" class="article-toc-link block py-2 px-3 rounded-lg text-xs text-emerald-200/80 hover:text-[#E5C78B] hover:bg-[#07130D] border-s-2 border-transparent hover:border-[#E5C78B]">
+        5. Pricing: Give a Schedule, Not a Number in a Paragraph
+      </a>
+      <a href="#technical-answer" class="article-toc-link block py-2 px-3 rounded-lg text-xs text-emerald-200/80 hover:text-[#E5C78B] hover:bg-[#07130D] border-s-2 border-transparent hover:border-[#E5C78B]">
+        6. The Technical Answer: Justify, Do Not List
+      </a>
+      <a href="#timeline-proof" class="article-toc-link block py-2 px-3 rounded-lg text-xs text-emerald-200/80 hover:text-[#E5C78B] hover:bg-[#07130D] border-s-2 border-transparent hover:border-[#E5C78B]">
+        7. Timeline, Team and the Proof That Decides It
+      </a>
+      <a href="#how-they-lose" class="article-toc-link block py-2 px-3 rounded-lg text-xs text-emerald-200/80 hover:text-[#E5C78B] hover:bg-[#07130D] border-s-2 border-transparent hover:border-[#E5C78B]">
+        8. How Website RFQ Responses Lose
+      </a>
+      <a href="#faqs" class="article-toc-link block py-2 px-3 rounded-lg text-xs text-emerald-200/80 hover:text-[#E5C78B] hover:bg-[#07130D] border-s-2 border-transparent hover:border-[#E5C78B]">
+        Frequently Asked Questions
+      </a>
+      <a href="#article-direct-inquiry" class="article-toc-link block py-2 px-3 rounded-lg text-xs text-emerald-200/80 hover:text-[#E5C78B] hover:bg-[#07130D] border-s-2 border-transparent hover:border-[#E5C78B]">
+        Direct WhatsApp Q&A
+      </a>
+            </nav>
+          </details>
+
+          <div id="article-body" data-tts-voice="en-US" class="p-6 sm:p-9 rounded-3xl glass-panel border border-emerald-950/80 space-y-6" data-reveal>
+
+        <p class="text-slate-300 leading-relaxed mb-4">
+          A website development RFQ looks like a formality and behaves like a filter. The buyer has already decided what they want built, and is now asking several suppliers the same questions so the answers can be compared. Most responses fail at that comparison, not at the design.
+        </p>
+
+        <p class="text-slate-300 leading-relaxed mb-4">
+          This guide covers what the RFQ is really asking for, how to structure a response an evaluator can score line by line, how to write assumptions that protect a fixed price, and how to present the price so it survives being read next to a competitor's.
+        </p>
+
+        <h2 id="what-the-rfq-asks" class="text-xl sm:text-2xl font-bold text-white mt-8 mb-4">1. What a Website Development RFQ Is Actually Asking For</h2>
+
+<p class="text-slate-300 leading-relaxed mb-4">
+  An RFQ is a request for a quotation. The buyer has usually decided what they want built and is now asking several suppliers the same questions so the answers can be compared side by side. That single fact decides how you write: a response that reads like a capability brochure is not comparable to anything, and a response that answers the RFQ line by line is.
+</p>
+<p class="text-slate-300 leading-relaxed mb-4">
+  Buyers of website work compare five things, roughly in this order: whether you understood the requirement, whether the scope is defined precisely enough to be trusted, whether the price can be compared with the other quotes, how much risk you are quietly leaving with them, and whether you can show you have done this before. Everything in your response should make one of those five easier to judge.
+</p>
+<p class="text-slate-300 leading-relaxed mb-4">
+  The difference between an RFQ, an RFP and a formal tender matters less than it sounds. The RFQ wants a price against a defined scope, the RFP wants a proposed solution, and a public tender wraps either in mandatory forms and evaluation criteria. When the document is ambiguous, answer the more demanding reading and say so in your assumptions.
+</p>
+
+        <h2 id="read-the-rfq" class="text-xl sm:text-2xl font-bold text-white mt-8 mb-4">2. Read the RFQ Before You Write a Single Line</h2>
+
+<p class="text-slate-300 leading-relaxed mb-4">
+  Build a requirement register first: every instruction in the RFQ, quoted, with a reference and an owner on your side. For website work the same twelve lines come up again and again, and each one changes the price more than any paragraph of prose you will write.
+</p>
+<div class="overflow-x-auto my-6" data-tts-skip>
+  <table class="w-full text-sm text-slate-300 border border-emerald-950/80 rounded-xl overflow-hidden">
+    <thead class="bg-[#07130D] text-[#E5C78B]">
+      <tr>
+        <th class="text-start p-3 border-b border-emerald-950/80">What the RFQ says</th>
+        <th class="text-start p-3 border-b border-emerald-950/80">What it actually decides</th>
+        <th class="text-start p-3 border-b border-emerald-950/80">Where it lands in your response</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="p-3 border-b border-emerald-950/60 font-semibold text-white">Page or template count</td>
+        <td class="p-3 border-b border-emerald-950/60">Whether the job is a design system plus content, or one page built twelve times</td>
+        <td class="p-3 border-b border-emerald-950/60">Scope and page inventory</td>
+      </tr>
+      <tr>
+        <td class="p-3 border-b border-emerald-950/60 font-semibold text-white">Who supplies content</td>
+        <td class="p-3 border-b border-emerald-950/60">Whether copywriting, translation and image sourcing are inside your price</td>
+        <td class="p-3 border-b border-emerald-950/60">Assumptions and exclusions</td>
+      </tr>
+      <tr>
+        <td class="p-3 border-b border-emerald-950/60 font-semibold text-white">Integrations named</td>
+        <td class="p-3 border-b border-emerald-950/60">Whether there is a documented API or an undocumented system to reverse engineer</td>
+        <td class="p-3 border-b border-emerald-950/60">Technical approach and risk</td>
+      </tr>
+      <tr>
+        <td class="p-3 border-b border-emerald-950/60 font-semibold text-white">Hosting and domain</td>
+        <td class="p-3 border-b border-emerald-950/60">Who pays, who owns the account, who is on the hook when it goes down</td>
+        <td class="p-3 border-b border-emerald-950/60">Handover and support</td>
+      </tr>
+      <tr>
+        <td class="p-3 border-b border-emerald-950/60 font-semibold text-white">Languages and direction</td>
+        <td class="p-3 border-b border-emerald-950/60">Whether right-to-left is designed in or bolted on at the end</td>
+        <td class="p-3 border-b border-emerald-950/60">Information architecture and QA</td>
+      </tr>
+      <tr>
+        <td class="p-3 border-b border-emerald-950/60 font-semibold text-white">Submission format and deadline</td>
+        <td class="p-3 border-b border-emerald-950/60">Whether your response is read at all</td>
+        <td class="p-3 border-b border-emerald-950/60">Cover letter and compliance matrix</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<p class="text-slate-300 leading-relaxed mb-4">
+  Two habits pay for themselves here. Mark every requirement you cannot answer from the document alone, and turn those into questions before the clarification deadline rather than into assumptions afterwards. And note the evaluation criteria exactly as written, because the order they appear in is the order your response should follow.
+</p>
+
+        <h2 id="response-structure" class="text-xl sm:text-2xl font-bold text-white mt-8 mb-4">3. The Structure That Makes a Response Scorable</h2>
+
+<p class="text-slate-300 leading-relaxed mb-4">
+  Evaluators do not read your response; they score it against a sheet. Give them a document whose sections match the sheet and you have removed most of the work of marking you. A website RFQ response that holds up usually runs in this order:
+</p>
+<ul class="list-disc list-inside space-y-2 text-slate-300 text-sm mb-4">
+  <li><strong>Cover letter.</strong> One page: what was asked, what you are quoting, the price, the validity period, and the name of the person accountable.</li>
+  <li><strong>Understanding of the requirement.</strong> The buyer's problem restated in their words, in half a page. This is where a generic response is exposed within thirty seconds.</li>
+  <li><strong>Scope and deliverables.</strong> What exists at the end of the project, listed as artefacts: templates, page inventory, CMS configuration, documentation, training session.</li>
+  <li><strong>Assumptions and exclusions.</strong> The conditions your price depends on, each one testable.</li>
+  <li><strong>Approach and methodology.</strong> Phases, what happens in each, and what you need from the client to start and to finish.</li>
+  <li><strong>Information architecture.</strong> Sitemap, template list, navigation model, and how the content types map to templates.</li>
+  <li><strong>Technical approach.</strong> Platform, hosting, environments, integrations, performance and security decisions, each tied to a requirement.</li>
+  <li><strong>Quality assurance.</strong> What you test, on which devices and browsers, and what the acceptance criteria are.</li>
+  <li><strong>Launch and handover.</strong> Migration, redirects, DNS, analytics, documentation, training, and who owns what afterwards.</li>
+  <li><strong>Support and warranty.</strong> Duration, response times, what is covered and what is a change request.</li>
+  <li><strong>Timeline.</strong> Milestones with client dependencies marked, not a single end date.</li>
+  <li><strong>Price schedule.</strong> Line items that match the scope section, with payment milestones.</li>
+  <li><strong>Compliance matrix.</strong> Every RFQ requirement, the section that answers it, and a status. It is the single most useful page in the document.</li>
+</ul>
+<p class="text-slate-300 leading-relaxed mb-4">
+  If the RFQ prescribes a response form, use their form and put your structure inside it. If it does not, this order is close to what most buyers expect, and the compliance matrix at the end is what they will actually use to check you.
+</p>
+
+        <h2 id="assumptions" class="text-xl sm:text-2xl font-bold text-white mt-8 mb-4">4. Assumptions and Exclusions Are the Professional Part</h2>
+
+<p class="text-slate-300 leading-relaxed mb-4">
+  A fixed price is a promise about a scope, and the scope only exists if you wrote it down. Assumptions are not hedging; they are the part of the response that shows the buyer you have done this before. Written well, they protect both sides. Written badly, they read as excuses before the work has started.
+</p>
+<p class="text-slate-300 leading-relaxed mb-4">
+  The test for each assumption is whether it can be checked. "Content will be supplied by the client in final form, in both languages, before the build phase begins" is testable. "Reasonable client cooperation" is not, and an evaluator will read it as a warning. Assumptions worth stating on almost every website RFQ:
+</p>
+<ul class="list-disc list-inside space-y-2 text-slate-300 text-sm mb-4">
+  <li>Number of unique templates and pages, and what happens to page fifty-one.</li>
+  <li>Rounds of review included, and what counts as one round.</li>
+  <li>Who supplies copy, photography and translation, and in what format.</li>
+  <li>Third-party licences, plugins and subscriptions, and whether they sit in your price or theirs.</li>
+  <li>Integrations assumed to expose a documented API, with credentials provided before the integration phase.</li>
+  <li>Hosting, domain and DNS ownership, and the environment you are given to work in.</li>
+  <li>Scope of right-to-left support: full mirrored layout, typography, and content entry, or visual direction only.</li>
+  <li>What is excluded: ongoing marketing, SEO content writing, paid media, and anything the RFQ did not name.</li>
+</ul>
+<p class="text-slate-300 leading-relaxed mb-4">
+  Then make them do work: reference the assumptions in the price schedule, so a reader can see which line of the quote depends on which condition. When an assumption is later broken, the change is a priced conversation rather than an argument.
+</p>
+
+        <h2 id="pricing-schedule" class="text-xl sm:text-2xl font-bold text-white mt-8 mb-4">5. Pricing: Give a Schedule, Not a Number in a Paragraph</h2>
+
+<p class="text-slate-300 leading-relaxed mb-4">
+  A single figure at the end of a document tells the buyer nothing about what they are buying, and it tells them nothing about how you would handle the second phase. A price schedule that mirrors your scope section answers both, and it is the part of the response most likely to be compared line by line with a competitor's.
+</p>
+<ul class="list-disc list-inside space-y-2 text-slate-300 text-sm mb-4">
+  <li><strong>Line items that match deliverables.</strong> Discovery and information architecture, design system and templates, build and CMS configuration, integrations, content migration, QA, launch, documentation and training, support.</li>
+  <li><strong>Options, not vague ranges.</strong> If the buyer might want a second language or an extra integration, price it as a named option with its own scope, so the base quote stays comparable.</li>
+  <li><strong>Payment milestones tied to delivery.</strong> On signature, on design approval, on build completion, on launch. Milestones the buyer can verify are easier to approve than calendar dates.</li>
+  <li><strong>Validity and currency.</strong> State how long the price holds and which currency it is in, and handle tax and withholding the way the RFQ asks rather than the way your invoice prefers.</li>
+  <li><strong>Change control.</strong> One paragraph on how out-of-scope work is estimated, approved and invoiced. It reassures a buyer more than it protects you.</li>
+</ul>
+<p class="text-slate-300 leading-relaxed mb-4">
+  Two habits cost suppliers work they never get paid for: pricing a scope you have not defined, and hiding the exclusions so the total looks lower. The first turns into unpaid delivery, the second turns into a dispute at the first change request. If the RFQ is too thin to price honestly, quote the discovery phase as a fixed line and make the build price conditional on its output. That is a legitimate answer to an RFQ, and a professional buyer reads it as one.
+</p>
+
+        <h2 id="technical-answer" class="text-xl sm:text-2xl font-bold text-white mt-8 mb-4">6. The Technical Answer: Justify, Do Not List</h2>
+
+<p class="text-slate-300 leading-relaxed mb-4">
+  Most technical sections are a list of platform names. A buyer who is not technical cannot score that, and a buyer who is will ask why. Every technical statement in your response should answer a requirement, name the decision, and give the reason in one sentence.
+</p>
+<div class="overflow-x-auto my-6" data-tts-skip>
+  <table class="w-full text-sm text-slate-300 border border-emerald-950/80 rounded-xl overflow-hidden">
+    <thead class="bg-[#07130D] text-[#E5C78B]">
+      <tr>
+        <th class="text-start p-3 border-b border-emerald-950/80">Requirement</th>
+        <th class="text-start p-3 border-b border-emerald-950/80">Decision you state</th>
+        <th class="text-start p-3 border-b border-emerald-950/80">Reason that scores</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="p-3 border-b border-emerald-950/60 font-semibold text-white">Marketing team edits pages daily</td>
+        <td class="p-3 border-b border-emerald-950/60">A CMS with a fixed set of content types, not free-form page building</td>
+        <td class="p-3 border-b border-emerald-950/60">Keeps the design intact without a developer in the loop</td>
+      </tr>
+      <tr>
+        <td class="p-3 border-b border-emerald-950/60 font-semibold text-white">Arabic and English</td>
+        <td class="p-3 border-b border-emerald-950/60">Two content trees, mirrored layout, direction-aware components</td>
+        <td class="p-3 border-b border-emerald-950/60">RTL designed in, so neither language looks like the translation</td>
+      </tr>
+      <tr>
+        <td class="p-3 border-b border-emerald-950/60 font-semibold text-white">Slow mobile load today</td>
+        <td class="p-3 border-b border-emerald-950/60">Budget per template: image formats, lazy loading, font subsetting</td>
+        <td class="p-3 border-b border-emerald-950/60">A target you can measure at acceptance, not an aspiration</td>
+      </tr>
+      <tr>
+        <td class="p-3 border-b border-emerald-950/60 font-semibold text-white">Regulator or auditor asks for the site</td>
+        <td class="p-3 border-b border-emerald-950/60">Accessibility checks, semantic markup, keyboard and contrast testing</td>
+        <td class="p-3 border-b border-emerald-950/60">Evidence you can hand over, not a claim</td>
+      </tr>
+      <tr>
+        <td class="p-3 border-b border-emerald-950/60 font-semibold text-white">Nobody maintains it after launch</td>
+        <td class="p-3 border-b border-emerald-950/60">Update and backup routine, staging environment, documented release process</td>
+        <td class="p-3 border-b border-emerald-950/60">The site survives the first six months without you</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<p class="text-slate-300 leading-relaxed mb-4">
+  Two technical areas are worth more than their length in most Gulf and Egyptian RFQs. Bilingual delivery, where right-to-left has to be a design and engineering decision from the information architecture onward rather than a stylesheet at the end. And search readiness, where crawlable structure, page titles, structured data and a clean sitemap are cheap to build in and expensive to retrofit. If the RFQ mentions either, answer it explicitly; if it does not, a short paragraph showing you thought about it separates your response from the ones that did not.
+</p>
+
+        <h2 id="timeline-proof" class="text-xl sm:text-2xl font-bold text-white mt-8 mb-4">7. Timeline, Team and the Proof That Decides It</h2>
+
+<p class="text-slate-300 leading-relaxed mb-4">
+  A timeline that ends with one date is a wish. A timeline that shows milestones, what each one produces, and what you need from the client to reach it is a plan the buyer can hold you to, and it is the section where most responses quietly lose points.
+</p>
+<ul class="list-disc list-inside space-y-2 text-slate-300 text-sm mb-4">
+  <li><strong>Milestones, not weeks.</strong> Discovery signed off, design system approved, templates built, content loaded, UAT passed, launch.</li>
+  <li><strong>Client dependencies marked.</strong> Content, approvals, access to accounts, and third-party credentials. Put the date each is needed, not just that it is needed.</li>
+  <li><strong>Roles, not a wall of CVs.</strong> Who leads, who builds, who tests, who the buyer calls. One page, with the named person accountable for the whole delivery.</li>
+  <li><strong>Three comparable projects.</strong> The same kind of site, the same constraints, the role you played, and what changed for the client afterwards. Screenshots alone are decoration.</li>
+</ul>
+<p class="text-slate-300 leading-relaxed mb-4">
+  If the RFQ is for a sector you have worked in, say so in the language of that sector: a clinic site is judged on appointment flow, a real estate site on listings and enquiry routing, a corporate site on governance and accessibility. One sentence of sector-specific detail is worth a page of general capability text.
+</p>
+
+        <h2 id="how-they-lose" class="text-xl sm:text-2xl font-bold text-white mt-8 mb-4">8. How Website RFQ Responses Lose</h2>
+
+<p class="text-slate-300 leading-relaxed mb-4">
+  The failures are consistent, and none of them is about design taste:
+</p>
+<ul class="list-disc list-inside space-y-2 text-slate-300 text-sm mb-4">
+  <li><strong>Answering the wrong question.</strong> A solution proposal where a price was asked for, or the reverse. Read the RFQ's own wording about what it wants returned.</li>
+  <li><strong>No compliance matrix.</strong> The buyer has to hunt for answers, and will mark you down for the effort rather than the answer.</li>
+  <li><strong>A price with no scope behind it.</strong> It cannot be compared, so it gets set aside in favour of the one that could be.</li>
+  <li><strong>Missing assumptions.</strong> The quote looks cheaper until the first change request, and then it looks like a trap.</li>
+  <li><strong>A portfolio of pictures.</strong> Outcomes, constraints and your role are what a buyer is looking for.</li>
+  <li><strong>Right-to-left as an afterthought.</strong> On a bilingual RFQ this is the most common technical disqualifier.</li>
+  <li><strong>Submission mechanics.</strong> Wrong format, missing annex, price inside the technical envelope when the RFQ asked for separate envelopes. These reject responses that would otherwise have won.</li>
+</ul>
+<p class="text-slate-300 leading-relaxed mb-4">
+  The last pass before you send is not a proofread, it is a check against the RFQ: every requirement in the matrix has a section, every section has a price line or an explicit exclusion, and every number in the price schedule is defensible to the person who will deliver the work.
+</p>
+
+        <section id="faqs" class="pt-8 border-t border-emerald-950/80 space-y-5" data-reveal>
+          <h2 class="text-xl sm:text-2xl font-bold text-white">Frequently Asked Questions</h2>
+          <div class="space-y-3">
+      <div class="faq-accordion-item rounded-2xl bg-[#07130D]/90 border border-emerald-500/20 overflow-hidden is-open">
+        <button type="button" class="faq-accordion-btn w-full flex items-center justify-between gap-4 p-4 sm:p-5 text-start cursor-pointer focus:outline-none hover:bg-emerald-950/30 transition-colors" aria-expanded="true">
+          <span class="font-bold text-white text-sm sm:text-base flex items-start gap-2.5 leading-snug">
+            <span class="text-[#E5C78B] tabular-nums shrink-0">01.</span>
+            <span>Is an RFQ response different from a proposal?</span>
+          </span>
+          <svg class="faq-chevron w-4 h-4 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div class="faq-accordion-panel is-open">
+          <div class="faq-accordion-inner">
+            <div class="px-4 sm:px-5 pb-4 sm:pb-5 pt-1 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-emerald-950/70">
+              Yes, in emphasis. An RFQ asks for a price against a defined scope, so the response is a quotation with the scope, assumptions and delivery plan that make the price meaningful. A proposal answers an RFP, where the buyer is asking you to define the solution. When the document blurs the two, answer what it asks for and add a short section on approach so the buyer can still judge how you work.
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="faq-accordion-item rounded-2xl bg-[#07130D]/90 border border-emerald-500/20 overflow-hidden ">
+        <button type="button" class="faq-accordion-btn w-full flex items-center justify-between gap-4 p-4 sm:p-5 text-start cursor-pointer focus:outline-none hover:bg-emerald-950/30 transition-colors" aria-expanded="false">
+          <span class="font-bold text-white text-sm sm:text-base flex items-start gap-2.5 leading-snug">
+            <span class="text-[#E5C78B] tabular-nums shrink-0">02.</span>
+            <span>How long should a website development RFQ response be?</span>
+          </span>
+          <svg class="faq-chevron w-4 h-4 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div class="faq-accordion-panel ">
+          <div class="faq-accordion-inner">
+            <div class="px-4 sm:px-5 pb-4 sm:pb-5 pt-1 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-emerald-950/70">
+              As long as the RFQ's requirements need, and no longer. A typical mid-size website response lands between eight and fifteen pages once the compliance matrix and price schedule are in. What matters is that every page is answering a requirement the buyer wrote down; a long response that wanders reads as an inability to scope.
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="faq-accordion-item rounded-2xl bg-[#07130D]/90 border border-emerald-500/20 overflow-hidden ">
+        <button type="button" class="faq-accordion-btn w-full flex items-center justify-between gap-4 p-4 sm:p-5 text-start cursor-pointer focus:outline-none hover:bg-emerald-950/30 transition-colors" aria-expanded="false">
+          <span class="font-bold text-white text-sm sm:text-base flex items-start gap-2.5 leading-snug">
+            <span class="text-[#E5C78B] tabular-nums shrink-0">03.</span>
+            <span>What if the RFQ gives no page count or scope detail?</span>
+          </span>
+          <svg class="faq-chevron w-4 h-4 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div class="faq-accordion-panel ">
+          <div class="faq-accordion-inner">
+            <div class="px-4 sm:px-5 pb-4 sm:pb-5 pt-1 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-emerald-950/70">
+              Price a discovery phase as a fixed line item and make the build price conditional on its output. State the assumption that the price covers a defined number of templates and pages, and price additional ones as an option. Guessing a scope and hoping is how fixed-price website work turns into unpaid delivery.
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="faq-accordion-item rounded-2xl bg-[#07130D]/90 border border-emerald-500/20 overflow-hidden ">
+        <button type="button" class="faq-accordion-btn w-full flex items-center justify-between gap-4 p-4 sm:p-5 text-start cursor-pointer focus:outline-none hover:bg-emerald-950/30 transition-colors" aria-expanded="false">
+          <span class="font-bold text-white text-sm sm:text-base flex items-start gap-2.5 leading-snug">
+            <span class="text-[#E5C78B] tabular-nums shrink-0">04.</span>
+            <span>Should I give a fixed price or a range?</span>
+          </span>
+          <svg class="faq-chevron w-4 h-4 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div class="faq-accordion-panel ">
+          <div class="faq-accordion-inner">
+            <div class="px-4 sm:px-5 pb-4 sm:pb-5 pt-1 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-emerald-950/70">
+              Give a fixed price against a stated scope, with options for the parts that are genuinely optional. A range invites the buyer to assume the bottom of it and gives you no protection at the top. If the requirement is too unclear to fix a price, the honest answer is a fixed price for discovery plus an estimate range for the build.
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="faq-accordion-item rounded-2xl bg-[#07130D]/90 border border-emerald-500/20 overflow-hidden ">
+        <button type="button" class="faq-accordion-btn w-full flex items-center justify-between gap-4 p-4 sm:p-5 text-start cursor-pointer focus:outline-none hover:bg-emerald-950/30 transition-colors" aria-expanded="false">
+          <span class="font-bold text-white text-sm sm:text-base flex items-start gap-2.5 leading-snug">
+            <span class="text-[#E5C78B] tabular-nums shrink-0">05.</span>
+            <span>How should I handle Arabic and right-to-left in the response?</span>
+          </span>
+          <svg class="faq-chevron w-4 h-4 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div class="faq-accordion-panel ">
+          <div class="faq-accordion-inner">
+            <div class="px-4 sm:px-5 pb-4 sm:pb-5 pt-1 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-emerald-950/70">
+              Treat it as an engineering and design requirement from the start: separate content trees, direction-aware components, mirrored layout, typography that works in both scripts, and a QA pass that checks the Arabic pages as pages rather than as translated text. Say which of those are in the base price, and what happens if the Arabic content arrives after the build phase.
+            </div>
+          </div>
+        </div>
+      </div>
+          </div>
+        </section>
+        </div>
+        <section id="article-direct-inquiry" class="p-6 sm:p-8 rounded-3xl glass-panel border border-[#C6A15B]/45 bg-gradient-to-br from-[#07130D] via-[#050806] to-[#0B1F16] space-y-5" data-reveal>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-emerald-950/80">
+              <div class="space-y-1">
+                <h3 class="text-lg sm:text-xl font-bold text-white flex items-center gap-2.5">
+                  <svg class="w-5 h-5 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+                  <span>Have a Specific Question on This Topic? Dispatch Direct to WhatsApp</span>
+                </h3>
+                <p class="text-xs text-slate-300">
+                  Submit your question or tender challenge and launch a cleanly formatted message directly to Youssef Ghamry on WhatsApp.
+                </p>
+              </div>
+            </div>
+
+            <div id="article-wa-error" class="hidden p-3 rounded-xl bg-red-950/60 border border-red-500/40 text-xs text-red-200"></div>
+            <div id="article-wa-success" class="hidden"></div>
+
+            <form id="article-whatsapp-inquiry-form" data-article-title="How to Write a Website Development RFQ Response That Wins the Work" class="space-y-4 text-xs">
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div class="space-y-1.5">
+                  <label class="block font-semibold text-slate-200">Your Name *</label>
+                  <input type="text" name="q_name" required placeholder="e.g. Eng. Khaled Al-Qahtani" class="luxury-input" />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="block font-semibold text-slate-200">Organization / Entity</label>
+                  <input type="text" name="q_entity" placeholder="Company name" class="luxury-input" />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="block font-semibold text-slate-200">Phone or Email</label>
+                  <input type="text" name="q_contact" placeholder="+966... or email" class="luxury-input" dir="ltr" />
+                </div>
+              </div>
+
+              <div class="space-y-1.5">
+                <label class="block font-semibold text-slate-200">Your Question or Tender Brief *</label>
+                <textarea name="q_question" rows="3" required placeholder="Write your question or tender details..." class="luxury-input leading-relaxed"></textarea>
+              </div>
+
+              <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-1">
+                <a href="/en/contact/index.html" class="text-xs text-emerald-300 hover:text-[#E5C78B] underline">
+                  Or open the full Bid Consultation Form →
+                </a>
+                <button type="submit" class="w-full sm:w-auto btn-gold text-xs py-2.5 px-6 font-bold flex items-center justify-center gap-2 cursor-pointer shadow-lg">
+                  <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.275.072.376-.044c.101-.116.433-.506.549-.68.116-.174.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.043.073.043.419-.101.824z"/></svg>
+                  <span>Send Question via Direct WhatsApp</span>
+                </button>
+              </div>
+            </form>
+          </section>
+
+
+          <!-- Related Guides Grid -->
+          <section class="space-y-4" data-reveal>
+            <h3 class="text-lg font-bold text-white flex items-center gap-2">
+              <svg class="w-3.5 h-3.5 text-[#E5C78B] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+              <span>Related Guides from the Tender Knowledge Hub</span>
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <a href="/en/articles/how-to-prepare-a-compliance-matrix.html" class="interactive-card p-5 rounded-2xl bg-[#07130D]/90 border border-emerald-500/25 hover:border-[#C6A15B]/60 flex flex-col justify-between gap-3 group">
+          <div class="space-y-2">
+            <div class="text-xs font-semibold text-[#E5C78B] flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+              <span>Website Development Bids</span>
+            </div>
+            <h4 class="text-sm font-bold text-white group-hover:text-[#E5C78B] transition-colors leading-snug">
+              How to Prepare a Compliance Matrix That Passes Committee Verification
+            </h4>
+            <p class="text-xs text-slate-400 leading-relaxed line-clamp-2">
+              The one artifact that proves you answered every clause, and how to build it so a reviewer can verify it.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-emerald-950/70 flex items-center justify-between text-xs font-bold text-emerald-400 group-hover:text-[#E5C78B]">
+            <span>Read Guide</span>
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </div>
+        </a>
+        <a href="/en/articles/understanding-technical-evaluation-criteria.html" class="interactive-card p-5 rounded-2xl bg-[#07130D]/90 border border-emerald-500/25 hover:border-[#C6A15B]/60 flex flex-col justify-between gap-3 group">
+          <div class="space-y-2">
+            <div class="text-xs font-semibold text-[#E5C78B] flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+              <span>Website Development Bids</span>
+            </div>
+            <h4 class="text-sm font-bold text-white group-hover:text-[#E5C78B] transition-colors leading-snug">
+              Understanding Technical Evaluation Criteria
+            </h4>
+            <p class="text-xs text-slate-400 leading-relaxed line-clamp-2">
+              How committees actually grade a technical envelope, and how to write for the scorecard rather than the reader.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-emerald-950/70 flex items-center justify-between text-xs font-bold text-emerald-400 group-hover:text-[#E5C78B]">
+            <span>Read Guide</span>
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </div>
+        </a>
+        <a href="/en/articles/preparing-compliant-technical-offers-saudi-tenders.html" class="interactive-card p-5 rounded-2xl bg-[#07130D]/90 border border-emerald-500/25 hover:border-[#C6A15B]/60 flex flex-col justify-between gap-3 group">
+          <div class="space-y-2">
+            <div class="text-xs font-semibold text-[#E5C78B] flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+              <span>Website Development Bids</span>
+            </div>
+            <h4 class="text-sm font-bold text-white group-hover:text-[#E5C78B] transition-colors leading-snug">
+              Preparing Compliant Technical Offers for Saudi Government Tenders
+            </h4>
+            <p class="text-xs text-slate-400 leading-relaxed line-clamp-2">
+              The submission sequence on Etimad, from the book to the envelope, and where offers get rejected.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-emerald-950/70 flex items-center justify-between text-xs font-bold text-emerald-400 group-hover:text-[#E5C78B]">
+            <span>Read Guide</span>
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </div>
+        </a>
+            </div>
+          </section>
+
+          <!-- Conversion Bottom Banner -->
+          <div class="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-[#07130D] via-[#050806] to-[#07130D] border border-[#C6A15B]/40 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-xl" data-reveal>
+            <div class="space-y-2 text-center sm:text-start">
+              <h3 class="text-lg sm:text-xl font-bold text-white">
+                Preparing a High-Stakes Tender or Government RFP?
+              </h3>
+              <p class="text-xs sm:text-sm text-emerald-200/75 max-w-xl">
+                Leverage 200+ tenders experience, compliance matrices, and Red Team audits that ensure full technical compliance.
+              </p>
+            </div>
+            <a href="/en/contact/index.html" class="btn-gold text-xs sm:text-sm py-3 px-6 font-bold whitespace-nowrap shadow-lg flex items-center gap-2">
+              <span>Request Proposal Consultation</span>
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </main>
+
+    
+    <footer class="border-t border-emerald-950/80 bg-[#050806] py-12 text-xs text-emerald-300/60 relative z-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        
+        <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-full border border-[#C6A15B]/50 p-0.5 bg-[#07130D]">
+              <img src="/assets/aistudio/image_ef5d64bf.png" alt="Emblem" class="w-full h-full object-cover rounded-full" />
+            </div>
+            <div>
+              <span class="font-extrabold text-white gold-gradient-text tracking-wide">
+                YOUSSEF GHAMRY
+              </span>
+              <span class="text-slate-500">
+                 — Tender Specialist & Web Engineer
+              </span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-6">
+            <a href="/index.html" class="hover:text-[#E5C78B] transition-colors">Home</a>
+            <a href="/en/services/index.html" class="hover:text-[#E5C78B] text-[#E5C78B] font-semibold transition-colors">Services Directory</a>
+            <a href="/en/tenders/index.html" class="hover:text-[#E5C78B] transition-colors">Knowledge Hub</a>
+            <a href="/en/certifications/index.html" class="hover:text-[#E5C78B] transition-colors">Certifications (27+)</a>
+            <a href="/index.html#portfolio" class="hover:text-[#E5C78B] transition-colors">Portfolio</a>
+            <a href="/index.html#resume" class="hover:text-[#E5C78B] transition-colors">CV</a>
+            <a href="/index.html#contact" class="hover:text-white transition-colors">Contact</a>
+          </div>
+        </div>
+
+        <div class="pt-6 border-t border-emerald-950/60 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-500">
+          <div>
+            © 2026 Youssef Ghamry. All rights reserved. Professional Tender Consulting & Technology Solutions.
+          </div>
+          <div>
+            Cairo, Egypt · KSA & GCC Regional Remote Engagements
+          </div>
+        </div>
+
+      </div>
+    </footer>
+  
+    <script src="/assets/js/main.js?v=20261211b" defer></script>
+  </body>
+</html>
