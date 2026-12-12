@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+          var theme = saved || (prefersLight ? 'light' : 'dark');
+          if (theme === 'light') {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.classList.add('light');
+          } else {
+            document.documentElement.classList.remove('light');
+            document.documentElement.classList.add('dark');
+          }
+        } catch(e) {}
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>أتمتة الذكاء الاصطناعي — n8n وMake وتكاملات الواجهات البرمجية | يوسف غمري</title>
+    <meta name="description" content="مهندس أتمتة يبني مسارات عمل تربط الأنظمة التي يعمل عليها العمل فعلًا: n8n وMake، وتكاملات الواجهات البرمجية، وخطوات الذكاء الاصطناعي، ومعالجة الأخطاء التي تُبقيها تعمل." />
+
+    <link rel="canonical" href="/ar/automation/index.html" />
+    <link rel="alternate" hreflang="ar" href="/ar/automation/index.html" />
+    <link rel="alternate" hreflang="en" href="/en/automation/index.html" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="أتمتة الذكاء الاصطناعي — n8n وMake وتكاملات الواجهات" />
+    <meta property="og:description" content="مهندس أتمتة يبني مسارات عمل تربط الأنظمة التي يعمل عليها العمل فعلًا: n8n وMake، وتكاملات الواجهات البرمجية، وخطوات الذكاء الاصطناعي، ومعالجة الأخطاء التي تُبقيها تعمل." />
+    <meta property="og:image" content="/assets/aistudio/image_ef5d64bf.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="السيرة الذاتية المهنية | يوسف غمري" />
+    <meta name="twitter:description" content="خبرة في إعداد العروض الفنية للمناقصات الحكومية، مصفوفات الامتثال، وهندسة البرمجيات." />
+
+    <link rel="stylesheet" href="/assets/css/style.css?v=20261211b" />
+    <link rel="stylesheet" href="/assets/css/cv-print.css?v=20261211b" media="print" />
+    <link rel="stylesheet" href="/assets/css/cairo-selfhost.css?v=20261211b" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Cinzel:wght@600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "يوسف غمري (Youssef Ghamry)",
+      "jobTitle": "أخصائي مناقصات وعروض فنية ومدقق جودة | Bid QA Specialist",
+      "telephone": "+201503292942",
+      "email": "1youssefghamry@gmail.com",
+      "url": "https://youssefghamry.com/ar/cv/index.html",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "الرياض",
+        "addressCountry": "SA"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "بكالوريوس نظم ومعلومات إدارية"
+        },
+        {
+          "@type": "EducationalOrganization",
+          "name": "معهد تكنولوجيا المعلومات (ITI)"
+        }
+      ],
+      "knowsAbout": [
+        "إعداد العروض الفنية للمناقصات (Technical Proposals)",
+        "منصة اعتماد والمنافسات الحكومية السعودية",
+        "مصفوفات الامتثال الفني (Compliance Matrices)",
+        "ضبط الجودة والتدقيق الفني (Red Team QA)",
+        "هندسة البرمجيات والحلول الرقمية المؤسسية",
+        "اتفاقيات مستوى الخدمة (SLAs)"
+      ]
+    }
+    </script>
+
+    <style>
+      @media print {
+        header, nav, #global-mobile-bottom-nav, #mobile-nav-drawer, .no-print {
+          display: none !important;
+        }
+        body {
+          background: #ffffff !important;
+          color: #000000 !important;
+          font-size: 11pt !important;
+        }
+        .cv-card {
+          border: 1px solid #d1d5db !important;
+          background: #ffffff !important;
+          box-shadow: none !important;
+          color: #111827 !important;
+          break-inside: avoid;
+        }
+        .cv-text-muted {
+          color: #4b5563 !important;
+        }
+        .cv-accent {
+          color: #047857 !important;
+        }
+      }
+    </style>
+  </head>
+  <body class="theme-gold selection:bg-emerald-600 selection:text-white font-sans bg-[#050806] text-slate-100 min-h-screen">
+    <!-- شريط التنقل العلوي الفاخر بعرض الشاشة الكامل -->
+    <header class="sticky top-0 z-50 glass-panel border-b border-emerald-950/60 bg-[#050806]/95 backdrop-blur-xl">
+      <div class="w-full max-w-[1920px] mx-auto px-4 sm:px-8 lg:px-12 xl:px-16 2xl:px-20 h-20 flex items-center justify-between gap-4 relative">
+        
+        <!-- الشعار والهوية المهنية -->
+        <a href="/ar/index.html" class="flex items-center gap-3 text-white no-underline group flex-shrink-0">
+          <div class="relative w-10 h-10 rounded-full border border-[#C6A15B]/50 p-0.5 bg-[#07130D] group-hover:border-[#E5C78B] transition-colors">
+            <img src="/assets/aistudio/image_ef5d64bf.png" alt="شعار يوسف غمري" class="w-full h-full object-cover rounded-full" />
+          </div>
+          <div>
+            <div class="text-sm sm:text-base tracking-wide font-extrabold gold-gradient-text">
+              يوسف غمري
+            </div>
+            <div class="text-[9px] sm:text-[10px] text-emerald-300/75 tracking-tight font-mono">
+              أخصائي مناقصات وعروض فنية | مطور Full-Stack
+            </div>
+          </div>
+        </a>
+
+        <!-- التنقل الرئيسي لسطح المكتب: 8 ركائز أساسية -->
+        <nav class="hidden lg:flex items-center gap-1.5 xl:gap-3 text-xs font-semibold" aria-label="القائمة الرئيسية">
+          <a href="/ar/index.html" class="nav-link px-2.5 py-1.5 rounded-md">الرئيسية</a>
+          <a href="/ar/tenders/tender-case-studies.html" class="nav-link px-2.5 py-1.5 rounded-md">المناقصات</a>
+
+          <div class="mega-menu-wrapper static">
+            <button
+              type="button"
+              class="nav-link px-2.5 py-1.5 rounded-md flex items-center gap-1.5 mega-menu-trigger group cursor-pointer focus:outline-none"
+              aria-haspopup="true"
+              aria-expanded="false"
+              id="services-menu-trigger"
+            >
+              <span>الخدمات</span>
+              <svg class="w-3.5 h-3.5 text-emerald-400 group-hover:text-[#E5C78B] transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </button>
+
+            <div class="mega-menu-dropdown p-6 space-y-4 text-start">
+              <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-emerald-950/80">
+                <div class="flex items-center gap-2.5">
+                  <span class="w-2.5 h-2.5 rounded-full bg-[#C6A15B] animate-pulse"></span>
+                  <span class="text-xs font-bold tracking-wide text-white">
+                    دليل الخدمات الهندسية والاستشارات الفنية المتكاملة
+                  </span>
+                </div>
+                <a href="/ar/services/index.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#C6A15B]/50 hover:border-[#E5C78B] bg-[#C6A15B]/15 text-xs font-bold text-[#E5C78B] hover:text-white transition-all shadow-sm">
+                  <span>استكشف كافة الـ 112 خدمة ←</span>
+                </a>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5 text-xs">
+                <div class="space-y-2 p-3 rounded-xl bg-[#07130D]/70 border border-emerald-950/80 hover:border-emerald-500/30 transition-colors">
+                  <div class="flex items-center justify-between gap-2 pb-1.5 border-b border-emerald-950/80">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span class="text-base">🌐</span>
+                      <span class="text-xs font-bold text-white tracking-wide truncate">تصميم وتطوير المواقع الإلكترونية</span>
+                    </div>
+                    <a href="/ar/services/index.html#web-development" class="text-[10px] font-mono text-[#E5C78B] hover:underline shrink-0">عرض</a>
+                  </div>
+                  <div class="space-y-1">
+                    <a href="/ar/services/wordpress-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تطوير مواقع ووردبريس</span>
+                    </a>
+                    <a href="/ar/services/shopify-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تطوير متاجر شوبيفاي</span>
+                    </a>
+                    <a href="/ar/services/drupal-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تطوير مواقع دروبال للمؤسسات</span>
+                    </a>
+                    <a href="/ar/services/magento-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تطوير متاجر ماجنتو / أدوبي كوميرس</span>
+                    </a>
+                    <a href="/ar/services/opencart-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تطوير متاجر أوبن كارت</span>
+                    </a>
+                    <a href="/ar/services/salla-store-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تصميم وتطوير متاجر سلة</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="space-y-2 p-3 rounded-xl bg-[#07130D]/70 border border-emerald-950/80 hover:border-emerald-500/30 transition-colors">
+                  <div class="flex items-center justify-between gap-2 pb-1.5 border-b border-emerald-950/80">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span class="text-base">⚙️</span>
+                      <span class="text-xs font-bold text-white tracking-wide truncate">البرمجيات والأنظمة الإدارية</span>
+                    </div>
+                    <a href="/ar/services/index.html#software-systems" class="text-[10px] font-mono text-[#E5C78B] hover:underline shrink-0">عرض</a>
+                  </div>
+                  <div class="space-y-1">
+                    <a href="/ar/services/erp-system-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تطوير وتطبيق أنظمة تخطيط الموارد المؤسسية (ERP)</span>
+                    </a>
+                    <a href="/ar/services/crm-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تطوير أنظمة إدارة علاقات العملاء (CRM)</span>
+                    </a>
+                    <a href="/ar/services/pos-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تطوير أنظمة نقاط البيع والكاشير (POS)</span>
+                    </a>
+                    <a href="/ar/services/hr-systems-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تطوير أنظمة الموارد البشرية والرواتب (HRMS)</span>
+                    </a>
+                    <a href="/ar/services/inventory-systems-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تطوير أنظمة إدارة المخازن والمستودعات (WMS)</span>
+                    </a>
+                    <a href="/ar/services/accounting-systems-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تطوير الأنظمة المحاسبية والمالية للشركات</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="space-y-2 p-3 rounded-xl bg-[#07130D]/70 border border-emerald-950/80 hover:border-emerald-500/30 transition-colors">
+                  <div class="flex items-center justify-between gap-2 pb-1.5 border-b border-emerald-950/80">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span class="text-base">📱</span>
+                      <span class="text-xs font-bold text-white tracking-wide truncate">تطوير تطبيقات الجوال</span>
+                    </div>
+                    <a href="/ar/services/index.html#mobile-applications" class="text-[10px] font-mono text-[#E5C78B] hover:underline shrink-0">عرض</a>
+                  </div>
+                  <div class="space-y-1">
+                    <a href="/ar/services/android-app-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تطوير وبرمجة تطبيقات الأندرويد الأصلية (Android)</span>
+                    </a>
+                    <a href="/ar/services/ios-app-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تطوير وبرمجة تطبيقات الآيفون والآيباد (iOS)</span>
+                    </a>
+                    <a href="/ar/services/cross-platform-app-development.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تطوير التطبيقات الهجينة متعددة المنصات (Flutter وReact Native)</span>
+                    </a>
+                    <a href="/ar/services/business-mobile-applications.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تطوير تطبيقات الجوال لقطاع الأعمال والشركات</span>
+                    </a>
+                    <a href="/ar/services/ecommerce-mobile-applications.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تطوير تطبيقات المتاجر الإلكترونية والتسوق</span>
+                    </a>
+                    <a href="/ar/services/mobile-ui-ux-design.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تصميم واجهات وتجربة مستخدم تطبيقات الجوال (UI/UX)</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="space-y-2 p-3 rounded-xl bg-[#07130D]/70 border border-emerald-950/80 hover:border-emerald-500/30 transition-colors">
+                  <div class="flex items-center justify-between gap-2 pb-1.5 border-b border-emerald-950/80">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span class="text-base">📜</span>
+                      <span class="text-xs font-bold text-white tracking-wide truncate">خدمات المناقصات وإعداد العروض</span>
+                    </div>
+                    <a href="/ar/services/index.html#tender-services" class="text-[10px] font-mono text-[#E5C78B] hover:underline shrink-0">عرض</a>
+                  </div>
+                  <div class="space-y-1">
+                    <a href="/ar/services/tender-proposal-writing.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">إعداد وكتابة العروض الفنية للمناقصات</span>
+                    </a>
+                    <a href="/ar/services/technical-proposal-preparation.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">إعداد وتجهيز ملفات العرض الفني التخصصية</span>
+                    </a>
+                    <a href="/ar/services/financial-proposal-preparation.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">إعداد العروض المالية وجداول الكميات والأسعار (BOQ)</span>
+                    </a>
+                    <a href="/ar/services/tender-document-analysis.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تحليل وثائق وكراسات الشروط للمناقصات (RFP)</span>
+                    </a>
+                    <a href="/ar/services/rfp-analysis.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تحليل طلبات تقديم العروض (RFP Analysis)</span>
+                    </a>
+                    <a href="/ar/services/rfq-analysis.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تحليل طلبات عروض الأسعار (RFQ Analysis)</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="space-y-2 p-3 rounded-xl bg-[#07130D]/70 border border-emerald-950/80 hover:border-emerald-500/30 transition-colors">
+                  <div class="flex items-center justify-between gap-2 pb-1.5 border-b border-emerald-950/80">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span class="text-base">🚀</span>
+                      <span class="text-xs font-bold text-white tracking-wide truncate">التسويق الرقمي وتحسين محركات البحث</span>
+                    </div>
+                    <a href="/ar/services/index.html#digital-marketing-seo" class="text-[10px] font-mono text-[#E5C78B] hover:underline shrink-0">عرض</a>
+                  </div>
+                  <div class="space-y-1">
+                    <a href="/ar/services/on-page-seo.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تحسين السيو الداخلي للمحتوى والصفحات (On-Page SEO)</span>
+                    </a>
+                    <a href="/ar/services/off-page-seo.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">السيو الخارجي وبناء السلطة والمصداقية (Off-Page SEO)</span>
+                    </a>
+                    <a href="/ar/services/seo-audits.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">التدقيق الشامل لمواقع الويب وفحص صحة السيو (SEO Audits)</span>
+                    </a>
+                    <a href="/ar/services/keyword-research.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">بحوث الكلمات المفتاحية وتحليل نية البحث للمستخدمين</span>
+                    </a>
+                    <a href="/ar/services/seo-content-strategy.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">استراتيجية محتوى السيو وبناء المجموعات الموضوعية (Topic Clusters)</span>
+                    </a>
+                    <a href="/ar/services/website-indexing-optimization.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تحسين أرشفة وفهرسة المواقع في Google Search Console</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="space-y-2 p-3 rounded-xl bg-[#07130D]/70 border border-emerald-950/80 hover:border-emerald-500/30 transition-colors">
+                  <div class="flex items-center justify-between gap-2 pb-1.5 border-b border-emerald-950/80">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span class="text-base">💼</span>
+                      <span class="text-xs font-bold text-white tracking-wide truncate">تطوير الأعمال والاستشارات التقنية</span>
+                    </div>
+                    <a href="/ar/services/index.html#business-consulting" class="text-[10px] font-mono text-[#E5C78B] hover:underline shrink-0">عرض</a>
+                  </div>
+                  <div class="space-y-1">
+                    <a href="/ar/services/business-development-consulting.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">استشارات تطوير الأعمال والتوسع التجاري</span>
+                    </a>
+                    <a href="/ar/services/it-pre-sales-support.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">استشارات ما قبل البيع لقطاع التقنية (IT Pre-Sales)</span>
+                    </a>
+                    <a href="/ar/services/solution-consulting.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">استشارات هندسة الحلول الرقمية المؤسسية</span>
+                    </a>
+                    <a href="/ar/services/opportunity-assessment.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">دراسة وتقييم الفرص التجارية والمشاريع الاستثمارية</span>
+                    </a>
+                    <a href="/ar/services/bid-no-bid-support.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">حوكمة وتوجيه قرار التقدم للعطاءات (Bid / No-Bid)</span>
+                    </a>
+                    <a href="/ar/services/business-process-analysis.html" class="mega-menu-link">
+                      <span class="bullet w-1.5 h-1.5 rounded-full bg-emerald-500/60"></span>
+                      <span class="truncate">تحليل وتوثيق العمليات المؤسسية وهندستها (BPM)</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a href="/ar/cv/index.html" class="nav-link active px-2.5 py-1.5 rounded-md">السيرة الذاتية</a>
+          <a href="/ar/portfolio/index.html" class="nav-link px-2.5 py-1.5 rounded-md">الأعمال</a>
+          <a href="/ar/certifications/index.html" class="nav-link px-2.5 py-1.5 rounded-md">الشهادات</a>
+          <a href="/ar/articles/index.html" class="nav-link px-2.5 py-1.5 rounded-md">المقالات</a>
+          <a href="/ar/contact/index.html" class="nav-link px-2.5 py-1.5 rounded-md">تواصل معي</a>
+        </nav>
+
+        <!-- أدوات التحكم اليسرى وتبديل اللغة -->
+        <div class="flex items-center gap-2.5">
+          <a
+            href="/en/cv/index.html"
+            class="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-[#C6A15B]/40 hover:border-[#E5C78B] bg-[#07130D]/90 text-xs font-bold text-[#E5C78B] hover:text-white transition-all"
+            title="التبديل إلى النسخة الإنجليزية"
+          >
+            <span>🇬🇧</span>
+            <span dir="ltr">English (EN)</span>
+          </a>
+
+          <a
+            href="/ar/contact/index.html"
+            class="hidden sm:inline-flex btn-gold text-xs py-2 px-4 font-bold items-center gap-1.5 shadow-md"
+          >
+            <span>اطلب استشارة فنية</span>
+          </a>
+
+          <button
+            type="button"
+            id="mobile-nav-toggle"
+            class="lg:hidden p-2 rounded-xl border border-emerald-800/60 bg-[#07130D] text-[#E5C78B] hover:text-white focus:outline-none cursor-pointer"
+            aria-label="فتح القائمة"
+            aria-expanded="false"
+          >
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- قائمة الجوال المنسدلة -->
+      <div id="mobile-nav-drawer" class="hidden lg:hidden glass-panel border-t border-emerald-950/80 px-4 py-5 space-y-3.5 max-h-[85vh] overflow-y-auto">
+        <a href="/ar/index.html" class="flex items-center gap-2.5 text-xs sm:text-sm text-emerald-200/90 hover:text-[#E5C78B] py-2 transition-colors">
+          <span>🏠</span>
+          <span>الرئيسية</span>
+        </a>
+
+        <div class="border-y border-emerald-950/70 py-2">
+          <button
+            type="button"
+            class="mobile-accordion-btn w-full flex items-center justify-between text-xs sm:text-sm text-emerald-200/90 hover:text-[#E5C78B] py-1.5 focus:outline-none"
+            data-target="mobile-services-accordion"
+            aria-expanded="false"
+          >
+            <span class="flex items-center gap-2.5">
+              <span>🌐</span>
+              <span>دليل الخدمات (112 خدمة متخصصة)</span>
+            </span>
+            <svg class="accordion-chevron w-4 h-4 transition-transform duration-200 text-[#E5C78B]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div id="mobile-services-accordion" class="mobile-accordion-content space-y-3 ps-2 my-2 border-s-2 border-emerald-900/60 text-xs">
+            <div class="pt-1 pb-1">
+              <a href="/ar/services/index.html" class="block py-1.5 px-2.5 rounded-lg bg-[#C6A15B]/15 border border-[#C6A15B]/40 text-[#E5C78B] font-bold">
+                عرض دليل الخدمات الكامل (112 خدمة) ←
+              </a>
+            </div>
+            <div class="space-y-1">
+              <div class="font-bold text-white flex items-center gap-1.5 text-[11px] text-[#E5C78B]">
+                <span>🌐</span>
+                <span>تصميم وتطوير المواقع الإلكترونية</span>
+              </div>
+              <div class="ms-3 space-y-1">
+                <a href="/ar/services/wordpress-development.html" class="block py-1 text-emerald-200/80 hover:text-white">تطوير مواقع ووردبريس</a>
+                <a href="/ar/services/shopify-development.html" class="block py-1 text-emerald-200/80 hover:text-white">تطوير متاجر شوبيفاي</a>
+                <a href="/ar/services/drupal-development.html" class="block py-1 text-emerald-200/80 hover:text-white">تطوير مواقع دروبال للمؤسسات</a>
+                <a href="/ar/services/magento-development.html" class="block py-1 text-emerald-200/80 hover:text-white">تطوير متاجر ماجنتو / أدوبي كوميرس</a>
+              </div>
+            </div>
+            <div class="space-y-1">
+              <div class="font-bold text-white flex items-center gap-1.5 text-[11px] text-[#E5C78B]">
+                <span>⚙️</span>
+                <span>البرمجيات والأنظمة الإدارية</span>
+              </div>
+              <div class="ms-3 space-y-1">
+                <a href="/ar/services/erp-system-development.html" class="block py-1 text-emerald-200/80 hover:text-white">تطوير وتطبيق أنظمة تخطيط الموارد المؤسسية (ERP)</a>
+                <a href="/ar/services/crm-development.html" class="block py-1 text-emerald-200/80 hover:text-white">تطوير أنظمة إدارة علاقات العملاء (CRM)</a>
+                <a href="/ar/services/pos-development.html" class="block py-1 text-emerald-200/80 hover:text-white">تطوير أنظمة نقاط البيع والكاشير (POS)</a>
+                <a href="/ar/services/hr-systems-development.html" class="block py-1 text-emerald-200/80 hover:text-white">تطوير أنظمة الموارد البشرية والرواتب (HRMS)</a>
+              </div>
+            </div>
+            <div class="space-y-1">
+              <div class="font-bold text-white flex items-center gap-1.5 text-[11px] text-[#E5C78B]">
+                <span>📱</span>
+                <span>تطوير تطبيقات الجوال</span>
+              </div>
+              <div class="ms-3 space-y-1">
+                <a href="/ar/services/android-app-development.html" class="block py-1 text-emerald-200/80 hover:text-white">تطوير وبرمجة تطبيقات الأندرويد الأصلية (Android)</a>
+                <a href="/ar/services/ios-app-development.html" class="block py-1 text-emerald-200/80 hover:text-white">تطوير وبرمجة تطبيقات الآيفون والآيباد (iOS)</a>
+                <a href="/ar/services/cross-platform-app-development.html" class="block py-1 text-emerald-200/80 hover:text-white">تطوير التطبيقات الهجينة متعددة المنصات (Flutter وReact Native)</a>
+                <a href="/ar/services/business-mobile-applications.html" class="block py-1 text-emerald-200/80 hover:text-white">تطوير تطبيقات الجوال لقطاع الأعمال والشركات</a>
+              </div>
+            </div>
+            <div class="space-y-1">
+              <div class="font-bold text-white flex items-center gap-1.5 text-[11px] text-[#E5C78B]">
+                <span>📜</span>
+                <span>خدمات المناقصات وإعداد العروض</span>
+              </div>
+              <div class="ms-3 space-y-1">
+                <a href="/ar/services/tender-proposal-writing.html" class="block py-1 text-emerald-200/80 hover:text-white">إعداد وكتابة العروض الفنية للمناقصات</a>
+                <a href="/ar/services/technical-proposal-preparation.html" class="block py-1 text-emerald-200/80 hover:text-white">إعداد وتجهيز ملفات العرض الفني التخصصية</a>
+                <a href="/ar/services/financial-proposal-preparation.html" class="block py-1 text-emerald-200/80 hover:text-white">إعداد العروض المالية وجداول الكميات والأسعار (BOQ)</a>
+                <a href="/ar/services/tender-document-analysis.html" class="block py-1 text-emerald-200/80 hover:text-white">تحليل وثائق وكراسات الشروط للمناقصات (RFP)</a>
+              </div>
+            </div>
+            <div class="space-y-1">
+              <div class="font-bold text-white flex items-center gap-1.5 text-[11px] text-[#E5C78B]">
+                <span>🚀</span>
+                <span>التسويق الرقمي وتحسين محركات البحث</span>
+              </div>
+              <div class="ms-3 space-y-1">
+                <a href="/ar/services/on-page-seo.html" class="block py-1 text-emerald-200/80 hover:text-white">تحسين السيو الداخلي للمحتوى والصفحات (On-Page SEO)</a>
+                <a href="/ar/services/off-page-seo.html" class="block py-1 text-emerald-200/80 hover:text-white">السيو الخارجي وبناء السلطة والمصداقية (Off-Page SEO)</a>
+                <a href="/ar/services/seo-audits.html" class="block py-1 text-emerald-200/80 hover:text-white">التدقيق الشامل لمواقع الويب وفحص صحة السيو (SEO Audits)</a>
+                <a href="/ar/services/keyword-research.html" class="block py-1 text-emerald-200/80 hover:text-white">بحوث الكلمات المفتاحية وتحليل نية البحث للمستخدمين</a>
+              </div>
+            </div>
+            <div class="space-y-1">
+              <div class="font-bold text-white flex items-center gap-1.5 text-[11px] text-[#E5C78B]">
+                <span>💼</span>
+                <span>تطوير الأعمال والاستشارات التقنية</span>
+              </div>
+              <div class="ms-3 space-y-1">
+                <a href="/ar/services/business-development-consulting.html" class="block py-1 text-emerald-200/80 hover:text-white">استشارات تطوير الأعمال والتوسع التجاري</a>
+                <a href="/ar/services/it-pre-sales-support.html" class="block py-1 text-emerald-200/80 hover:text-white">استشارات ما قبل البيع لقطاع التقنية (IT Pre-Sales)</a>
+                <a href="/ar/services/solution-consulting.html" class="block py-1 text-emerald-200/80 hover:text-white">استشارات هندسة الحلول الرقمية المؤسسية</a>
+                <a href="/ar/services/opportunity-assessment.html" class="block py-1 text-emerald-200/80 hover:text-white">دراسة وتقييم الفرص التجارية والمشاريع الاستثمارية</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="/ar/cv/index.html" class="flex items-center gap-2.5 text-xs sm:text-sm text-[#E5C78B] font-bold hover:text-[#E5C78B] py-2 transition-colors">
+          <span>📄</span>
+          <span>السيرة الذاتية (CV)</span>
+        </a>
+
+        <a href="/ar/portfolio/index.html" class="flex items-center gap-2.5 text-xs sm:text-sm text-emerald-200/90 hover:text-[#E5C78B] py-2 transition-colors">
+          <span>💼</span>
+          <span>الأعمال والمشاريع (25 مختارة / +100 مشروع)</span>
+        </a>
+
+        <a href="/ar/tenders/tender-case-studies.html" class="flex items-center gap-2.5 text-xs sm:text-sm text-emerald-200/90 hover:text-[#E5C78B] py-2 transition-colors">
+          <span>🏛️</span>
+          <span>المناقصات الحكومية (+200 خبرة ومشاركة)</span>
+        </a>
+
+        <a href="/ar/certifications/index.html" class="flex items-center gap-2.5 text-xs sm:text-sm text-emerald-200/90 hover:text-[#E5C78B] py-2 transition-colors">
+          <span>🎓</span>
+          <span>الشهادات والاعتمادات المهنية (+27)</span>
+        </a>
+
+        <a href="/ar/articles/index.html" class="flex items-center gap-2.5 text-xs sm:text-sm text-emerald-200/90 hover:text-[#E5C78B] py-2 transition-colors">
+          <span>📚</span>
+          <span>مركز المعرفة والمقالات (174 دليلاً)</span>
+        </a>
+
+        <a href="/ar/contact/index.html" class="flex items-center gap-2.5 text-xs sm:text-sm text-emerald-200/90 hover:text-[#E5C78B] py-2 transition-colors">
+          <span>✉️</span>
+          <span>تواصل معي واستشارة العروض</span>
+        </a>
+
+        <div class="pt-3 border-t border-emerald-950/80 flex items-center justify-between">
+          <span class="text-xs text-emerald-400/80">اللغة:</span>
+          <a href="/en/cv/index.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#C6A15B]/50 bg-[#07130D] text-xs font-bold text-[#E5C78B]">
+            <span>🇬🇧</span>
+            <span dir="ltr">Switch to English (EN)</span>
+          </a>
+        </div>
+
+        <div class="pt-1">
+          <a href="/ar/contact/index.html" class="block w-full py-2.5 px-4 text-center rounded-xl btn-gold text-xs font-bold shadow-md">
+            اطلب عرض سعر أو استشارة فنية
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 space-y-10">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 rounded-2xl glass-panel border border-emerald-950/80 bg-[#07130D]/90">
+        <div class="text-xs"><span class="font-bold text-white">مسار الأتمتة والذكاء الاصطناعي</span><span class="text-emerald-400/80 ms-2 font-mono text-[11px]">(محدّث ديسمبر 2026)</span></div>
+        <div class="flex flex-wrap items-center gap-2.5">
+          <a href="/assets/cv/Youssef-Ghamry-CV-Automation-AR.pdf" download="Youssef-Ghamry-CV-Automation-AR.pdf" class="btn-gold text-xs py-2 px-3.5 font-bold">تحميل سيرة الأتمتة</a>
+          <a href="/ar/automation/articles.html" class="btn-ghost-gold text-xs py-2 px-3">أين طُبِّقت</a>
+          <a href="/ar/contact/index.html" class="px-3 py-2 rounded-xl border border-[#C6A15B]/50 bg-black/40 hover:bg-black/60 text-[#E5C78B] text-xs font-semibold">تواصل معي</a>
+        </div>
+      </div>
+
+      <section class="cv-card p-6 sm:p-10 rounded-3xl glass-panel border border-[#C6A15B]/40 bg-gradient-to-br from-[#07130D] via-[#050806] to-[#0B1F16] shadow-2xl space-y-6">
+        <h1 class="text-2xl sm:text-4xl font-black text-white leading-tight">أتمتة تُشغّل العمل، لا صندوق الوارد فقط</h1>
+        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">أبني أتمتة تربط الأنظمة التي يعمل عليها العمل فعلًا: مسارات في n8n وMake، وتكاملات مع الواجهات البرمجية، وخطوات ذكاء اصطناعي تصنّف وتستخرج، ومعالجة أخطاء تُبقيها تعمل في الثالثة فجرًا. خمس سنوات من التسليم في المواقع والمتاجر وتنفيذ نظام ERP وأدوات داخلية، وأحدثها في السعودية ومصر.</p>
+      </section>
+
+      <section class="space-y-4">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-[#E5C78B] flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-[#C6A15B]"></span><span>ما أعمله</span></h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<article class="p-5 rounded-2xl bg-black/30 border border-emerald-950 space-y-2"><h3 class="text-sm font-bold text-white">تصميم مسار العمل</h3><p class="text-xs text-slate-300 leading-relaxed">المشغّلات والتفرّع ومنع التكرار ومسار الخطأ، تُصمَّم قبل وضع أول عقدة.</p></article>
+<article class="p-5 rounded-2xl bg-black/30 border border-emerald-950 space-y-2"><h3 class="text-sm font-bold text-white">التكاملات والواجهات البرمجية</h3><p class="text-xs text-slate-300 leading-relaxed">المصادقة وwebhooks والترقيم وحدود المعدل وإعادة المحاولة، مع أنظمة لم تُصمَّم ليتحدث بعضها إلى بعض.</p></article>
+<article class="p-5 rounded-2xl bg-black/30 border border-emerald-950 space-y-2"><h3 class="text-sm font-bold text-white">خطوات ذكاء اصطناعي تصمد</h3><p class="text-xs text-slate-300 leading-relaxed">استدعاءات النماذج للتصنيف والاستخراج والصياغة، مع تحقق ومسار بشري حين تنخفض الثقة.</p></article>
+<article class="p-5 rounded-2xl bg-black/30 border border-emerald-950 space-y-2"><h3 class="text-sm font-bold text-white">التجارة والمدفوعات</h3><p class="text-xs text-slate-300 leading-relaxed">مطابقة الطلبات ومزامنة المخزون والفاتورة التي يجب إصدارها في موعد يفرضه نظام خارج العمل.</p></article>
+<article class="p-5 rounded-2xl bg-black/30 border border-emerald-950 space-y-2"><h3 class="text-sm font-bold text-white">ERP وتدفق المستندات</h3><p class="text-xs text-slate-300 leading-relaxed">Odoo والأنظمة الداخلية موصولة بمسار العمل، مع توليد المستندات ومسارات الاعتماد.</p></article>
+<article class="p-5 rounded-2xl bg-black/30 border border-emerald-950 space-y-2"><h3 class="text-sm font-bold text-white">التشغيل والمراقبة</h3><p class="text-xs text-slate-300 leading-relaxed">نشر على خادم خاص ونسخ احتياطي وترقيات وتنبيهات تصل قبل أن يلاحظ إنسان توقف شيء.</p></article>
+        </div>
+      </section>
+
+      <section class="space-y-4">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-[#E5C78B] flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-[#C6A15B]"></span><span>الأدوات التي يطلبها السوق</span></h2>
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<li class="p-3 rounded-xl bg-black/30 border border-emerald-950"><div class="text-xs font-bold text-[#E5C78B]">n8n</div><div class="text-xs text-slate-300 mt-1 leading-relaxed">أتمتة على خادمك: وضع الطوابير، وبيانات الاعتماد، وعقد الأكواد، ومسارات الخطأ.</div></li>
+<li class="p-3 rounded-xl bg-black/30 border border-emerald-950"><div class="text-xs font-bold text-[#E5C78B]">Make</div><div class="text-xs text-slate-300 mt-1 leading-relaxed">بناء سيناريوهات بالموجّهات والتكرار والتجميع للأعمال المتفرعة بأحجام متوسطة.</div></li>
+<li class="p-3 rounded-xl bg-black/30 border border-emerald-950"><div class="text-xs font-bold text-[#E5C78B]">Zapier</div><div class="text-xs text-slate-300 mt-1 leading-relaxed">أوسع تغطية للتطبيقات في الأتمتة السطحية بين خدمات SaaS، وأسرع طريق إلى مسار يعمل.</div></li>
+<li class="p-3 rounded-xl bg-black/30 border border-emerald-950"><div class="text-xs font-bold text-[#E5C78B]">Microsoft Power Automate</div><div class="text-xs text-slate-300 mt-1 leading-relaxed">مسارات داخل مستأجر Microsoft 365، مع هوية Entra ID وDataverse.</div></li>
+<li class="p-3 rounded-xl bg-black/30 border border-emerald-950"><div class="text-xs font-bold text-[#E5C78B]">OpenAI API</div><div class="text-xs text-slate-300 mt-1 leading-relaxed">استدعاءات النماذج للتصنيف والاستخراج والتلخيص والصياغة داخل مسار العمل.</div></li>
+<li class="p-3 rounded-xl bg-black/30 border border-emerald-950"><div class="text-xs font-bold text-[#E5C78B]">Claude API</div><div class="text-xs text-slate-300 mt-1 leading-relaxed">صياغة بسياق طويل وفهم مستندات حين يكون المدخل عقدًا أو سلسلة رسائل.</div></li>
+<li class="p-3 rounded-xl bg-black/30 border border-emerald-950"><div class="text-xs font-bold text-[#E5C78B]">Python</div><div class="text-xs text-slate-300 mt-1 leading-relaxed">سكربتات وتشكيل بيانات ومنطق مخصص حين لا توجد عقدة جاهزة.</div></li>
+<li class="p-3 rounded-xl bg-black/30 border border-emerald-950"><div class="text-xs font-bold text-[#E5C78B]">JavaScript</div><div class="text-xs text-slate-300 mt-1 leading-relaxed">عقد الأكواد والتعبيرات وعملاء واجهات صغيرة داخل المسار.</div></li>
+<li class="p-3 rounded-xl bg-black/30 border border-emerald-950"><div class="text-xs font-bold text-[#E5C78B]">Webhooks</div><div class="text-xs text-slate-300 mt-1 leading-relaxed">نقاط دخول الأحداث بمفاتيح منع تكرار، فالتسليم المكرر لا يفعل شيئًا مرتين.</div></li>
+<li class="p-3 rounded-xl bg-black/30 border border-emerald-950"><div class="text-xs font-bold text-[#E5C78B]">REST APIs</div><div class="text-xs text-slate-300 mt-1 leading-relaxed">المصادقة والترقيم وحدود المعدل وإعادة المحاولة مع أنظمة الأطراف الأخرى.</div></li>
+<li class="p-3 rounded-xl bg-black/30 border border-emerald-950"><div class="text-xs font-bold text-[#E5C78B]">WhatsApp Business API</div><div class="text-xs text-slate-300 mt-1 leading-relaxed">رسائل القوالب وحالة التسليم وتدفق المحادثة حول نافذة الأربع والعشرين ساعة.</div></li>
+<li class="p-3 rounded-xl bg-black/30 border border-emerald-950"><div class="text-xs font-bold text-[#E5C78B]">واجهات سلة وزد</div><div class="text-xs text-slate-300 mt-1 leading-relaxed">الطلبات والمنتجات والمخزون متزامنة بين المتجر وإدارة الأعمال.</div></li>
+<li class="p-3 rounded-xl bg-black/30 border border-emerald-950"><div class="text-xs font-bold text-[#E5C78B]">فاتورة زاتكا</div><div class="text-xs text-slate-300 mt-1 leading-relaxed">توليد الفاتورة ورمز QR والتوقيع والتقديم مع تسجيل الرد.</div></li>
+<li class="p-3 rounded-xl bg-black/30 border border-emerald-950"><div class="text-xs font-bold text-[#E5C78B]">PostgreSQL</div><div class="text-xs text-slate-300 mt-1 leading-relaxed">بيانات الأتمتة نفسها: سجل التتبع ومفاتيح منع التكرار وحالة المطابقة.</div></li>
+<li class="p-3 rounded-xl bg-black/30 border border-emerald-950"><div class="text-xs font-bold text-[#E5C78B]">Docker</div><div class="text-xs text-slate-300 mt-1 leading-relaxed">نشر قابل للتكرار على خادم خاص، فتتطابق بيئتا التجربة والإنتاج.</div></li>
+<li class="p-3 rounded-xl bg-black/30 border border-emerald-950"><div class="text-xs font-bold text-[#E5C78B]">Google Workspace وMicrosoft 365</div><div class="text-xs text-slate-300 mt-1 leading-relaxed">البريد والجداول والمستندات والتقويم وTeams كمصادر أحداث وكمقاصد.</div></li>
+        </ul>
+      </section>
+
+      <section class="space-y-4">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-[#E5C78B] flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-[#C6A15B]"></span><span>الخبرة</span></h2>
+        <div class="space-y-3">
+<article class="p-5 rounded-2xl bg-black/30 border border-emerald-950 space-y-2"><div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1"><h3 class="text-sm sm:text-base font-bold text-white">مطور ويب Full-Stack وقائد سيو تقني</h3><span class="text-[11px] font-mono text-emerald-300/80">أكتوبر 2025 – يناير 2026 · عن بُعد</span></div><div class="text-xs font-semibold text-[#E5C78B]">brandsolutions</div><p class="text-xs text-slate-300 leading-relaxed mt-1">بناء وتسليم مواقع كاملة على WordPress وسلة وزد وNext.js، من بنية الموقع والقوالب حتى الإطلاق، مع السيو والبيانات المنظمة ومؤشرات الويب الأساسية داخل البناء.</p></article>
+<article class="p-5 rounded-2xl bg-black/30 border border-emerald-950 space-y-2"><div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1"><h3 class="text-sm sm:text-base font-bold text-white">مطور ووردبريس</h3><span class="text-[11px] font-mono text-emerald-300/80">مايو 2025 – نوفمبر 2025 · عن بُعد</span></div><div class="text-xs font-semibold text-[#E5C78B]">Cool Edu</div><p class="text-xs text-slate-300 leading-relaxed mt-1">قيادة إعادة تصميم لثلاثة أشهر: بنية الموقع وقوالب الصفحات، ومسارات مخصصة لكتالوج الدورات، وأداء قاعدة البيانات ووزن الصفحة.</p></article>
+<article class="p-5 rounded-2xl bg-black/30 border border-emerald-950 space-y-2"><div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1"><h3 class="text-sm sm:text-base font-bold text-white">مطور أعمال وويب ومنفّذ ERP</h3><span class="text-[11px] font-mono text-emerald-300/80">أكتوبر 2024 – أكتوبر 2025 · من الموقع</span></div><div class="text-xs font-semibold text-[#E5C78B]">Al Yosr</div><p class="text-xs text-slate-300 leading-relaxed mt-1">تنفيذ نظام Odoo ERP لمجموعة خشب وأثاث، ثم نقل العمل إلى برمجيات مبنية خصيصًا، وإدارة نحو 28 موقع علامة تجارية.</p></article>
+<article class="p-5 rounded-2xl bg-black/30 border border-emerald-950 space-y-2"><div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1"><h3 class="text-sm sm:text-base font-bold text-white">مطور ويب وأخصائي سيو</h3><span class="text-[11px] font-mono text-emerald-300/80">فبراير 2023 – يونيو 2023 · عن بُعد</span></div><div class="text-xs font-semibold text-[#E5C78B]">xgatar</div><p class="text-xs text-slate-300 leading-relaxed mt-1">تطوير مواقع WordPress بتكاملات واجهات مخصصة، وربط خدمات الأطراف الأخرى، وتحسين الأداء.</p></article>
+        </div>
+      </section>
+
+      <section class="space-y-4">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-[#E5C78B] flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-[#C6A15B]"></span><span>أين طُبِّقت</span></h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<article class="p-5 rounded-2xl bg-black/30 border border-emerald-950 space-y-2"><div class="text-sm font-bold text-white">Odoo ERP وبرمجيات مخصصة</div><div class="text-[11px] font-mono text-emerald-300/70">Odoo, PHP, MySQL</div><p class="text-xs text-slate-300 leading-relaxed">تنفيذ ERP لمجموعة خشب وأثاث، ثم نقل التشغيل إلى برمجيات مبنية خصيصًا، إلى جانب نحو 28 موقع علامة تجارية.</p><div class="text-[11px] text-[#E5C78B]">عمل عملاء، غير منشور</div></article>
+<article class="p-5 rounded-2xl bg-black/30 border border-emerald-950 space-y-2"><div class="text-sm font-bold text-white">دليل بوابات المناقصات</div><div class="text-[11px] font-mono text-emerald-300/70">Next.js, بيانات منظمة</div><p class="text-xs text-slate-300 leading-relaxed">دليل لبوابات المشتريات الحكومية الخليجية على هذا الموقع، مع إرشاد لكل بوابة وفهرس قابل للتصفية.</p><a href="/ar/tenders/index.html" class="text-[11px] text-[#E5C78B]">افتح &larr;</a></article>
+<article class="p-5 rounded-2xl bg-black/30 border border-emerald-950 space-y-2"><div class="text-sm font-bold text-white">تكاملات الواجهات البرمجية</div><div class="text-[11px] font-mono text-emerald-300/70">PHP, REST</div><p class="text-xs text-slate-300 leading-relaxed">خدمات أطراف أخرى مدموجة في مواقع مسلَّمة: المدفوعات والشحن والبيانات الخارجية وإعادة المحاولة حولها.</p><div class="text-[11px] text-[#E5C78B]">عمل عملاء، غير منشور</div></article>
+<article class="p-5 rounded-2xl bg-black/30 border border-emerald-950 space-y-2"><div class="text-sm font-bold text-white">هذا الموقع</div><div class="text-[11px] font-mono text-emerald-300/70">React, Vite, بناء ثابت</div><p class="text-xs text-slate-300 leading-relaxed">الموقع الذي تقرأه: صفحات مبنية من مكونات، وبناء ثابت، وخط إنتاج PDF خلف السير الذاتية.</p><a href="/ar/articles/index.html" class="text-[11px] text-[#E5C78B]">افتح &larr;</a></article>
+        </div>
+        <p class="text-xs text-slate-400">المزيد في <a href="/ar/automation/articles.html" class="text-[#E5C78B] underline">مقالات الأتمتة</a>.</p>
+      </section>
+
+      <section class="space-y-4">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-[#E5C78B] flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-[#C6A15B]"></span><span>كتابات في الأتمتة</span></h2>
+        <ul class="p-4 rounded-2xl bg-black/30 border border-emerald-950 text-xs text-slate-300">
+          <li class="py-1.5 border-b border-emerald-950/70"><a href="/ar/articles/salla-marketing-apps-and-automations.html" class="hover:text-[#E5C78B]">تطبيقات التسويق والأتمتة في سلة &larr;</a></li>
+        </ul>
+        <p class="text-xs text-slate-400">الكل: <a href="/ar/automation/articles.html" class="text-[#E5C78B] underline">youssefghamry1.github.io/ar/automation/articles.html</a></p>
+      </section>
+
+    </main>
+
+    <!-- Global Footer -->
+                    <footer class="border-t border-emerald-950/80 bg-[#050806] py-12 pb-28 lg:pb-12 text-xs text-emerald-300/60 relative z-10">
+      <div class="w-full max-w-[1920px] mx-auto px-4 sm:px-8 lg:px-12 xl:px-16 2xl:px-20 space-y-8">
+        <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full border border-[#C6A15B]/50 p-0.5 bg-[#07130D]">
+              <img src="/assets/aistudio/image_ef5d64bf.png" alt="شعار يوسف غمري" class="w-full h-full object-cover rounded-full" />
+            </div>
+            <div>
+              <span class="font-extrabold text-white gold-gradient-text tracking-wide">يوسف غمري</span>
+              <span class="text-slate-500"> — مطور Full-Stack وأخصائي مناقصات وضبط جودة العروض الفنية</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-5">
+            <a href="/ar/index.html" class="hover:text-[#E5C78B] transition-colors">الرئيسية</a>
+            <a href="/ar/services/index.html" class="hover:text-[#E5C78B] transition-colors">الخدمات (112)</a>
+            <a href="/ar/cv/index.html" class="hover:text-[#E5C78B] transition-colors">السيرة الذاتية</a>
+            <a href="/ar/portfolio/index.html" class="hover:text-[#E5C78B] transition-colors">الأعمال (25 / +100)</a>
+            <a href="/ar/tenders/tender-case-studies.html" class="hover:text-[#E5C78B] transition-colors">المناقصات (+200)</a>
+            <a href="/ar/certifications/index.html" class="hover:text-[#E5C78B] transition-colors">الشهادات (+27)</a>
+            <a href="/ar/articles/index.html" class="hover:text-[#E5C78B] transition-colors">المقالات (174)</a>
+            <a href="/ar/contact/index.html" class="hover:text-white transition-colors">تواصل معي</a>
+            <a href="/en/cv/index.html" class="text-[#E5C78B] font-bold" dir="ltr">English Edition (EN)</a>
+          </div>
+        </div>
+
+        <div class="pt-6 border-t border-emerald-950/60 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-500">
+          <div>© 2026 يوسف غمري. جميع الحقوق محفوظة. هندسة البرمجيات المتكاملة واستشارات المناقصات الحكومية.</div>
+          <div>القاهرة، مصر · المملكة العربية السعودية (منصة اعتماد) ومشاريع دولية عن بُعد</div>
+        </div>
+      </div>
+    </footer>
+
+
+
+
+
+    <script src="/assets/js/main.js?v=20261211b"></script>
+  </body>
+</html>
