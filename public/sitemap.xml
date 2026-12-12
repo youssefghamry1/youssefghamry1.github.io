@@ -5489,4 +5489,68 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
+  <url>
+    <loc>https://youssefghamry1.github.io/en/wordpress/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry1.github.io/en/wordpress/index.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry1.github.io/ar/wordpress/index.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry1.github.io/en/wordpress/index.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://youssefghamry1.github.io/en/cv/wordpress.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry1.github.io/en/cv/wordpress.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry1.github.io/ar/cv/wordpress.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry1.github.io/en/cv/wordpress.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://youssefghamry1.github.io/ar/wordpress/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry1.github.io/en/wordpress/index.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry1.github.io/ar/wordpress/index.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry1.github.io/en/wordpress/index.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://youssefghamry1.github.io/ar/cv/wordpress.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry1.github.io/en/cv/wordpress.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry1.github.io/ar/cv/wordpress.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry1.github.io/en/cv/wordpress.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://youssefghamry1.github.io/en/media-buying/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry1.github.io/en/media-buying/index.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry1.github.io/ar/media-buying/index.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry1.github.io/en/media-buying/index.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://youssefghamry1.github.io/en/cv/media-buying.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry1.github.io/en/cv/media-buying.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry1.github.io/ar/cv/media-buying.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry1.github.io/en/cv/media-buying.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://youssefghamry1.github.io/ar/media-buying/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry1.github.io/en/media-buying/index.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry1.github.io/ar/media-buying/index.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry1.github.io/en/media-buying/index.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://youssefghamry1.github.io/ar/cv/media-buying.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry1.github.io/en/cv/media-buying.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry1.github.io/ar/cv/media-buying.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry1.github.io/en/cv/media-buying.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
 </urlset>
