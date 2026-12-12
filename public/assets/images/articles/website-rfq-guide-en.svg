@@ -16,7 +16,7 @@
   <rect x="68" y="68" width="210" height="36" rx="18" fill="rgba(255,255,255,0.05)" stroke="url(#gold_rfqen)" stroke-width="1" />
   <text x="173" y="91" fill="#E5C78B" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1">WEBSITE RFQ</text>
   <text x="68" y="175" fill="#FFFFFF" font-family="Georgia, serif" font-size="32" font-weight="700">Website Development RFQ Responses</text>
-  <text x="68" y="216" fill="#E5C78B" font-family="Georgia, serif" font-size="24" font-weight="700">& Fixed-Price Delivery Plans</text>
+  <text x="68" y="216" fill="#E5C78B" font-family="Georgia, serif" font-size="24" font-weight="700">&amp; Fixed-Price Delivery Plans</text>
   <text x="68" y="264" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="15">Scope · Assumptions · Price Schedule · Evidence</text>
   <g transform="translate(68, 305)">
     <rect x="0" y="0" width="185" height="62" rx="12" fill="rgba(5,8,6,0.75)" stroke="rgba(16,185,129,0.3)" />
