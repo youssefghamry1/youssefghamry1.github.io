@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg_crawl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#050806" />
+    </linearGradient>
+    <linearGradient id="gold_crawl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5C78B" />
+      <stop offset="100%" stop-color="#C6A15B" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg_crawl)" />
+  <circle cx="640" cy="120" r="170" fill="#10b981" opacity="0.10" />
+  <circle cx="160" cy="360" r="140" fill="#C6A15B" opacity="0.08" />
+  <rect x="36" y="36" width="728" height="378" rx="22" fill="rgba(7,19,13,0.55)" stroke="rgba(229,199,139,0.22)" stroke-width="1.5" />
+  <rect x="68" y="68" width="230" height="36" rx="18" fill="rgba(255,255,255,0.05)" stroke="url(#gold_crawl)" stroke-width="1" />
+  <text x="183" y="91" fill="#E5C78B" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1">SEO · TECHNICAL AUDIT</text>
+  <text x="68" y="175" fill="#FFFFFF" font-family="Georgia, serif" font-size="32" font-weight="700">Technical Crawl Audit</text>
+  <text x="68" y="216" fill="#E5C78B" font-family="Georgia, serif" font-size="24" font-weight="700">&amp; Fix Order Blueprint</text>
+  <text x="68" y="258" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="14">robots · sitemap set · status · canonical · headings · metadata</text>
+  <text x="68" y="282" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="14">images · stylesheets · scripts · TTFB, then cost-ranked fixes</text>
+  <rect x="68" y="312" width="196" height="60" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(16,185,129,0.35)" stroke-width="1" />
+  <text x="166" y="338" fill="#E5C78B" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="1">URLS CRAWLED</text>
+  <text x="166" y="360" fill="#FFFFFF" font-family="Georgia, serif" font-size="20" font-weight="700" text-anchor="middle">31</text>
+  <rect x="282" y="312" width="196" height="60" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(16,185,129,0.35)" stroke-width="1" />
+  <text x="380" y="338" fill="#E5C78B" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="1">PAGES WITH 2 H1S</text>
+  <text x="380" y="360" fill="#FFFFFF" font-family="Georgia, serif" font-size="20" font-weight="700" text-anchor="middle">19</text>
+  <rect x="496" y="312" width="196" height="60" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(198,161,91,0.35)" stroke-width="1" />
+  <text x="594" y="338" fill="#E5C78B" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="1">DEAD SITEMAPS</text>
+  <text x="594" y="360" fill="#FFFFFF" font-family="Georgia, serif" font-size="20" font-weight="700" text-anchor="middle">20</text>
+</svg>
