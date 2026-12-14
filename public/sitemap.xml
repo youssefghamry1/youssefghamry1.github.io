@@ -5601,4 +5601,20 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
+  <url>
+    <loc>https://youssefghamry1.github.io/en/articles/sitemap-index-hygiene.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry1.github.io/en/articles/sitemap-index-hygiene.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry1.github.io/ar/articles/sitemap-index-hygiene.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry1.github.io/en/articles/sitemap-index-hygiene.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://youssefghamry1.github.io/ar/articles/sitemap-index-hygiene.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry1.github.io/en/articles/sitemap-index-hygiene.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry1.github.io/ar/articles/sitemap-index-hygiene.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry1.github.io/en/articles/sitemap-index-hygiene.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
 </urlset>
