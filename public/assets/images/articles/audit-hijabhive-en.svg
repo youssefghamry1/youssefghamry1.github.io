@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs><linearGradient id="bg_sh" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0f172a" /><stop offset="100%" stop-color="#050806" /></linearGradient>
+  <linearGradient id="gold_sh" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#E5C78B" /><stop offset="100%" stop-color="#C6A15B" /></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#bg_sh)" />
+  <circle cx="650" cy="130" r="170" fill="#10b981" opacity="0.10" /><circle cx="150" cy="350" r="140" fill="#C6A15B" opacity="0.08" />
+  <rect x="36" y="36" width="728" height="378" rx="22" fill="rgba(7,19,13,0.55)" stroke="rgba(229,199,139,0.22)" stroke-width="1.5" />
+  <rect x="68" y="68" width="238" height="36" rx="18" fill="rgba(255,255,255,0.05)" stroke="url(#gold_sh)" stroke-width="1" />
+  <text x="187" y="91" fill="#E5C78B" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1">SHOPIFY · STOREFRONT AUDIT</text>
+  <text x="68" y="175" fill="#FFFFFF" font-family="Georgia, serif" font-size="32" font-weight="700">Shopify Storefront</text>
+  <text x="68" y="216" fill="#E5C78B" font-family="Georgia, serif" font-size="24" font-weight="700">&amp; Template Fault Blueprint</text>
+  <text x="68" y="258" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="14">titles · structured data · H1 · default collections</text>
+  <text x="68" y="282" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="14">indexable search · image dimensions · crawlable set</text>
+  <rect x="68" y="312" width="196" height="60" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(16,185,129,0.35)" stroke-width="1" />
+  <text x="166" y="338" fill="#E5C78B" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="1">HOME TITLE CHARS</text>
+  <text x="166" y="360" fill="#FFFFFF" font-family="Georgia, serif" font-size="20" font-weight="700" text-anchor="middle">264</text>
+  <rect x="282" y="312" width="196" height="60" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(16,185,129,0.35)" stroke-width="1" />
+  <text x="380" y="338" fill="#E5C78B" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="1">JSON-LD BLOCKS</text>
+  <text x="380" y="360" fill="#FFFFFF" font-family="Georgia, serif" font-size="20" font-weight="700" text-anchor="middle">0</text>
+  <rect x="496" y="312" width="196" height="60" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(198,161,91,0.35)" stroke-width="1" />
+  <text x="594" y="338" fill="#E5C78B" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="1">IMAGES NO DIMS</text>
+  <text x="594" y="360" fill="#FFFFFF" font-family="Georgia, serif" font-size="20" font-weight="700" text-anchor="middle">304</text>
+</svg>

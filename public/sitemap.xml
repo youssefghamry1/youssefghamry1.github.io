@@ -5633,4 +5633,20 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
+  <url>
+    <loc>https://youssefghamry1.github.io/en/seo/audit-hijabhive.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry1.github.io/en/seo/audit-hijabhive.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry1.github.io/ar/seo/audit-hijabhive.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry1.github.io/en/seo/audit-hijabhive.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://youssefghamry1.github.io/ar/seo/audit-hijabhive.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://youssefghamry1.github.io/en/seo/audit-hijabhive.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://youssefghamry1.github.io/ar/seo/audit-hijabhive.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://youssefghamry1.github.io/en/seo/audit-hijabhive.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
 </urlset>
